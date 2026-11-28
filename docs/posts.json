@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1795893217812",
+      "title": "Crypto Roundup November 28, 2026 at 02:13 AM (ICT): Bitcoin sentiment deepens, major exchange hack, and regulatory ripples",
+      "summary": "Bitcoin’s bear‑market fatigue is now prompting veteran skeptics to question its core value, while a $1.4 billion Bybit hack and Latvia’s cautious stance on Bitcoin reserves highlight growing regulatory and security pressures. Meanwhile, stable‑coin experiments in Japan and Tether’s renewed exposure to Bitdeer signal shifting institutional strategies.",
+      "content": "<p>Across the crypto ecosystem, November 28 brought a mix of deepening market pessimism, high‑profile security failures, and renewed regulatory scrutiny. Bitcoin’s price stagnation is now being framed as a fundamental credibility crisis, while a massive hack at Bybit underscores lingering security gaps. At the same time, central banks in Latvia and Japan are navigating the fine line between embracing tokenisation and protecting financial stability, and major players such as Tether are reshuffling their corporate portfolios. Below we break down each story, connect the dots, and outline what the next weeks may hold for investors and developers.</p>\n<h2>1. Bitcoin not delivering: veteran questions BTC’s value</h2>\n<p>CoinDesk reports that a long‑time digital‑asset analyst has publicly declared that Bitcoin has sunk \"below rock bottom\" and is now in a sentiment trough that could erode its store‑of‑value narrative. The critique points to a prolonged sub‑$15,000 price range, dwindling miner revenue, and a sharp decline in on‑chain activity such as transaction fees and active addresses. The analyst warns that without a clear catalyst—whether macro‑economic easing, a major institutional inflow, or a technical upgrade—Bitcoin may struggle to regain its halo effect, potentially prompting capital to drift toward higher‑yielding DeFi or Layer‑2 solutions.</p>\n<h2>2. Bybit’s $1.4 billion hack post‑mortem remains sealed</h2>\n<p>Bybit confirmed that a forensic report on the $1.4 billion theft is complete, but the detailed findings will not be released publicly. CTO Rockman Zhang hinted that the report could expose tactics useful to other attackers, suggesting a strategic decision to keep the methodology private. The incident, which involved compromised hot‑wallet keys and a sophisticated phishing chain, has reignited calls for stricter custodial standards and multi‑signature safeguards across the industry. Exchanges are now under pressure to disclose more granular security audits to restore user confidence.</p>\n<h2>3. Latvia’s central bank pushes back on Bitcoin reserve plans</h2>\n<p>Latvia’s Financial and Capital Market Commission (FIU) rejected a proposal to allocate 10 % of sovereign reserves to Bitcoin, citing volatility and the need for a cautious approach to tokenisation. Simultaneously, the regulator raised the risk rating for crypto‑related firms to “medium‑high,” and introduced a temporary 10 % tax‑declaration window to improve compliance. The move signals a broader European trend of tightening oversight while still keeping the door ajar for future blockchain integration, especially in areas like digital identity and securities tokenisation.</p>\n<h2>4. Bank of Japan explores stablecoins and tokenised finance</h2>\n<p>Japan’s central bank is actively researching how stablecoins and tokenised assets could be woven into its legacy payment infrastructure. Officials are evaluating the operational risk of linking blockchain‑based money to the traditional banking system, while also weighing the speed and cost benefits of near‑instant settlement. The study could pave the way for a regulated stablecoin framework in Japan, potentially making the country a hub for cross‑border crypto payments in the Asia‑Pacific region.</p>\n<h2>5. Tether adds $10 million in Bitdeer stock after 87 % drop</h2>\n<p>Tether’s parent company, iFinex, increased its stake in Bitdeer Holdings by $10 million, bringing its total to 41.45 million shares. Although the absolute dollar amount is modest, the purchase represents a near‑10 % increase in holdings, signaling confidence in Bitdeer’s mining operations despite an 87 % price plunge. However, Bitdeer’s Class A voting power fell to 17.9 % due to share dilution, highlighting the delicate balance between strategic investment and shareholder influence.</p>\n<h2>6. CZ calls Netflix’s “The Altruists” defamation</h2>\n<p>Binance CEO Changpeng Zhao (CZ) labeled the Netflix documentary “The Altruists” as “basically defamation,” alleging that the series attempts to sway public opinion ahead of a potential pardon for FTX founder Sam Bankman‑Fried. CZ announced he is consulting lawyers, underscoring the growing intersection of crypto personalities with mainstream media narratives and the legal complexities that can arise when reputational risk meets entertainment.</p>\n<h2>7. Justin Sun urges delisting of Trump‑linked WLFI token</h2>\n<p>TRON founder Justin Sun publicly demanded that exchanges remove the WLFI token, which is tied to a venture linked to the Trump family. Sun also called for mandatory warnings, deposit restrictions, and full disclosure of fund flows. The move reflects heightened sensitivity to politically charged crypto projects and may set a precedent for how exchanges handle tokens with controversial affiliations.</p>\n<h2>8. AI usage soars but spending stalls on OpenRouter</h2>\n<p>Decrypt reports that paid AI token usage on the OpenRouter platform has surged this year as per‑token prices fell dramatically, yet total spending has barely moved since October. The disconnect challenges the assumption that lower costs automatically drive higher revenue for AI‑infrastructure providers, suggesting that developers may be experimenting with AI services without committing significant capital. This could temper expectations for near‑term AI‑related crypto token valuations.</p>\n<h2>9. Russia turns pigeons into cyborg drones</h2>\n<p>A Russian neurotechnology firm announced a commercial service offering brain‑implanted pigeons capable of remote‑commanded flight for over 10 hours. While the story reads like science‑fiction, the company is already taking orders, raising ethical and bio‑security concerns. The development illustrates how emerging biotech can intersect with crypto‑funded research, especially as venture capital flows into unconventional tech sectors.</p>\n<h2>10. Daily crypto roundup</h2>\n<p>Cointelegraph’s daily digest highlighted a broad set of market moves: Bitcoin hovering near $15,000, Ethereum’s Shanghai‑era upgrades gaining traction, a modest rebound in DeFi TVL, and mixed regulatory signals from the U.S. and EU. The roundup serves as a reminder that despite headline‑grabbing events, the market continues to process a steady stream of incremental data points.</p>\n<h2>Market Outlook</h2>\n<p>Putting the pieces together, the crypto landscape appears to be entering a phase of consolidation and risk reassessment. Bitcoin’s deepening sentiment slump could accelerate capital migration toward higher‑yielding assets such as Layer‑2 solutions (e.g., Arbitrum, Optimism) and niche DeFi protocols that offer tangible utility. Security concerns, amplified by the Bybit hack, will likely push exchanges toward more robust custodial architectures, possibly spurring a wave of third‑party audit services.</p>\n<p>Regulatory bodies in Europe and Asia are moving cautiously but decisively: Latvia’s rejection of Bitcoin reserves and Japan’s stablecoin pilot both signal that sovereigns are willing to experiment with blockchain, yet only under strict risk‑management frameworks. This duality may create a bifurcated environment where tokenised finance thrives in permissioned settings while public‑chain assets face tighter scrutiny.</p>\n<p>On the corporate side, Tether’s Bitdeer investment and CZ’s legal pushback against media portrayals illustrate that major players are still actively shaping narrative and portfolio strategies. Meanwhile, peripheral stories—AI token economics and even bio‑engineered pigeon drones—show that the crypto ecosystem continues to intersect with broader tech trends, offering both diversification opportunities and novel regulatory challenges.</p>\n<h2>Key Takeaways</h2>\n<p>• Bitcoin’s price stagnation is now being framed as a credibility crisis, potentially redirecting speculative capital to higher‑yield protocols.</p>\n<p>• The $1.4 billion Bybit hack underscores persistent security gaps; expect tighter custodial standards and more transparent audit demands.</p>\n<p>• European and Asian regulators are adopting a cautious, experimental stance: Latvia blocks sovereign Bitcoin exposure, while Japan pilots stablecoin integration.</p>\n<p>• Institutional investors like Tether remain active in the mining sector, but share dilution highlights the trade‑off between strategic stakes and voting power.</p>\n<p>• High‑profile personalities (CZ, Justin Sun) are increasingly using legal and public‑relations tools to shape market perception and policy.</p>\n<p>• Emerging tech cross‑overs—AI token usage and biotech‑crypto projects—suggest new growth vectors, though they may face slower monetisation.</p>\n<h2>Sources</h2>\n<ol>\n<li>[1] Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization — <em>CoinDesk</em></li>\n<li>[2] AI Usage Is Soaring But Spending Has Stalled. Here's What It Means — <em>Decrypt</em></li>\n<li>[3] Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking — <em>Decrypt</em></li>\n<li>[4] Tether adds $10 million in Bitdeer stock after holding through an 87% drop — <em>CoinDesk</em></li>\n<li>[5] CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers — <em>The Block</em></li>\n<li>[6] Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them — <em>Decrypt</em></li>\n<li>[7] Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it. — <em>CoinDesk</em></li>\n<li>[8] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[9] Justin Sun calls for Trump family-linked WLFI token to be delisted — <em>Cointelegraph</em></li>\n<li>[10] Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value — <em>CoinDesk</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "stablecoins",
+        "regulation",
+        "exchange",
+        "AI",
+        "market"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1795893217/xeonbit24/posts/crypto-roundup-november-28-2026-at-0213-am-ict-bitcoin-sentiment-deepens-major-e.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1795893217/xeonbit24/posts/crypto-roundup-november-28-2026-at-0213-am-ict-bitcoin-sentiment-deepens-major-e.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-november-28-2026-at-0213-am-ict-bitcoin-sentiment-deepens-major-e",
+        "width": 600,
+        "height": 450,
+        "format": "jpg",
+        "alt": "Crypto Roundup November 28, 2026 at 02:13 AM (ICT): Bitcoin sentiment deepens, major exchange hack, and regulatory rippl"
+      },
+      "sourceUrl": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "sourceTitle": "CoinDesk / Decrypt / The Block / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+          "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+          "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+          "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+          "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
+          "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
+          "source": "The Block"
+        },
+        {
+          "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
+          "url": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+          "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+          "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+          "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+          "source": "CoinDesk"
+        }
+      ],
+      "publishedAt": "2026-11-28T19:13:37.812Z",
+      "slug": "crypto-roundup-november-28-2026-at-0213-am-ict-bitcoin-sentiment-deepens-major-e"
+    },
+    {
       "id": "1795850781563",
       "title": "Crypto Roundup November 28, 2026 at 02:26 PM (ICT): USDT Supply, AI Threats, and a Busy Bitcoin Options Expiry",
       "summary": "Bitcoin’s path to recovery hinges on fresh USDT inflows while AI research raises fresh security questions. Meanwhile, a $7 billion options expiry and renewed whale buying add volatility, and institutional interest grows with a new crypto index ETF.",
@@ -34784,15 +34865,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/382287/intel-stock-suffers-worst-crash-in-50-years-as-weak-forecast-overshadows-ai-chip-demand",
-    "https://decrypt.co/382282/crypto-hacks-buy-bitcoin-proxies-stock-market-wall-street",
-    "https://www.coindesk.com/business/2026/10/30/experts-divided-over-binance-hack-asset-freezes-warn-recovery-is-another-matter",
-    "https://decrypt.co/382276/reddit-stock-plunges-30-googles-ai-search",
-    "https://www.coindesk.com/business/2026/11/01/a-stolen-iphone-usd14-000-in-losses-and-london-s-crypto-theft-problem",
-    "https://www.coindesk.com/business/2026/10/31/traders-are-already-placing-leveraged-bets-on-anthropic-s-ipo-using-crypto-contracts",
-    "https://cointelegraph.com/news/binance-hack-90-percent-replenished?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/markets/bitcoin-binance-hack-strive-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/defi/2026-10-31-hackers-hijack-a-dozen-defi-websites-all-registered-with-name-com-and-steal-about-138000-432251",
     "https://www.coindesk.com/business/2026/10/31/binance-says-it-has-replaced-90-of-stolen-crypto-after-massive-usd6-3-billion-breach",
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/382306/binance-hack-everything-you-need-to-know",
@@ -35283,10 +35355,18 @@
     "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
     "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
     "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says"
+    "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
+    "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+    "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+    "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+    "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+    "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
+    "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
+    "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+    "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
   ],
   "publishedBatchKeys": [
-    "https://www.theblock.co/news/regulation/2026-08-19-congress-can-still-land-this-plane-crypto-bill-ethics-talks-stall-democratic-sen-gallego-412272|https://www.coindesk.com/markets/2026/08/19/bitcoin-briefly-hits-usd70-000-for-the-first-time-since-june-here-is-why|https://decrypt.co/376030/bitcoin-rally-flips-markets-bearish-coin-flip",
     "https://www.coindesk.com/web3/2026/08/20/optimism-funded-team-s-deciding-vote-shifts-usd49-million-in-op-tokens-away-from-users|https://www.coindesk.com/markets/2026/08/20/ripple-linked-xrp-jumps-15-as-data-shows-banker-hours-onchain-pattern|https://www.theblock.co/news/business/2026-08-20-openledger-ram-kumar-agentic-payments-crypto-ai-killer-app-412313",
     "https://www.theblock.co/news/regulation/2026-08-20-cme-ceo-terrence-duffy-trades-barbs-with-cftcs-selig-and-kalshis-coo-over-prediction-market-oversight-412397|https://decrypt.co/376158/tensions-flare-cme-kalshi-clash-prediction-markets-dc|https://cointelegraph.com/markets/bitcoin-breaks-200-day-moving-average?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/tech/2026/08/21/coldcard-ships-firmware-after-usd114-million-bitcoin-theft-says-ai-helped-catch-more-bugs|https://www.theblock.co/news/web3/2026-08-21-ai-adoption-in-crypto-crime-trm-412297|https://cointelegraph.com/news/standard-chartered-100k-bitcoin-2026-prediction-low?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -35485,6 +35565,7 @@
     "https://cointelegraph.com/news/japan-tighter-oversight-defi-self-custodial-wallets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/384066/before-the-sell-off-ai-stocks-showed-dot-com-level-bubble-signals-study|https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051|https://www.coindesk.com/markets/2026/11/27/monero-suffers-biggest-single-day-slide-in-over-5-months-here-s-why|https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market|https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-    "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims"
+    "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
+    "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization|https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter|https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking"
   ]
 }
