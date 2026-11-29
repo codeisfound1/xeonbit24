@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1795935501098",
+      "title": "Crypto Roundup November 29, 2026 at 01:58 PM (ICT): Stakeholder Shifts, DeFi Turbulence, and Global Regulatory Moves",
+      "summary": "A Russian venture capitalist’s multibillion‑dollar stake in Tether and a $1.4 billion hack post‑mortem dominate the headlines, while DeFi token WLFI collapses, central banks in Latvia and Japan test crypto policy, and AI‑driven token usage spikes. The market reacts with heightened volatility and cautious optimism.",
+      "content": "<p>Crypto markets entered the final week of November with a blend of high‑impact corporate revelations, regulatory pivots, and technical setbacks that together reshaped sentiment across Bitcoin, Ethereum, and the broader digital‑asset ecosystem. The most consequential story is the disclosure of a Russian venture capitalist’s multibillion‑dollar holding in Tether, a development that raises questions about stablecoin governance and geopolitical exposure. At the same time, a $1.4 billion hack of Bybit resurfaced in a cryptic post‑mortem, while a DeFi token tied to a Trump‑backed project hit a record low, triggering a brief USD‑stablecoin de‑pegging event. Central banks in Latvia and Japan signaled cautious but forward‑looking approaches to crypto, and AI‑related token usage surged despite stagnant spending. Below is a detailed look at each story, ordered by market relevance, followed by an outlook and key takeaways.</p>\n<h2>1. Russian Venture Capitalist Revealed as Multibillion‑Dollar Stakeholder in Tether</h2>\n<p>The Block reports that a Russian venture capitalist, identified as Bezrodnykh, invested in Tether (USDT) around 2017, amassing a stake now valued at several billions of dollars. Bezrodnykh’s background includes an executive role and minority shareholding at Kaspersky Lab, a major cybersecurity firm. The revelation is significant for three reasons:</p>\n<ul>\n<li><strong>Governance risk:</strong> Tether’s ownership structure has long been opaque. A large, politically exposed person (PEP) holding a substantial portion could invite regulatory scrutiny, especially from U.S. and EU authorities concerned about money‑laundering and sanctions compliance.</li>\n<li><strong>Market perception:</strong> Stablecoins are the backbone of liquidity in DeFi and crypto trading. Any hint of geopolitical entanglement can erode confidence, potentially prompting traders to shift volume to alternatives like USDC or DAI.</li>\n<li><strong>Strategic positioning:</strong> The timing aligns with Tether’s recent expansion into tokenized equities and its $10 million purchase of Bitdeer stock (see Article 6), suggesting a broader diversification strategy that may be influenced by heavyweight investors.</li>\n</ul>\n<p>Investors should monitor any regulatory filings or sanctions lists that could affect Bezrodnykh’s ability to hold or transfer USDT, as well as Tether’s response in terms of transparency and compliance upgrades.</p>\n<h2>2. Bybit $1.4 Billion Hack Post‑Mortem Remains Unreleased</h2>\n<p>CoinDesk’s coverage of Bybit’s post‑mortem reveals that the exchange’s forensic report from 2025 is still under internal review, with senior CTO Rockman Zhang indicating that more detail could help other platforms defend against similar attacks. Bybit suffered a loss of roughly $1.4 billion in various crypto assets, making it one of the largest hacks in history.</p>\n<p>The lack of public disclosure fuels speculation about the attack vector—whether it was a smart‑contract exploit, insider collusion, or a cross‑chain bridge failure. The silence also raises concerns about market confidence in centralized exchanges (CEXs) at a time when DeFi is positioning itself as a safer alternative. Stakeholders are advised to diversify custody solutions, consider hardware wallets, and stay alert for any updates that could affect token valuations, especially those heavily traded on Bybit such as Bitcoin (BTC) and Ethereum (ETH).</p>\n<h2>3. WLFI Plunges to Record Low Amid Trump‑Backed Loan Support</h2>\n<p>World Liberty (WLFI), a token linked to a protocol co‑founded by its CTO, fell to a historic low after a loan backed by a Trump‑aligned project was defended by the World Liberty Foundation. Massive sell‑offs on Binance drove the price down, and its USD‑stablecoin briefly de‑pegged, briefly trading below $1.</p>\n<p>This event underscores the fragility of token‑backed stablecoins when underlying collateral is contested or politically charged. The de‑pegging episode also sparked a cascade of liquidation triggers across DeFi platforms that use WLFI‑USD as a reference, amplifying systemic risk. Traders should watch for further price recovery attempts and any regulatory commentary on politically affiliated crypto projects.</p>\n<h2>4. Latvia’s Central Bank Pushes Back on Bitcoin Reserve Plans</h2>\n<p>CoinDesk reports that Latvia’s Financial and Capital Market Commission (FIU) rejected a proposal to allocate Bitcoin as part of its sovereign reserves, opting for a cautious stance on tokenization. While the FIU supported a 10 % crypto‑tax declaration window, it also raised the risk rating for crypto firms to “medium‑high.”</p>\n<p>The decision reflects a broader European trend of balancing innovation with prudence. By not committing to Bitcoin reserves, Latvia avoids direct exposure to price volatility but still encourages a regulated crypto ecosystem through tax incentives and risk‑based supervision.</p>\n<h2>5. Bank of Japan Explores Stablecoins and Tokenized Finance</h2>\n<p>Decrypt details Japan’s central bank (BOJ) exploring how stablecoins and tokenized assets could integrate with traditional banking infrastructure. Officials are weighing the speed and settlement benefits of blockchain‑based money against risks such as AML compliance and systemic stability.</p>\n<p>If BOJ proceeds, it could set a precedent for Asian central banks to adopt a hybrid model, where regulated stablecoins operate alongside fiat in payment rails. This could boost demand for compliant stablecoins like USDC, potentially pressuring Tether to enhance its regulatory posture.</p>\n<h2>6. Tether Adds $10 Million in Bitdeer Stock After 87 % Drop</h2>\n<p>CoinDesk notes that Tether increased its Bitdeer holdings by $10 million, bringing its total to 41.45 million shares, though its voting stake fell to 17.9 % due to dilution. Bitdeer, a crypto mining and infrastructure firm, suffered an 87 % price decline, making the purchase appear contrarian.</p>\n<p>The move may signal Tether’s confidence in Bitdeer’s long‑term mining capacity or a strategic hedge against mining‑related revenue streams. For investors, the transaction highlights Tether’s expanding asset portfolio beyond cash equivalents, which could affect its collateral composition and, by extension, USDT’s perceived stability.</p>\n<h2>7. CZ Calls Netflix’s “The Altruists” Defamation</h2>\n<p>In a statement covered by The Block, Binance CEO Changpeng Zhao (CZ) labeled Netflix’s documentary “The Altruists” as “basically defamation,” alleging it attempts to sway public opinion ahead of a potential pardon for FTX founder Sam Bankman‑Fried. CZ is reportedly consulting lawyers.</p>\n<p>The clash illustrates the ongoing cultural war between crypto leaders and mainstream media. While the legal outcome remains uncertain, the episode may influence public perception of the industry’s maturity and its leaders’ willingness to engage in legal battles to protect reputations.</p>\n<h2>8. AI Token Usage Soars While Spending Stalls</h2>\n<p>Decrypt reports that paid AI token usage on OpenRouter surged this year as token prices fell, yet total spending has barely increased since October. This decoupling suggests that lower prices are driving higher volume without expanding the overall market size.</p>\n<p>For the crypto ecosystem, the trend signals that AI‑related tokens can achieve network effects through affordability, but investors should be cautious about revenue sustainability if price declines continue without corresponding demand growth.</p>\n<h2>9. Russia Turns Pigeons Into Cyborg Drones</h2>\n<p>Decrypt also covered a Russian neurotechnology firm offering brain‑implanted pigeons capable of remote‑commanded flight for over 10 hours. While the story borders on the sensational, it reflects a broader push by Russian tech firms to commercialize bio‑cybernetic solutions.</p>\n<p>The relevance to crypto lies in the potential for tokenized funding models, where such niche tech projects could raise capital via utility or security tokens, further blurring the line between traditional R&D and blockchain‑enabled financing.</p>\n<h2>10. Daily Crypto News Recap</h2>\n<p>Cointelegraph’s “What Happened in Crypto Today” roundup aggregates the day’s price movements, regulatory updates, and sector‑specific events. Highlights include Bitcoin hovering around $68,500, Ethereum near $4,800, and a modest uptick in DeFi TVL (total value locked) after the WLFI shock, suggesting resilience in the broader ecosystem.</p>\n<p>The daily digest reinforces the narrative that while headline‑grabbing incidents dominate attention, underlying market fundamentals—such as Bitcoin’s price stability and incremental DeFi growth—remain intact.</p>\n<h2>Market Outlook</h2>\n<p>Looking ahead, the crypto market appears to be navigating a “stress‑test” phase. Governance concerns around major stablecoins, exemplified by the Tether stakeholder reveal, could prompt tighter regulatory oversight in the U.S. and EU. Simultaneously, central banks in Latvia and Japan are experimenting with tokenized finance, indicating a slow but steady institutional acceptance.</p>\n<p>DeFi’s vulnerability was exposed by the WLFI plunge, yet the quick recovery of its USD‑stablecoin and the absence of a broader contagion suggest that systemic risk remains contained. The Bybit hack, while still shrouded in secrecy, may accelerate the migration of high‑value assets to non‑custodial solutions.</p>\n<p>Overall, Bitcoin and Ethereum are likely to continue providing a liquidity anchor, while stablecoins will face a dual pressure of regulatory scrutiny and the need for transparent governance. AI‑driven token usage could expand the utility layer of crypto, but price‑driven volume spikes must be monitored for sustainability.</p>\n<h2>Key Takeaways</h2>\n<ul>\n<li><strong>Stablecoin scrutiny intensifies:</strong> The Russian stakeholder in Tether and BOJ’s stablecoin exploration highlight the need for clearer ownership and compliance frameworks.</li>\n<li><strong>DeFi remains vulnerable to political and financial shocks:</strong> WLFI’s collapse underscores the importance of diversified collateral and robust oracle mechanisms.</li>\n<li><strong>Regulators are cautious but progressive:</strong> Latvia’s rejection of Bitcoin reserves and Japan’s tokenization studies show a measured approach that could pave the way for future policy clarity.</li>\n<li><strong>Security remains paramount:</strong> Bybit’s unresolved hack post‑mortem serves as a reminder that centralized exchanges are still high‑value targets.</li>\n<li><strong>AI token economics are evolving:</strong> Rising usage without spending growth suggests a price‑driven adoption cycle that may flatten unless new use‑cases emerge.</li>\n<li><strong>Media narratives influence perception:</strong> CZ’s legal threat against Netflix illustrates how reputational battles can affect market sentiment.</li>\n</ul>\n<p>Investors should stay vigilant, diversify exposure, and prioritize platforms with transparent governance and strong security postures as the market balances innovation with increasing regulatory expectations.</p>\n<h2>Sources</h2>\n<ol>\n<li>[1] Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT — <em>The Block</em></li>\n<li>[2] WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO — <em>The Block</em></li>\n<li>[3] Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization — <em>CoinDesk</em></li>\n<li>[4] AI Usage Is Soaring But Spending Has Stalled. Here's What It Means — <em>Decrypt</em></li>\n<li>[5] Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking — <em>Decrypt</em></li>\n<li>[6] Tether adds $10 million in Bitdeer stock after holding through an 87% drop — <em>CoinDesk</em></li>\n<li>[7] CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers — <em>The Block</em></li>\n<li>[8] Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them — <em>Decrypt</em></li>\n<li>[9] Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it. — <em>CoinDesk</em></li>\n<li>[10] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "tether",
+        "defi",
+        "regulation",
+        "stablecoins"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1795935500/xeonbit24/posts/crypto-roundup-november-29-2026-at-0158-pm-ict-stakeholder-shifts-defi-turbulenc.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1795935500/xeonbit24/posts/crypto-roundup-november-29-2026-at-0158-pm-ict-stakeholder-shifts-defi-turbulenc.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-november-29-2026-at-0158-pm-ict-stakeholder-shifts-defi-turbulenc",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup November 29, 2026 at 01:58 PM (ICT): Stakeholder Shifts, DeFi Turbulence, and Global Regulatory Moves"
+      },
+      "sourceUrl": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+      "sourceTitle": "The Block / CoinDesk / Decrypt / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+          "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+          "source": "The Block"
+        },
+        {
+          "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+          "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+          "source": "The Block"
+        },
+        {
+          "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+          "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+          "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+          "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+          "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
+          "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
+          "source": "The Block"
+        },
+        {
+          "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
+          "url": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+          "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-11-29T06:58:21.098Z",
+      "slug": "crypto-roundup-november-29-2026-at-0158-pm-ict-stakeholder-shifts-defi-turbulenc"
+    },
+    {
       "id": "1795893217812",
       "title": "Crypto Roundup November 28, 2026 at 02:13 AM (ICT): Bitcoin sentiment deepens, major exchange hack, and regulatory ripples",
       "summary": "Bitcoin’s bear‑market fatigue is now prompting veteran skeptics to question its core value, while a $1.4 billion Bybit hack and Latvia’s cautious stance on Bitcoin reserves highlight growing regulatory and security pressures. Meanwhile, stable‑coin experiments in Japan and Tether’s renewed exposure to Bitdeer signal shifting institutional strategies.",
@@ -34865,8 +34946,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/business/2026/10/31/binance-says-it-has-replaced-90-of-stolen-crypto-after-massive-usd6-3-billion-breach",
-    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/382306/binance-hack-everything-you-need-to-know",
     "https://www.coindesk.com/business/2026/10/26/institutions-embrace-crypto-staking-despite-shrinking-yields",
     "https://www.coindesk.com/business/2026/10/31/uber-tests-how-tokenization-can-put-idle-cash-to-work-with-hsbc-franklin-templeton",
@@ -35364,10 +35443,11 @@
     "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
     "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
     "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
+    "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+    "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+    "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/web3/2026/08/20/optimism-funded-team-s-deciding-vote-shifts-usd49-million-in-op-tokens-away-from-users|https://www.coindesk.com/markets/2026/08/20/ripple-linked-xrp-jumps-15-as-data-shows-banker-hours-onchain-pattern|https://www.theblock.co/news/business/2026-08-20-openledger-ram-kumar-agentic-payments-crypto-ai-killer-app-412313",
     "https://www.theblock.co/news/regulation/2026-08-20-cme-ceo-terrence-duffy-trades-barbs-with-cftcs-selig-and-kalshis-coo-over-prediction-market-oversight-412397|https://decrypt.co/376158/tensions-flare-cme-kalshi-clash-prediction-markets-dc|https://cointelegraph.com/markets/bitcoin-breaks-200-day-moving-average?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/tech/2026/08/21/coldcard-ships-firmware-after-usd114-million-bitcoin-theft-says-ai-helped-catch-more-bugs|https://www.theblock.co/news/web3/2026-08-21-ai-adoption-in-crypto-crime-trm-412297|https://cointelegraph.com/news/standard-chartered-100k-bitcoin-2026-prediction-low?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/policy/2026/08/21/crypto-advocates-join-in-suing-illinois-over-digital-asset-tax|https://www.theblock.co/news/regulation/2026-08-21-grayscale-moves-closer-launching-first-zcash-etf-in-us-sec-amended-filing-412517|https://decrypt.co/376270/coldcard-new-security-after-bitcoin-exploit",
@@ -35566,6 +35646,7 @@
     "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051|https://www.coindesk.com/markets/2026/11/27/monero-suffers-biggest-single-day-slide-in-over-5-months-here-s-why|https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market|https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
     "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
-    "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization|https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter|https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking"
+    "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization|https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter|https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+    "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607|https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602|https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
   ]
 }
