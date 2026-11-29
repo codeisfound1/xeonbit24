@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1795981095798",
+      "title": "Crypto Roundup November 29, 2026 at 02:38 AM (ICT): Market Turbulence, AI Scrutiny, and Regulatory Pressure",
+      "summary": "Bitcoin ETFs recorded a record $5.5 bn outflow, AI breakthroughs sparked security reviews, and a multibillion‑dollar stake in Tether was exposed. Combined, these events highlight heightened volatility, growing regulatory focus, and the accelerating intersection of AI and crypto.",
+      "content": "<p>November 29, 2026 was a whirlwind for the crypto ecosystem. Record outflows from U.S. spot Bitcoin ETFs signaled waning investor confidence, while a new cryptographer review group was formed amid rumors of AI‑driven encryption breakthroughs. At the same time, high‑profile controversies—from a Netflix dramatization of the FTX saga to a massive USDT exploit on BNB Chain—underscored the sector’s ongoing security and reputational challenges. This roundup dissects each headline, draws connections across themes, and projects how these dynamics may shape the market in the coming weeks.</p>\n<h2>1. Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November</h2>\n<p>U.S. spot Bitcoin exchange‑traded funds (ETFs) saw a staggering $5.5 bn leave the products in November, eclipsing the previous high of $4.51 bn set in June. The outflows spanned eight consecutive days, reflecting a broader risk‑off sentiment as investors re‑allocate capital toward higher‑yielding assets and safe‑haven currencies amid macro‑economic uncertainty. While the ETFs remain the most accessible on‑ramp for retail investors, the scale of the withdrawal suggests that confidence in Bitcoin’s short‑term price trajectory is eroding. Analysts point to tightening monetary policy, lingering concerns over regulatory clarity, and the recent surge in alternative crypto‑linked products as key drivers.</p>\n<h2>2. Top Cryptographers Form Review Group as Rumors Swirl Over AI Breakthroughs in Encryption</h2>\n<p>A 21‑member panel of leading cryptographers from Stanford, MIT, and Johns Hopkins was convened to assess potential threats posed by emerging AI techniques that claim to weaken modern encryption. While Coinbase publicly stated it has found no immediate risk to crypto assets, the formation of the group signals industry vigilance. If AI can indeed accelerate cryptanalysis, the foundational security of blockchain signatures and smart contracts could be at stake, prompting a possible wave of protocol upgrades and post‑quantum research.</p>\n<h2>3. Russian Venture Capitalist Revealed as Multibillion‑Dollar Stakeholder in Tether</h2>\n<p>The Block uncovered that Russian VC Anatoly Bezrodnykh, a former Kaspersky Lab executive, holds a multibillion‑dollar position in Tether (USDT) dating back to 2017. The revelation adds a geopolitical layer to the already contentious debate over stablecoin transparency and governance. Regulators in the U.S. and EU have been probing Tether’s reserves; the discovery of a high‑profile Russian investor may intensify calls for stricter disclosure requirements and could affect USDT’s perception as a “risk‑free” anchor.</p>\n<h2>4. Pots Money IBS Exploit Drains $5.71 M in USDT on BNB Chain</h2>\n<p>Security firm PeckShieldAlert reported a sophisticated exploit of the IBS (Instant Bridge Service) protocol on BNB Chain, siphoning $5.71 million worth of USDT. The stolen funds remain locked in a single wallet, and the IBS token price plunged 100 %. The incident underscores the persistent vulnerabilities in cross‑chain bridges and the need for rigorous audits, especially as DeFi platforms chase higher yields through rapid interoperability.</p>\n<h2>5. Binance Founder CZ Blasts ‘Outrageously False’ Netflix FTX Show ‘The Altruists’</h2>\n<p>During Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao (CZ) condemned Netflix’s dramatized series “The Altruists,” calling its portrayal of the FTX collapse “outrageously false.” CZ’s outburst reflects the broader industry frustration with media narratives that oversimplify complex fraud cases. While the show may boost mainstream awareness, it also risks cementing misconceptions that could influence regulatory attitudes toward exchanges.</p>\n<h2>6. AI Agents Can Already Move Money — Who Is Accountable When They Get It Wrong?</h2>\n<p>Cointelegraph’s opinion piece explored the emerging legal gray area as autonomous AI agents execute financial transactions. With AI‑driven trading bots and robo‑advisors already handling billions of dollars, the question of liability becomes critical. The article argues for a hybrid governance model where human oversight remains mandatory, and regulators develop standards for AI‑generated financial decisions.</p>\n<h2>7. Crypto ATM Kiosks Face Potential January Deadline in Massachusetts</h2>\n<p>Massachusetts regulators are considering a January deadline that could force crypto ATM operators to obtain new licenses or cease operations. The move follows several consumer‑protection complaints where scammers used ATM kiosks to launder illicit funds. The tightening of on‑ramps may reduce convenience for casual users but could improve overall ecosystem integrity.</p>\n<h2>8. What Is Qwen? A Guide to Alibaba’s AI Model Family</h2>\n<p>Decrypt detailed Alibaba’s Qwen series, a family of AI models ranging from lightweight chatbots to trillion‑parameter agents that now surpass Meta’s Llama in benchmark performance. While not directly crypto‑related, the rapid advancement of such models could accelerate AI integration in blockchain analytics, smart‑contract auditing, and on‑chain data processing, amplifying both efficiency and security concerns.</p>\n<h2>9. Musk Says Google Is Interested in Renting More Computing Capacity from SpaceX</h2>\n<p>Elon Musk revealed that Google is negotiating additional compute capacity from SpaceX’s satellite‑based data centers to support AI workloads. The partnership highlights the growing demand for decentralized, high‑throughput infrastructure—a trend that could benefit blockchain projects seeking scalable, low‑latency networks for layer‑2 solutions and decentralized storage.</p>\n<h2>10. Here’s What Happened in Crypto Today</h2>\n<p>Cointelegraph’s daily roundup summarized the day’s price movements, regulatory updates, and DeFi developments. Key takeaways included a modest rebound in Ethereum after a brief dip, continued pressure on altcoins from the Bitcoin ETF outflows, and renewed discussions around AML compliance for crypto‑related services. While the piece is a digest, it reinforces the interconnected nature of market sentiment across assets.</p>\n<h2>Market Outlook</h2>\n<p>Short‑term volatility is likely to persist. The record ETF outflows suggest a liquidity contraction that could depress Bitcoin’s price below $30,000 in the next 4‑6 weeks, especially if macro‑economic data remains bearish. However, the formation of the cryptographer review group and heightened scrutiny of AI‑driven threats may catalyze a wave of security‑focused upgrades, potentially attracting institutional capital that values robust risk management. Stablecoins, particularly USDT, could face regulatory headwinds after the Russian stakeholder disclosure, prompting a shift toward more transparent alternatives like USDC.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Investor confidence in Bitcoin ETFs is weakening, driving historic outflows and price pressure.</li><li>AI’s dual role—as a potential encryption disruptor and a tool for blockchain innovation—will dominate security discussions.</li><li>Regulatory focus intensifies on on‑ramps (crypto ATMs) and stablecoin governance, with geopolitical factors adding complexity.</li><li>High‑profile media portrayals (e.g., Netflix’s “The Altruists”) can shape public perception and influence policy, prompting industry pushback.</li><li>Cross‑chain bridge exploits remain a critical risk; rigorous audits and insurance solutions are becoming essential for DeFi participants.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption — <em>CoinDesk</em></li>\n<li>[2] Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November — <em>Decrypt</em></li>\n<li>[3] What Is Qwen? A Guide to Alibaba’s AI Model Family — <em>Decrypt</em></li>\n<li>[4] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[5] Crypto ATM kiosks face potential January deadline in Massachusetts: Report — <em>Cointelegraph</em></li>\n<li>[6] Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’ — <em>CoinDesk</em></li>\n<li>[7] AI agents can already move money — who is accountable when they get it wrong? — <em>Cointelegraph</em></li>\n<li>[8] Pots Money IBS exploit drains $5.71M in USDT on BNB Chain — <em>Cointelegraph</em></li>\n<li>[9] Musk says Google is interested in renting more computing capacity from SpaceX — <em>Cointelegraph</em></li>\n<li>[10] Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "defi",
+        "regulation",
+        "ai",
+        "market"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1795981095/xeonbit24/posts/crypto-roundup-november-29-2026-at-0238-am-ict-market-turbulence-ai-scrutiny-and.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1795981095/xeonbit24/posts/crypto-roundup-november-29-2026-at-0238-am-ict-market-turbulence-ai-scrutiny-and.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-november-29-2026-at-0238-am-ict-market-turbulence-ai-scrutiny-and",
+        "width": 800,
+        "height": 419,
+        "format": "jpg",
+        "alt": "Crypto Roundup November 29, 2026 at 02:38 AM (ICT): Market Turbulence, AI Scrutiny, and Regulatory Pressure"
+      },
+      "sourceUrl": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "sourceTitle": "CoinDesk / Decrypt / Cointelegraph / The Block",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+          "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+          "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+          "source": "Decrypt"
+        },
+        {
+          "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+          "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+          "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+          "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "AI agents can already move money — who is accountable when they get it wrong?",
+          "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+          "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+          "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+          "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-11-29T19:38:15.798Z",
+      "slug": "crypto-roundup-november-29-2026-at-0238-am-ict-market-turbulence-ai-scrutiny-and"
+    },
+    {
       "id": "1795935501098",
       "title": "Crypto Roundup November 29, 2026 at 01:58 PM (ICT): Stakeholder Shifts, DeFi Turbulence, and Global Regulatory Moves",
       "summary": "A Russian venture capitalist’s multibillion‑dollar stake in Tether and a $1.4 billion hack post‑mortem dominate the headlines, while DeFi token WLFI collapses, central banks in Latvia and Japan test crypto policy, and AI‑driven token usage spikes. The market reacts with heightened volatility and cautious optimism.",
@@ -34946,15 +35027,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/382306/binance-hack-everything-you-need-to-know",
-    "https://www.coindesk.com/business/2026/10/26/institutions-embrace-crypto-staking-despite-shrinking-yields",
-    "https://www.coindesk.com/business/2026/10/31/uber-tests-how-tokenization-can-put-idle-cash-to-work-with-hsbc-franklin-templeton",
-    "https://www.coindesk.com/policy/2026/10/31/fbi-confirms-north-korea-s-role-in-usd6-billion-binance-hack-asks-defi-community-to-block-btc-eth-sol-addresses",
-    "https://www.coindesk.com/opinion/2026/10/31/bitcoin-s-white-paper-turns-18-and-small-businesses-are-still-paying-for-the-bailouts-it-answered",
-    "https://www.coindesk.com/tech/2026/11/01/ai-agents-bypassed-crypto-spending-limits-without-human-approval-researchers-find-in-a-new-test",
-    "https://www.theblock.co/news/business/2026-11-01-binance-sees-3-64-billion-in-net-outflows-after-reopening-withdrawals-following-record-hack-432259",
-    "https://decrypt.co/382309/bitcoin-etf-investors-exits-record-binance-hack",
-    "https://www.coindesk.com/policy/2026/11/01/the-key-races-to-watch-for-the-2026-election",
     "https://www.coindesk.com/business/2026/11/01/crypto-card-startups-are-racking-up-losses-just-to-buy-your-loyalty-with-big-rewards",
     "https://decrypt.co/382295/how-to-run-ai-model-locally-why-you-might-want",
     "https://www.coindesk.com/policy/2026/11/01/crypto-pacs-made-big-republican-push-in-final-weeks-before-november-3-election",
@@ -35445,10 +35517,18 @@
     "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
     "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
-    "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+    "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+    "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+    "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+    "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+    "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.theblock.co/news/regulation/2026-08-20-cme-ceo-terrence-duffy-trades-barbs-with-cftcs-selig-and-kalshis-coo-over-prediction-market-oversight-412397|https://decrypt.co/376158/tensions-flare-cme-kalshi-clash-prediction-markets-dc|https://cointelegraph.com/markets/bitcoin-breaks-200-day-moving-average?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/tech/2026/08/21/coldcard-ships-firmware-after-usd114-million-bitcoin-theft-says-ai-helped-catch-more-bugs|https://www.theblock.co/news/web3/2026-08-21-ai-adoption-in-crypto-crime-trm-412297|https://cointelegraph.com/news/standard-chartered-100k-bitcoin-2026-prediction-low?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/policy/2026/08/21/crypto-advocates-join-in-suing-illinois-over-digital-asset-tax|https://www.theblock.co/news/regulation/2026-08-21-grayscale-moves-closer-launching-first-zcash-etf-in-us-sec-amended-filing-412517|https://decrypt.co/376270/coldcard-new-security-after-bitcoin-exploit",
     "https://www.coindesk.com/business/2026/08/22/bitcoin-and-ether-bears-get-decimated-amid-squeeze-led-rally-and-musk-s-x-wants-to-pay-creators-in-stablecoins-crypto-week-in-5-stories|https://www.coindesk.com/markets/2026/08/22/zcash-tops-usd800-for-first-time-since-2016|https://www.coindesk.com/markets/2026/08/22/how-a-treasury-buyback-tweak-helped-bitcoin-surge-nearly-25-in-days",
@@ -35647,6 +35727,7 @@
     "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market|https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
     "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
     "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization|https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter|https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-    "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607|https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602|https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
+    "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607|https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602|https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+    "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption|https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion|https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family"
   ]
 }
