@@ -1,6 +1,86 @@
 {
   "posts": [
     {
+      "id": "1796024756729",
+      "title": "Crypto Roundup November 30, 2026 at 02:45 PM (ICT): Bitcoin rebounds, Ripple upgrades, and AI‑driven security concerns dominate",
+      "summary": "Bitcoin surged past $60,000 amid an AI‑fuelled rally in Asian equities, while Ripple secured governance approval for its on‑ledger lending system. Parallel stories of AI‑related cryptographic threats, regulatory moves in Russia and the U.S., and a high‑profile SpaceX‑Tesla merger rumor underscore a market in transition.",
+      "content": "<p>November 30 was a busy day for the crypto ecosystem. A fresh climb in Bitcoin above the $60k mark signaled renewed risk appetite, especially in Asia, while Ripple’s governance vote unlocked a new lending layer on the XRP Ledger. At the same time, breakthroughs in AI and quantum research sparked fresh security debates, and regulatory actions in Russia, the United States, and beyond reminded participants that policy risk remains a core driver. Below we break down the ten most relevant stories, assess their implications, and sketch the market outlook for the coming weeks.</p>\n<h2>1. Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks</h2>\n<p>Bitcoin rallied to $60,200, buoyed by a broader AI‑driven surge in Asian equity markets. South Korean indices jumped nearly 4% after officials pledged to expand a market‑stabilisation fund, creating a spill‑over effect that lifted risk assets, including crypto. Zcash (ZEC) and Hypercore (HYPE) led the alt‑coin rally, indicating that investors are rotating into privacy‑focused and high‑throughput projects. The price action suggests that macro‑level AI hype can still act as a catalyst for crypto, especially when paired with supportive fiscal signals from regional governments.</p>\n<h2>2. Ripple's lending system wins enough votes to bring interest payments to XRP Ledger</h2>\n<p>Ripple secured the necessary governance votes to activate its on‑ledger lending protocol. The upgrade enables XRP and stablecoin holders to fund vetted off‑chain business loans, with the first lenders already lined up. By embedding interest‑bearing functionality directly into the ledger, Ripple aims to increase utility for XRP holders and attract institutional capital seeking yield in a low‑interest‑rate environment. The move also differentiates the XRP Ledger from competing smart‑contract platforms that rely on external DeFi bridges.</p>\n<h2>3. Anthropic lattice breakthrough report, K‑shaped crypto recovery: Hodler’s Digest</h2>\n<p>Rumors that advanced AI models could break lattice‑based or RSA cryptography have intensified after Anthropic released a technical report hinting at a “lattice breakthrough.” Ethereum developers responded by prioritising post‑quantum defenses, accelerating research into zk‑STARKs and lattice‑resistant signatures. While the claims remain unverified, the episode highlights growing awareness that AI‑driven cryptanalysis could reshape security assumptions across blockchain networks.</p>\n<h2>4. Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says</h2>\n<p>Latvian financial investigators reported that Russia’s crypto activity has shifted toward more sophisticated evasion structures following U.S. sanctions. The A7 network, still active despite a U.S. designation, now leverages decentralized mixers and cross‑border wallet aggregators to obscure flows. The analysis underscores that sanctions can disrupt, but not eliminate, illicit crypto use, and that regulatory coordination across the EU remains essential.</p>\n<h2>5. Prediction market court moves will take some time: State of Crypto</h2>\n<p>Two U.S. states attempted to block the prediction‑market platform Kalshi from operating within their borders, with one state succeeding in a preliminary injunction. The legal battles illustrate the fragmented regulatory landscape for novel financial products that blend betting, derivatives, and blockchain. While the immediate impact on Kalshi’s user base is modest, the cases could set precedents for how states treat decentralized prediction markets.</p>\n<h2>6. CZ‑backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years</h2>\n<p>YZi Labs, an investment vehicle backed by Binance CEO Changpeng Zhao, allocated $242 million to robotics ventures, surpassing the $224 million it deployed across 87 crypto and blockchain projects. The shift signals a diversification trend among major crypto investors, who are seeking exposure to physical‑world automation as a hedge against regulatory uncertainty in digital assets.</p>\n<h2>7. Leading cryptography researchers launch group for disclosing cryptographic breaks</h2>\n<p>A coalition of top cryptographers, including Anthropic engineer Steve Weis, announced a formal disclosure framework for newly discovered cryptographic weaknesses. Although the group is not affiliated with Anthropic, its formation reflects growing concern that AI‑accelerated research could uncover practical attacks on current encryption standards, prompting proactive coordination between academia, industry, and blockchain developers.</p>\n<h2>8. SpaceX, Tesla merger could come as early as year‑end: WSJ</h2>\n<p>According to the Wall Street Journal, a potential merger between SpaceX and Tesla could be finalized before year‑end, creating a $3.4 trillion entity. While the deal is speculative, the news has already influenced crypto sentiment, as investors anticipate massive capital flows into space‑tech and electric‑vehicle sectors—areas that increasingly intersect with blockchain through satellite‑based internet (Starlink) and tokenised energy markets.</p>\n<h2>9. Buda says hacker accessed 190K customers’ data by guessing a password</h2>\n<p>Latin American exchange Buda disclosed a breach affecting 190,000 user records after a hacker guessed a weak administrative password. The incident did not compromise funds or wallets, but it underscores the importance of robust identity‑and‑access management (IAM) practices for exchanges operating in emerging markets where regulatory oversight may be lighter.</p>\n<h2>10. Here’s what happened in crypto today</h2>\n<p>Cointelegraph’s daily roundup compiled the day’s headline events, from Bitcoin’s price bounce to regulatory updates in Russia and the United States. While the piece serves as a useful digest, the deeper market narrative emerges from the individual stories above, which collectively illustrate a market balancing technical innovation, regulatory pressure, and macro‑economic optimism.</p>\n<h2>Market Outlook</h2>\n<p>In the short term, Bitcoin’s breach of the $60k barrier suggests that AI‑driven equity rallies can act as a catalyst for crypto risk‑on sentiment, especially in Asia where capital flows are more fluid. Ripple’s lending activation may attract yield‑seeking investors, potentially boosting XRP’s price and on‑chain activity. However, heightened attention to AI‑enabled cryptographic threats could spur a wave of security upgrades, increasing development costs for projects that must adopt post‑quantum primitives.</p>\n<p>Regulatory dynamics remain mixed. The Russian sanctions case shows that enforcement can push illicit actors toward more sophisticated obfuscation, while U.S. state actions against prediction markets hint at a patchwork of rules that could fragment user bases. Investors should monitor policy developments in the EU and the U.S., as well as any coordinated response from the Financial Action Task Force (FATF).</p>\n<p>Capital allocation trends, exemplified by YZi Labs’ pivot to robotics, suggest that major crypto‑backed investors are diversifying into real‑world technology sectors. This could reduce the overall funding available for early‑stage blockchain startups, raising the bar for project viability.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Bitcoin’s rebound above $60k is tied to AI‑driven equity optimism in Asia, indicating macro‑level sentiment can quickly lift crypto.</li><li>Ripple’s on‑ledger lending upgrade adds a new source of yield for XRP holders and may increase institutional interest.</li><li>AI and quantum research are prompting pre‑emptive security upgrades across major blockchains, especially Ethereum.</li><li>Regulatory pressure persists: Russia’s evasion networks evolve under sanctions, and U.S. states are testing the limits of prediction‑market legality.</li><li>Capital diversification by crypto‑heavy investors (e.g., YZi Labs) signals a broader risk‑management strategy that could affect future funding pipelines.</li><li>Security hygiene remains critical; the Buda breach highlights how simple password flaws can expose massive user data sets.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[2] Ripple's lending system wins enough votes to bring interest payments to XRP Ledger — <em>CoinDesk</em></li>\n<li>[3] Buda says hacker accessed 190K customers’ data by guessing a password — <em>Cointelegraph</em></li>\n<li>[4] Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks — <em>CoinDesk</em></li>\n<li>[5] SpaceX, Tesla merger could come as early as year-end: WSJ — <em>Cointelegraph</em></li>\n<li>[6] Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest — <em>Cointelegraph</em></li>\n<li>[7] Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says — <em>CoinDesk</em></li>\n<li>[8] Prediction market court moves will take some time: State of Crypto — <em>CoinDesk</em></li>\n<li>[9] CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years — <em>The Block</em></li>\n<li>[10] Leading cryptography researchers launch group for disclosing cryptographic breaks — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "ripple",
+        "crypto",
+        "market"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796024755/xeonbit24/posts/crypto-roundup-november-30-2026-at-0245-pm-ict-bitcoin-rebounds-ripple-upgrades-.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796024755/xeonbit24/posts/crypto-roundup-november-30-2026-at-0245-pm-ict-bitcoin-rebounds-ripple-upgrades-.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-november-30-2026-at-0245-pm-ict-bitcoin-rebounds-ripple-upgrades-",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup November 30, 2026 at 02:45 PM (ICT): Bitcoin rebounds, Ripple upgrades, and AI‑driven security concerns d"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / CoinDesk / The Block",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+          "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+          "url": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+          "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+          "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+          "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+          "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "Prediction market court moves will take some time: State of Crypto",
+          "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
+          "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+          "source": "The Block"
+        },
+        {
+          "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+          "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-11-30T07:45:56.729Z",
+      "slug": "crypto-roundup-november-30-2026-at-0245-pm-ict-bitcoin-rebounds-ripple-upgrades-"
+    },
+    {
       "id": "1795981095798",
       "title": "Crypto Roundup November 29, 2026 at 02:38 AM (ICT): Market Turbulence, AI Scrutiny, and Regulatory Pressure",
       "summary": "Bitcoin ETFs recorded a record $5.5 bn outflow, AI breakthroughs sparked security reviews, and a multibillion‑dollar stake in Tether was exposed. Combined, these events highlight heightened volatility, growing regulatory focus, and the accelerating intersection of AI and crypto.",
@@ -35027,15 +35107,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/business/2026/11/01/crypto-card-startups-are-racking-up-losses-just-to-buy-your-loyalty-with-big-rewards",
-    "https://decrypt.co/382295/how-to-run-ai-model-locally-why-you-might-want",
-    "https://www.coindesk.com/policy/2026/11/01/crypto-pacs-made-big-republican-push-in-final-weeks-before-november-3-election",
-    "https://cointelegraph.com/news/deepseek-developing-ai-agent-requiring-less-human-input-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/news-analysis/2026/11/01/sherrod-brown-s-ohio-edge-threatens-a-rough-go-for-crypto-next-year",
-    "https://www.coindesk.com/tech/2026/11/02/strangers-are-begging-the-binance-hacker-for-bitcoin-one-help-me-bro-at-a-time",
-    "https://www.coindesk.com/markets/2026/11/02/bitcoin-claws-back-toward-usd79-000-as-markets-shake-off-crypto-s-biggest-hack",
-    "https://www.coindesk.com/tech/2026/11/02/btcpay-a-bitcoin-payment-tool-tells-users-to-switch-off-their-servers-after-reports-of-drained-wallets",
-    "https://www.theblock.co/news/markets/2026-11-01-spot-bitcoin-etfs-largest-four-months-following-binance-hack-432270",
     "https://cointelegraph.com/news/bank-of-korea-probes-financial-firms-exposure-to-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/thorchain-halts-swaps-after-block-reorg-bug-slowing-binance-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/binance-net-outflows-surge-to-58b-as-withdrawals-resume-after-record-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -35526,10 +35597,18 @@
     "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
     "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+    "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+    "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+    "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+    "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+    "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/tech/2026/08/21/coldcard-ships-firmware-after-usd114-million-bitcoin-theft-says-ai-helped-catch-more-bugs|https://www.theblock.co/news/web3/2026-08-21-ai-adoption-in-crypto-crime-trm-412297|https://cointelegraph.com/news/standard-chartered-100k-bitcoin-2026-prediction-low?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/policy/2026/08/21/crypto-advocates-join-in-suing-illinois-over-digital-asset-tax|https://www.theblock.co/news/regulation/2026-08-21-grayscale-moves-closer-launching-first-zcash-etf-in-us-sec-amended-filing-412517|https://decrypt.co/376270/coldcard-new-security-after-bitcoin-exploit",
     "https://www.coindesk.com/business/2026/08/22/bitcoin-and-ether-bears-get-decimated-amid-squeeze-led-rally-and-musk-s-x-wants-to-pay-creators-in-stablecoins-crypto-week-in-5-stories|https://www.coindesk.com/markets/2026/08/22/zcash-tops-usd800-for-first-time-since-2016|https://www.coindesk.com/markets/2026/08/22/how-a-treasury-buyback-tweak-helped-bitcoin-surge-nearly-25-in-days",
     "https://www.theblock.co/news/markets/2026-08-22-bitcoin-and-ether-etfs-draw-2-6-billion-in-strongest-inflow-week-since-october-tripling-volume-412531|https://www.theblock.co/news/ecosystems/2026-08-22-zcash-hits-eight-year-high-near-850-with-futures-volume-near-10-billion-amid-grayscale-etf-push-412528|https://decrypt.co/376287/microsoft-perfect-10-exploit-hackers-run-code",
@@ -35728,6 +35807,7 @@
     "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
     "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization|https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter|https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
     "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607|https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602|https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-    "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption|https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion|https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family"
+    "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption|https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion|https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger|https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
