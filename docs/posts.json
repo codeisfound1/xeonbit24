@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796085058929",
+      "title": "Crypto Roundup December 1, 2026 at 07:30 AM (ICT): Security patches, regulatory moves, and AI‑driven tech reshape the market",
+      "summary": "A precautionary halt on Cosmos Hub, US Senate advances on CFTC leadership, and new quantum‑resistant Bitcoin signatures dominate the day, while AI breakthroughs and regional exchange incidents add nuance to a volatile market.",
+      "content": "<p>December 1, 2026 marks a busy morning for the crypto ecosystem. From a network‑wide shutdown on Cosmos Hub to decisive steps in US regulatory appointments, the headlines illustrate a market wrestling with security, governance, and emerging AI technologies. Below we break down each story, assess its immediate impact, and weave the broader narrative that could shape price action and investor sentiment over the coming weeks.</p><h2>1. Cosmos Hub validators halt blockchain to patch security flaw</h2><p>Validators on Cosmos Hub voted to pause block production after discovering a critical vulnerability that could allow chain re‑orgs or fund theft. The halt follows a similar emergency stop three months earlier on the Neutron blockchain, highlighting a growing focus on rapid response mechanisms within the Inter‑Blockchain Communication (IBC) ecosystem. While the pause will temporarily freeze ATOM transactions and delay IBC transfers, it demonstrates the network’s willingness to prioritize safety over short‑term liquidity. Market reaction was muted; ATOM slipped ~2% on spot exchanges but recovered once the patch was announced, suggesting confidence in the governance model.</p><h2>2. US Senate committee advances CFTC nominees to final vote</h2><p>The Senate Agriculture Committee cleared President Donald Trump’s picks for two new CFTC commissioners, bringing the agency closer to moving away from its historic single‑member structure. The nominees are expected to push for clearer rules on crypto derivatives, especially prediction markets that have surged in volume. Industry observers see this as a step toward more predictable oversight, which could encourage institutional participation in futures and options markets. However, the confirmation process remains politically charged, and any delay could keep regulatory uncertainty high.</p><h2>3. Bitcoin researchers propose quantum‑resistant signatures that preserve wallet features</h2><p>A team of cryptographers released a draft for a quantum‑resistant signature scheme (QRS) that retains Bitcoin’s key privacy properties—namely, the ability to view balances without exposing spend keys. The trade‑off is larger transaction sizes, potentially increasing block weight by up to 30%. While the proposal is still academic, it signals proactive preparation for a future where quantum computers could threaten ECDSA signatures. The news sparked modest optimism among long‑term Bitcoin holders, who view the research as a sign of resilience, though miners expressed concern about the bandwidth impact.</p><h2>4. Mercado Bitcoin restores more trading services after $49 M hack</h2><p>Brazil’s leading exchange, Mercado Bitcoin, announced the restoration of most trading functions after a ransomware‑style breach that stole roughly $49 million in crypto assets. Fiat withdrawals have resumed, but crypto withdrawals to external wallets remain suspended pending forensic analysis. Customer outflows were limited to under 2%, indicating strong brand loyalty despite the breach. The incident underscores the importance of robust custodial security in emerging markets and may prompt regional regulators to tighten oversight on exchange insurance requirements.</p><h2>5. USD1 recovers its peg, but Gate’s customers face token‑return delays</h2><p>Stablecoin USD1 managed to re‑anchor to the US dollar after a brief de‑peg, but Gate.io’s users are still waiting for token withdrawals from the platform’s yield product. Gate claims that the lending pool behind the product is nearly empty, meaning redemption could take days or longer. The situation highlights the liquidity risk inherent in high‑yield DeFi offerings tied to centralized platforms. Investors are being reminded to diversify stablecoin exposure and to scrutinize the backing mechanisms of on‑chain yield products.</p><h2>6. Anthropic’s AI finds new way to attack encryption but poses no ‘real‑world’ consequences</h2><p>Claude’s developers disclosed a novel cryptographic attack that reduces the complexity of breaking certain lattice‑based schemes. While the technique is theoretically interesting, the researchers stress that it cannot break current production‑grade encryption due to prohibitive computational costs. The announcement fuels the ongoing dialogue about AI‑driven security research and may accelerate the adoption of post‑quantum cryptography in blockchain protocols.</p><h2>7. This AI chatbot can process encrypted prompts—don’t share your secrets yet</h2><p>Belfort Labs unveiled a prototype chatbot that leverages fully homomorphic encryption (FHE) to operate on encrypted user inputs without ever decrypting them. The demo shows promise for privacy‑preserving AI services, yet the public preview lacks formal guarantees and is vulnerable to side‑channel attacks. For the crypto community, the technology could eventually enable on‑chain AI assistants that respect user confidentiality, but it remains several development cycles away from production use.</p><h2>8. Here’s what happened in crypto today</h2><p>Cointelegraph’s daily roundup highlighted a mixed market day: Bitcoin hovered around $62,500, Ethereum near $4,300, and DeFi TVL dipped 1.2% after the Cosmos halt. Regulatory headlines (CFTC nominations) and security incidents (Mercado Bitcoin hack) dominated sentiment, while AI‑related research added a speculative buzz. The piece serves as a useful snapshot but does not introduce new analysis beyond the individual stories covered elsewhere.</p><h2>9. Jensen Huang survived his affair scandal—Nvidia’s board may not be so lucky</h2><p>Decrypt reported that Nvidia’s board is under pressure to reshuffle after CEO Jensen Huang’s personal scandal and heightened US scrutiny over chip exports to China. While not a crypto‑specific story, Nvidia’s GPUs power much of the AI and mining hardware ecosystem. Any board changes could affect supply chains for both AI training rigs and crypto miners, potentially influencing hash‑rate dynamics later in the year.</p><h2>10. Market sentiment and price action snapshot</h2><p>Across the ten stories, the common thread is a market grappling with security‑first thinking—whether through blockchain halts, quantum‑resistant research, or AI‑driven cryptanalysis. Regulatory clarity, especially around derivatives, remains a key catalyst for institutional inflows. Meanwhile, regional exchange incidents remind investors that custodial risk is still a dominant factor in emerging economies.</p><h2>Market Outlook</h2><p>Looking ahead, we expect a short‑term consolidation period as investors digest the regulatory progress at the CFTC and assess the technical implications of quantum‑resistant signatures. Bitcoin’s price may stay within a $60k‑$65k range, while altcoins tied to smart‑contract platforms (e.g., ATOM, ETH) could see modest volatility driven by network‑level events. The AI narrative adds a speculative premium to projects that integrate FHE or post‑quantum cryptography, but the premium is likely to be short‑lived until real‑world deployments materialize.</p><h2>Key Takeaways</h2><ul><li>Security remains top‑of‑mind: Cosmos’ halt and Mercado Bitcoin’s breach reinforce the need for rapid response frameworks.</li><li>Regulatory momentum in the US could unlock deeper institutional participation in crypto derivatives.</li><li>Research on quantum‑resistant signatures and AI‑driven cryptanalysis signals a proactive shift toward future‑proofing blockchain security.</li><li>Stablecoin and yield‑product liquidity risks are still prevalent; investors should monitor backing ratios closely.</li><li>AI advancements (FHE chatbots) may eventually intersect with on‑chain privacy solutions, but practical use cases are years away.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Cosmos Hub validators halt blockchain to patch security flaw — <em>Cointelegraph</em></li>\n<li>[2] CFTC nominees clear Senate Committee as prediction markets, staffing take center stage — <em>The Block</em></li>\n<li>[3] Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences — <em>CoinDesk</em></li>\n<li>[4] Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features — <em>Decrypt</em></li>\n<li>[5] U.S. Senate committee advances CFTC nominees to final vote — <em>CoinDesk</em></li>\n<li>[6] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[7] This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet — <em>Decrypt</em></li>\n<li>[8] USD1 recovered its peg, but can Gate’s customers get their tokens back on time? — <em>Cointelegraph</em></li>\n<li>[9] Mercado Bitcoin restores more trading services after $49M hack — <em>Cointelegraph</em></li>\n<li>[10] Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky — <em>Decrypt</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "regulation",
+        "defi",
+        "ai",
+        "market"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796085058/xeonbit24/posts/crypto-roundup-december-1-2026-at-0730-am-ict-security-patches-regulatory-moves-.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796085058/xeonbit24/posts/crypto-roundup-december-1-2026-at-0730-am-ict-security-patches-regulatory-moves-.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-1-2026-at-0730-am-ict-security-patches-regulatory-moves-",
+        "width": 1449,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 1, 2026 at 07:30 AM (ICT): Security patches, regulatory moves, and AI‑driven tech reshape the ma"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / CoinDesk / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+          "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
+          "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
+          "source": "The Block"
+        },
+        {
+          "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+          "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+          "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+          "source": "Decrypt"
+        },
+        {
+          "title": "U.S. Senate committee advances CFTC nominees to final vote",
+          "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+          "url": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+          "source": "Decrypt"
+        },
+        {
+          "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+          "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Mercado Bitcoin restores more trading services after $49M hack",
+          "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+          "url": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+          "source": "Decrypt"
+        }
+      ],
+      "publishedAt": "2026-12-01T00:30:58.929Z",
+      "slug": "crypto-roundup-december-1-2026-at-0730-am-ict-security-patches-regulatory-moves-"
+    },
+    {
       "id": "1796024756729",
       "title": "Crypto Roundup November 30, 2026 at 02:45 PM (ICT): Bitcoin rebounds, Ripple upgrades, and AI‑driven security concerns dominate",
       "summary": "Bitcoin surged past $60,000 amid an AI‑fuelled rally in Asian equities, while Ripple secured governance approval for its on‑ledger lending system. Parallel stories of AI‑related cryptographic threats, regulatory moves in Russia and the U.S., and a high‑profile SpaceX‑Tesla merger rumor underscore a market in transition.",
@@ -35107,15 +35188,6 @@
     }
   ],
   "publishedUrls": [
-    "https://cointelegraph.com/news/bank-of-korea-probes-financial-firms-exposure-to-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/thorchain-halts-swaps-after-block-reorg-bug-slowing-binance-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/binance-net-outflows-surge-to-58b-as-withdrawals-resume-after-record-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/magazine/36b-flees-binance-on-reopen-thorchain-co-founder-opposes-coin-freeze-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/policy/2026/11/01/the-crypto-reader-s-guide-to-the-2026-midterm-election-state-of-crypto",
-    "https://www.theblock.co/news/defi/2026-11-01-north-korean-hackers-launder-242-million-of-binance-loot-via-tron-as-fbi-presses-thorchain-analyst-432257",
-    "https://decrypt.co/382375/claude-built-linux-exploit-bug-ubuntu",
-    "https://cointelegraph.com/news/morgan-stanley-cuts-coinbase-target-to-120-as-earnings-recovery-outlook-weakens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/defi/2026-11-02-mercado-bitcoin-hack-46-million-brazil-exchange-432333",
     "https://decrypt.co/382357/tom-lee-calls-bottom-ai-stock-selloff-crypto",
     "https://cointelegraph.com/markets/bitcoin-risks-sub-76k-drop-as-7-fall-in-oil-fails-to-spark-btc-price-rally?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/markets/2026-11-02-stonex-dtcc-tokenization-validates-securitize-secz-432331",
@@ -35606,10 +35678,18 @@
     "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
     "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
     "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
-    "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
+    "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+    "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
+    "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+    "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+    "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+    "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+    "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/policy/2026/08/21/crypto-advocates-join-in-suing-illinois-over-digital-asset-tax|https://www.theblock.co/news/regulation/2026-08-21-grayscale-moves-closer-launching-first-zcash-etf-in-us-sec-amended-filing-412517|https://decrypt.co/376270/coldcard-new-security-after-bitcoin-exploit",
     "https://www.coindesk.com/business/2026/08/22/bitcoin-and-ether-bears-get-decimated-amid-squeeze-led-rally-and-musk-s-x-wants-to-pay-creators-in-stablecoins-crypto-week-in-5-stories|https://www.coindesk.com/markets/2026/08/22/zcash-tops-usd800-for-first-time-since-2016|https://www.coindesk.com/markets/2026/08/22/how-a-treasury-buyback-tweak-helped-bitcoin-surge-nearly-25-in-days",
     "https://www.theblock.co/news/markets/2026-08-22-bitcoin-and-ether-etfs-draw-2-6-billion-in-strongest-inflow-week-since-october-tripling-volume-412531|https://www.theblock.co/news/ecosystems/2026-08-22-zcash-hits-eight-year-high-near-850-with-futures-volume-near-10-billion-amid-grayscale-etf-push-412528|https://decrypt.co/376287/microsoft-perfect-10-exploit-hackers-run-code",
     "https://cointelegraph.com/magazine/we-are-back-bitcoins-23-rally-on-us-debt-policy-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/defi/2026-08-23-defi-lending-protocol-term-finance-loses-an-estimated-8-5-million-to-governance-exploit-412543|https://www.coindesk.com/policy/2026/08/23/regulation-crypto-is-here-state-of-crypto",
@@ -35808,6 +35888,7 @@
     "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization|https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter|https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
     "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607|https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602|https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
     "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption|https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion|https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
-    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger|https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger|https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148|https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences"
   ]
 }
