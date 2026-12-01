@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796139559251",
+      "title": "Crypto Roundup December 1, 2026 at 10:39 PM (ICT): Stablecoin shift, AI mining deals, and quantum‑safe Bitcoin",
+      "summary": "Ripple’s RLUSD eclipses a Trump‑linked stablecoin, while Hut 8 lands a massive AI data‑center lease and Fireblocks unveils cheap quantum‑safe Bitcoin transactions. Together these moves signal growing institutional confidence, regulatory scrutiny, and emerging tech upgrades across the crypto ecosystem.",
+      "content": "<p>December 1, 2026 was a busy day for the crypto sector, with headlines ranging from high‑profile policy hearings to groundbreaking technical research. The most market‑moving story was Ripple’s dollar‑stablecoin (RLUSD) pulling ahead of a politically‑charged competitor, underscoring the continued demand for transparent, regulated stablecoins. At the same time, Bitcoin mining firm Hut 8 secured an $7.2 billion AI data‑center lease, boosting its stock and highlighting the convergence of crypto and artificial intelligence. Finally, Fireblocks released open‑source, quantum‑safe Bitcoin transaction methods that could protect the network against future quantum threats without a hard fork. Below we break down each story, connect the dots, and outline what these developments mean for the broader market.</p>\n<h2>1. Ripple’s Dollar Stablecoin Overtakes Trump‑Linked Equivalent, Builds a $280 Million Lead</h2>\n<p>Ripple’s RLUSD now commands roughly 12 % more circulating supply than World Liberty Financial’s Trump‑backed stablecoin, after the latter lost about 258 million tokens in a single day. The shift reflects investor preference for Ripple’s established compliance framework, its on‑chain transparency, and the broader regulatory push for “government‑grade” stablecoins. RLUSD’s surge also adds weight to the argument that politically‑affiliated tokens face higher volatility and scrutiny, potentially limiting their long‑term viability.</p>\n<h2>2. Hut 8 Signs $7.2 Billion AI Data‑Center Lease, Stock Jumps 12 %</h2>\n<p>Canadian miner Hut 8 entered an 18‑year lease with an unnamed frontier AI lab, committing $7.2 billion to a purpose‑built data center. The deal is expected to power both Bitcoin mining and AI model training, creating a dual‑revenue stream that could improve Hut 8’s earnings per hash. The market rewarded the news with a 12 % share price increase, and the partnership signals a broader trend of crypto firms leveraging AI infrastructure to enhance efficiency and diversify income.</p>\n<h2>3. Nvidia CEO Jensen Huang Defends Company Amid China Spy Concerns</h2>\n<p>In a closed‑door briefing with U.S. lawmakers, Nvidia CEO Jensen Huang pushed back against allegations that the company’s chips could be used for Chinese espionage. While Huang admitted personal missteps in earlier remarks, he emphasized Nvidia’s compliance programs and the strategic importance of its GPUs for AI workloads, many of which power crypto mining rigs. The hearing underscores the geopolitical pressure on semiconductor suppliers that sit at the heart of both AI and crypto ecosystems.</p>\n<h2>4. Fireblocks Introduces Quantum‑Safe Bitcoin Transactions (Cost Drops from $60 to $3)</h2>\n<p>Researchers led by Oren Yomtov released an open‑source protocol that makes quantum‑resistant Bitcoin transactions affordable—roughly the price of a coffee. The method meets NIST post‑quantum benchmarks and requires no network upgrade, meaning miners can adopt it instantly via software patches. By dramatically lowering the cost barrier, Fireblocks aims to future‑proof Bitcoin against the eventual arrival of quantum computers, a concern that has lingered in the security community for years.</p>\n<h2>5. ECB’s Digital Euro Initiative Attracts Interest from 130 Institutions</h2>\n<p>European Central Bank official Piero Cipollone announced that 130 banks, fintechs, and other entities are exploring the digital euro. Use‑case highlights include AI‑assisted compensation for train‑delay passengers and real‑time cross‑border settlements. While the digital euro remains in pilot mode, the breadth of institutional interest suggests central banks are serious about integrating CBDCs into everyday commerce, potentially reshaping the competitive landscape for private stablecoins.</p>\n<h2>6. MoonPay’s DFlow API Expands Tokenized Stock Trading on Solana</h2>\n<p>MoonPay’s DFlow platform is rolling out an equities API to six Solana‑based applications, aiming to increase liquidity for tokenized stocks. By leveraging Solana’s high throughput and low fees, the initiative could lower entry barriers for retail investors seeking exposure to traditional equities via crypto‑native tokens. This move reflects a growing convergence between legacy finance and Web3, where tokenization serves as a bridge.</p>\n<h2>7. American Bitcoin Shares Rise After Hut 8 Deal Worth Up to $460 Million</h2>\n<p>Eric Trump‑backed American Bitcoin saw pre‑market gains after announcing a monetization agreement with Hut 8 that could net up to $460 million. The partnership mirrors the broader theme of mining firms seeking strategic alliances to unlock hidden asset value, and it adds another layer of political intrigue to the crypto‑mining sector.</p>\n<h2>8. Las Vegas Fraudster Sentenced to 12 Years for $24 Million Fake AI Crypto Mining Scheme</h2>\n<p>Brent Kovar was handed a 12‑year prison term after defrauding over 400 investors with a bogus AI‑powered crypto mining operation promising 30 % annual returns. The case serves as a cautionary tale about the misuse of AI hype in crypto scams and reinforces the need for rigorous due‑diligence, especially as AI‑related projects proliferate.</p>\n<h2>9. Fireblocks’ Quantum‑Safe Bitcoin Research Builds on StarkWare’s Format</h2>\n<p>A companion article from The Block details how Fireblocks’ new protocol extends StarkWare’s earlier transaction format, which enabled the first on‑chain quantum‑safe Bitcoin transfer. The collaboration highlights the importance of cross‑industry research in addressing future security challenges without disrupting existing network consensus.</p>\n<h2>10. Daily Crypto Recap: Market Trends and Regulatory Updates</h2>\n<p>Cointelegraph’s daily roundup summarized price movements, DeFi developments, and regulatory headlines, noting modest Bitcoin price stability around $68,500 and a slight uptick in Ethereum’s staking participation. The piece reinforced the narrative that, despite headline‑grabbing events, the market remains in a consolidation phase as investors digest macro‑economic data and policy signals.</p>\n<h2>Market Outlook</h2>\n<p>The convergence of AI, quantum‑resilience, and regulatory momentum suggests a maturing crypto ecosystem. Stablecoins with clear compliance (e.g., RLUSD) are likely to capture market share from politically exposed alternatives. Mining firms that pair hash power with AI workloads could achieve higher margins, while the looming quantum threat is being mitigated proactively, reducing long‑term existential risk for Bitcoin. Meanwhile, central bank digital currency (CBDC) pilots, such as the digital euro, may pressure private stablecoins to elevate transparency and interoperability standards.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Regulated stablecoins are gaining dominance; RLUSD’s lead signals investor preference for compliance.</li><li>AI integration is becoming a core revenue driver for miners, exemplified by Hut 8’s $7.2 billion lease.</li><li>Quantum‑safe transaction research is moving from theory to practice, protecting Bitcoin without a hard fork.</li><li>Geopolitical scrutiny of semiconductor suppliers like Nvidia could indirectly affect crypto mining hardware supply.</li><li>CBDC interest is expanding, potentially reshaping the stablecoin competitive landscape.</li><li>Investor vigilance remains crucial as AI‑related scams continue to surface.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting — <em>CoinDesk</em></li>\n<li>[2] Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead — <em>CoinDesk</em></li>\n<li>[3] Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab; stock jumps 12% — <em>The Block</em></li>\n<li>[4] MoonPay’s DFlow launches API to expand tokenized stock trading on Solana — <em>The Block</em></li>\n<li>[5] Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million — <em>The Block</em></li>\n<li>[6] Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme — <em>CoinDesk</em></li>\n<li>[7] Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade — <em>Decrypt</em></li>\n<li>[8] Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research — <em>The Block</em></li>\n<li>[9] ECB digital euro initiative draws interest from 130 institutions — <em>Cointelegraph</em></li>\n<li>[10] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "stablecoins",
+        "ai",
+        "regulation",
+        "market",
+        "defi"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796139558/xeonbit24/posts/crypto-roundup-december-1-2026-at-1039-pm-ict-stablecoin-shift-ai-mining-deals-a.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796139558/xeonbit24/posts/crypto-roundup-december-1-2026-at-1039-pm-ict-stablecoin-shift-ai-mining-deals-a.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-1-2026-at-1039-pm-ict-stablecoin-shift-ai-mining-deals-a",
+        "width": 675,
+        "height": 450,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 1, 2026 at 10:39 PM (ICT): Stablecoin shift, AI mining deals, and quantum‑safe Bitcoin"
+      },
+      "sourceUrl": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+      "sourceTitle": "CoinDesk / The Block / Decrypt / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+          "url": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+          "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab; stock jumps 12%",
+          "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+          "source": "The Block"
+        },
+        {
+          "title": "MoonPay’s DFlow launches API to expand tokenized stock trading on Solana",
+          "url": "https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231",
+          "source": "The Block"
+        },
+        {
+          "title": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million",
+          "url": "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
+          "source": "The Block"
+        },
+        {
+          "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+          "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+          "url": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research",
+          "url": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
+          "source": "The Block"
+        },
+        {
+          "title": "ECB digital euro initiative draws interest from 130 institutions",
+          "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-01T15:39:19.252Z",
+      "slug": "crypto-roundup-december-1-2026-at-1039-pm-ict-stablecoin-shift-ai-mining-deals-a"
+    },
+    {
       "id": "1796085058929",
       "title": "Crypto Roundup December 1, 2026 at 07:30 AM (ICT): Security patches, regulatory moves, and AI‑driven tech reshape the market",
       "summary": "A precautionary halt on Cosmos Hub, US Senate advances on CFTC leadership, and new quantum‑resistant Bitcoin signatures dominate the day, while AI breakthroughs and regional exchange incidents add nuance to a volatile market.",
@@ -35188,15 +35269,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/382357/tom-lee-calls-bottom-ai-stock-selloff-crypto",
-    "https://cointelegraph.com/markets/bitcoin-risks-sub-76k-drop-as-7-fall-in-oil-fails-to-spark-btc-price-rally?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-02-stonex-dtcc-tokenization-validates-securitize-secz-432331",
-    "https://cointelegraph.com/news/mercado-bitcoin-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/382355/north-korea-laundering-binance-hack-loot-new-wallet-every-25-seconds",
-    "https://decrypt.co/382353/proton-users-revolt-ceo-calls-security-caution-loser-thinking-ai",
-    "https://www.coindesk.com/markets/2026/11/02/bitcoin-traders-eye-post-election-rally-as-exchange-outflows-point-to-supply-squeeze",
-    "https://www.coindesk.com/markets/2026/11/03/binance-has-spent-half-its-safu-bitcoin-about-usd580-million-worth-data-shows",
-    "https://www.coindesk.com/tech/2026/11/03/arbitrum-s-council-moved-usd30-million-of-binance-hack-funds-without-the-hacker-s-key",
     "https://cointelegraph.com/news/crypto-com-hong-kong-app-shutdown-license-pending?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/11/03/bitcoin-drops-below-usd77-000-as-chip-rout-deepens-ahead-of-u-s-midterm-vote",
     "https://cointelegraph.com/markets/australia-lifts-rates-as-ai-boom-energy-costs-fuel-inflation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -35687,10 +35759,18 @@
     "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
     "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats"
+    "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+    "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+    "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+    "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+    "https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231",
+    "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
+    "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+    "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+    "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
+    "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/business/2026/08/22/bitcoin-and-ether-bears-get-decimated-amid-squeeze-led-rally-and-musk-s-x-wants-to-pay-creators-in-stablecoins-crypto-week-in-5-stories|https://www.coindesk.com/markets/2026/08/22/zcash-tops-usd800-for-first-time-since-2016|https://www.coindesk.com/markets/2026/08/22/how-a-treasury-buyback-tweak-helped-bitcoin-surge-nearly-25-in-days",
     "https://www.theblock.co/news/markets/2026-08-22-bitcoin-and-ether-etfs-draw-2-6-billion-in-strongest-inflow-week-since-october-tripling-volume-412531|https://www.theblock.co/news/ecosystems/2026-08-22-zcash-hits-eight-year-high-near-850-with-futures-volume-near-10-billion-amid-grayscale-etf-push-412528|https://decrypt.co/376287/microsoft-perfect-10-exploit-hackers-run-code",
     "https://cointelegraph.com/magazine/we-are-back-bitcoins-23-rally-on-us-debt-policy-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/defi/2026-08-23-defi-lending-protocol-term-finance-loses-an-estimated-8-5-million-to-governance-exploit-412543|https://www.coindesk.com/policy/2026/08/23/regulation-crypto-is-here-state-of-crypto",
     "https://decrypt.co/376318/pakistan-sets-september-5-deadline-for-crypto-firms-to-register|https://www.coindesk.com/business/2026/08/24/standard-chartered-first-bank-to-distribute-anchorpoint-s-hong-kong-dollar-stablecoin|https://cointelegraph.com/news/sbi-fasset-round-1b-valuation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -35889,6 +35969,7 @@
     "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607|https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602|https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
     "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption|https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion|https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger|https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148|https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences"
+    "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148|https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+    "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting|https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead|https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
   ]
 }
