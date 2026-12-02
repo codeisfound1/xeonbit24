@@ -2,9 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://xeonbit24.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://xeonbit24.com/#crypto-roundup-december-2-2026-at-0437-pm-ict-bitcoin-etf-outflows-hit-record-le</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796204247/xeonbit24/posts/crypto-roundup-december-2-2026-at-0437-pm-ict-bitcoin-etf-outflows-hit-record-le.jpg</image:loc>
+      <image:title>Crypto Roundup December 2, 2026 at 04:37 PM (ICT): Bitcoin ETF outflows hit record levels as regulatory pressure mounts</image:title>
+      <image:caption>Crypto Roundup December 2, 2026 at 04:37 PM (ICT): Bitcoin ETF outflows hit record levels as regulatory pressure mounts</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://xeonbit24.com/#crypto-roundup-december-1-2026-at-1039-pm-ict-stablecoin-shift-ai-mining-deals-a</loc>
