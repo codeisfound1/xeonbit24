@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796246049952",
+      "title": "Crypto Roundup December 2, 2026 at 04:14 AM (ICT): Regulation, AI, and Bitcoin’s Near‑Term Test",
+      "summary": "Regulatory pressure mounts on prediction‑market platforms while the NSA pushes a post‑quantum shift, and Bitcoin faces a potential dip toward $50,000. Meanwhile, Coinbase’s USDC rewards surge, a new Bitcoin‑focused Nasdaq listing, and South Korea’s tax delay reshape market dynamics.",
+      "content": "<p>December 2, 2026 brings a mixed bag of headlines that blend regulatory crackdowns, AI security battles, and market‑moving data points. From California’s lawsuit against prediction‑market startup Kalshi to the NSA’s urgent call for post‑quantum cryptography, the ecosystem is confronting both external pressures and internal growth opportunities. At the same time, Bitcoin’s price outlook is being tested, Coinbase’s USDC rewards program is scaling dramatically, and new institutional players are positioning themselves for the next wave of crypto finance. Below is a deep‑dive into each story, followed by a market outlook and the key takeaways for investors and builders.</p><h2>1. California sues Kalshi, branding its platform an illegal casino</h2><p>The California Attorney General has filed a lawsuit accusing Kalshi, a U.S.‑based prediction‑market platform, of operating an illegal gambling operation. The suit references two 2022 ballot propositions that would have legalized sports betting in the state—both of which were rejected. Kalshi’s model lets users trade on the outcome of real‑world events, blurring the line between a financial exchange and a casino. The legal action underscores a broader trend of state regulators tightening the reins on novel fintech products that sit at the intersection of betting and investing. If the case proceeds, it could set a precedent for other prediction‑market firms, potentially forcing them to restructure or withdraw from high‑risk jurisdictions.</p><h2>2. CryptoQuant warns Bitcoin could slip toward $50,000</h2><p>On‑chain analytics firm CryptoQuant flagged weakening demand as a catalyst for Bitcoin to test the $50,000 level, with $53,000 identified as the nearest support. The warning comes after a series of modest on‑chain metrics—lower active addresses, reduced exchange inflows, and a flattening hash rate—suggesting the rally that lifted Bitcoin above $60,000 may be losing steam. While the price could stabilize above $50,000 if institutional buying resurges, the analysis highlights the sensitivity of Bitcoin to macro‑economic factors such as U.S. interest‑rate expectations and risk‑off sentiment.</p><h2>3. Coinbase’s USDC rewards spend hits $129 million in Q3</h2><p>Coinbase disclosed that it allocated $129 million to USDC rewards during the third quarter, boosting its share of the stablecoin’s circulating supply to roughly 30%. The move reflects Coinbase’s strategic partnership with Circle, the issuer of USDC, and signals confidence in the stablecoin’s role as a liquidity anchor for the broader ecosystem. By rewarding users with USDC, Coinbase is effectively deepening the utility of the token while also capturing a larger slice of the stablecoin market, which remains a key driver of on‑ramp activity for retail and institutional participants alike.</p><h2>4. Metaplanet launches US subsidiary Superplanet on Nasdaq (SUPA)</h2><p>Metaplanet, a Bitcoin treasury management firm, is expanding into the United States through its new subsidiary, Superplanet, which will begin trading on Nasdaq under the ticker SUPA. The company holds approximately $130 million in Bitcoin, positioning it as one of the few publicly listed entities with a sizable on‑chain balance. This listing offers investors a regulated avenue to gain exposure to Bitcoin’s price movements without directly holding the asset, and it may encourage other treasury‑focused firms to pursue similar public‑market routes.</p><h2>5. FalconX weighs capital raise ahead of potential U.S. listing</h2><p>Crypto prime broker FalconX is reportedly exploring a capital raise as a prelude to a U.S. public listing. The firm is consulting advisers on the optimal structure—whether a direct listing, SPAC merger, or traditional IPO. A successful raise would bolster FalconX’s balance sheet, enabling it to expand its suite of institutional services, including deep‑liquidity provision, cross‑asset execution, and emerging‑market access. The move reflects the broader maturation of crypto prime brokerage, where scale and regulatory compliance are becoming decisive competitive advantages.</p><h2>6. South Korean parliament delays crypto tax until 2029</h2><p>South Korea’s legislature approved a bill postponing the implementation of a 22 % crypto capital‑gains tax until 2029, marking the fourth delay. The amendment also introduces a three‑year loss‑carryforward provision, allowing investors to offset future gains with past losses. The deferment aims to preserve the country’s vibrant crypto trading volume while giving the industry additional time to adapt to a clearer tax framework. For global markets, the decision reinforces South Korea’s status as a major crypto hub and may influence other jurisdictions grappling with tax policy.</p><h2>7. NSA urges accelerated post‑quantum migration; Anthropic’s lattice research adds urgency</h2><p>The National Security Agency called for a faster transition to post‑quantum cryptography (PQC) across U.S. national‑security systems, citing recent breakthroughs from AI‑research lab Anthropic on lattice‑based cryptographic attacks. Lattice cryptography is a leading candidate for PQC, but Anthropic’s work suggests that some implementations could be vulnerable sooner than expected. The NSA’s warning pushes both public and private crypto projects to prioritize PQC upgrades, a shift that could affect everything from wallet security to cross‑chain bridges.</p><h2>8. Perplexity fends off autonomous AI hacker using its own AI</h2><p>AI search engine Perplexity disclosed that it thwarted an autonomous AI‑driven hacking campaign by deploying its own defensive AI models. While Perplexity succeeded, the report noted that two other firms fell victim to the same attack vector, highlighting a new class of AI‑powered threats that can probe for vulnerabilities at machine speed. The incident underscores the importance of integrating AI‑based security controls across crypto infrastructure, especially for platforms handling private keys, smart‑contract execution, and user data.</p><h2>9. Bernie Sanders labels AI a ‘national emergency’ and calls for a superintelligence ban</h2><p>U.S. Senator Bernie Sanders announced a legislative push to treat advanced AI development as a national emergency, demanding a ban on the creation of superintelligent systems. While the proposal is primarily focused on broader AI governance, its ripple effects could impact crypto projects that rely on large language models for on‑chain analytics, decentralized finance (DeFi) automation, and NFT generation. The political spotlight may accelerate regulatory scrutiny of AI‑driven crypto services.</p><h2>10. Kalshi faces a second California lawsuit, reinforcing gambling allegations</h2><p>A separate filing from California’s Attorney General reiterates the claim that Kalshi operates as an illegal gambling platform. The duplicate suit arrives as other prediction‑market firms have already been ordered to cease operations in several states. The dual legal actions increase pressure on Kalshi to either seek a settlement, restructure its product offering to comply with gambling statutes, or exit the California market altogether.</p><h2>Market Outlook</h2><p>Collectively, these stories paint a picture of an ecosystem at a regulatory crossroads while simultaneously grappling with rapid technological evolution. Bitcoin’s near‑term price trajectory appears vulnerable to demand shocks, but institutional mechanisms—such as Coinbase’s USDC rewards and the emergence of publicly listed Bitcoin treasury firms—provide a stabilizing floor. The push for post‑quantum security and AI‑driven threat mitigation will likely drive a wave of infrastructure upgrades, potentially raising short‑term costs but enhancing long‑term resilience.</p><p>In Asia, South Korea’s tax delay offers a breath of relief for traders, preserving liquidity that could spill over into global markets. Meanwhile, the U.S. regulatory environment remains fragmented, as seen in California’s aggressive stance against prediction markets and the broader debate over AI governance. Investors should watch for policy developments that could either unlock new capital (e.g., a clarified tax regime) or impose constraints (e.g., gambling classifications).</p><h2>Key Takeaways</h2><ul><li>Regulatory scrutiny intensifies: California’s lawsuits against Kalshi signal that prediction‑market platforms may face stricter gambling classifications across the U.S.</li><li>Bitcoin’s price could test $50,000 if on‑chain demand stays weak; support at $53,000 is critical.</li><li>Stablecoin ecosystems deepen: Coinbase’s $129 million USDC rewards spend highlights the growing importance of stablecoins for user incentives and liquidity.</li><li>Institutional access expands: Metaplanet’s Nasdaq debut and FalconX’s potential listing provide regulated pathways for investors to gain exposure to Bitcoin and crypto prime brokerage services.</li><li>Security evolves: AI‑powered attacks and post‑quantum cryptography concerns push the industry toward advanced defensive tooling.</li><li>Policy lag in Asia: South Korea’s tax postponement sustains market activity, offering a contrast to tighter U.S. regulatory moves.</li></ul><p>Overall, the crypto market remains in a state of cautious optimism—growth opportunities are emerging, but they are tempered by heightened regulatory and security challenges.</p>\n<h2>Sources</h2>\n<ol>\n<li>[1] California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’ — <em>The Block</em></li>\n<li>[2] Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI — <em>Decrypt</em></li>\n<li>[3] Why Coinbase took its stablecoin rewards case to the Fed — <em>Cointelegraph</em></li>\n<li>[4] NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research — <em>The Block</em></li>\n<li>[5] Metaplanet expands into US as Bitcoin treasury firms face growing pressure — <em>Cointelegraph</em></li>\n<li>[6] Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing — <em>CoinDesk</em></li>\n<li>[7] California calls out Kalshi as illegal gambling operation in latest state lawsuit — <em>CoinDesk</em></li>\n<li>[8] CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak — <em>The Block</em></li>\n<li>[9] Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence — <em>Decrypt</em></li>\n<li>[10] South Korean parliament passes bill delaying crypto tax until 2029 — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "stablecoins",
+        "regulation",
+        "AI",
+        "market",
+        "tax"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796246049/xeonbit24/posts/crypto-roundup-december-2-2026-at-0414-am-ict-regulation-ai-and-bitcoins-nearter.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796246049/xeonbit24/posts/crypto-roundup-december-2-2026-at-0414-am-ict-regulation-ai-and-bitcoins-nearter.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-2-2026-at-0414-am-ict-regulation-ai-and-bitcoins-nearter",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 2, 2026 at 04:14 AM (ICT): Regulation, AI, and Bitcoin’s Near‑Term Test"
+      },
+      "sourceUrl": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
+      "sourceTitle": "The Block / Decrypt / Cointelegraph / CoinDesk",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
+          "url": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
+          "source": "The Block"
+        },
+        {
+          "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
+          "url": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Why Coinbase took its stablecoin rewards case to the Fed",
+          "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+          "source": "The Block"
+        },
+        {
+          "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
+          "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+          "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+          "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak",
+          "url": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
+          "source": "The Block"
+        },
+        {
+          "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+          "url": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+          "source": "Decrypt"
+        },
+        {
+          "title": "South Korean parliament passes bill delaying crypto tax until 2029",
+          "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-02T21:14:09.952Z",
+      "slug": "crypto-roundup-december-2-2026-at-0414-am-ict-regulation-ai-and-bitcoins-nearter"
+    },
+    {
       "id": "1796204247995",
       "title": "Crypto Roundup December 2, 2026 at 04:37 PM (ICT): Bitcoin ETF outflows hit record levels as regulatory pressure mounts",
       "summary": "US spot Bitcoin ETFs suffered a historic $6.2 billion outflow in November, while hedge funds unwound large short positions and a major stablecoin de‑pegged. At the same time, regulatory frictions resurfaced with AMC’s tokenized stock dispute and new limits on Kalshi’s sports contracts.",
@@ -35350,16 +35431,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/382458/elon-musk-tesla-spacex-block-okx-ice-tokenized-stock",
-    "https://decrypt.co/382420/five-ways-north-korea-breaks-into-crypto-firms-and-how-binance-was-hacked",
-    "https://decrypt.co/382423/epidemic-hacked-freezers-spreads-europe",
-    "https://www.coindesk.com/policy/2026/11/03/justin-sun-seeks-sanctions-against-trump-linked-world-liberty-financial-over-uae-ties",
-    "https://www.coindesk.com/tech/2026/11/03/south-korea-s-president-says-country-needs-a-cybersecurity-czar-following-usd6-3-billion-binance-hack",
-    "https://cointelegraph.com/magazine/wall-street-killed-bitcoins-wild-rallies-markus-thielen?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/binance-fake-job-interviews-compromised-ai-tool-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/business/2026/11/03/amazon-tesla-and-spacex-join-okx-ice-tokenized-stock-objections-as-deadline-looms",
-    "https://cointelegraph.com/news/us-midterms-2026-live-results-and-what-they-mean-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/markets/2026/11/04/u-s-sanctioned-moscow-exchange-to-list-bitcoin-and-tether-s-usdt-in-december",
     "https://www.coindesk.com/policy/2026/11/04/south-korea-s-ruling-party-wants-to-put-off-its-crypto-tax-again",
     "https://www.theblock.co/news/web3/2026-11-03-french-bank-credit-mutuel-arkea-exploited-zachxbt-432607",
     "https://www.coindesk.com/policy/2026/11/03/democrats-surge-toward-senate-house-majorities-with-crypto-braced-for-new-direction",
@@ -35849,10 +35920,19 @@
     "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
     "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
     "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
-    "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
+    "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+    "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+    "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+    "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+    "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
+    "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+    "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://cointelegraph.com/magazine/we-are-back-bitcoins-23-rally-on-us-debt-policy-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/defi/2026-08-23-defi-lending-protocol-term-finance-loses-an-estimated-8-5-million-to-governance-exploit-412543|https://www.coindesk.com/policy/2026/08/23/regulation-crypto-is-here-state-of-crypto",
     "https://decrypt.co/376318/pakistan-sets-september-5-deadline-for-crypto-firms-to-register|https://www.coindesk.com/business/2026/08/24/standard-chartered-first-bank-to-distribute-anchorpoint-s-hong-kong-dollar-stablecoin|https://cointelegraph.com/news/sbi-fasset-round-1b-valuation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/376415/hugging-face-13-billion-sale-month-after-openai-hack|https://cointelegraph.com/news/cftc-us-soldier-polymarket-bet-prediction-market-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/376416/strive-buys-81-million-bitcoin-more-shares",
     "https://cointelegraph.com/news/india-tokenized-bonds-digital-rupee?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/tech/2026/08/25/a-3-token-move-just-triggered-usd36-million-in-ethereum-defi-liquidations|https://decrypt.co/376420/grayscale-launches-zcash-etf-following-critical-privacy-flaw-that-rocked-the-cryptocurrency",
@@ -36051,6 +36131,7 @@
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger|https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148|https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
     "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting|https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead|https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
-    "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992|https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop"
+    "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992|https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+    "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540|https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai|https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
