@@ -2,9 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://xeonbit24.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://xeonbit24.com/#crypto-roundup-december-3-2026-at-0859-pm-ict-market-shaken-by-quantum-fears-and</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796306389/xeonbit24/posts/crypto-roundup-december-3-2026-at-0859-pm-ict-market-shaken-by-quantum-fears-and.jpg</image:loc>
+      <image:title>Crypto Roundup December 3, 2026 at 08:59 PM (ICT): Market Shaken by Quantum Fears and ApeChain Exploit</image:title>
+      <image:caption>Crypto Roundup December 3, 2026 at 08:59 PM (ICT): Market Shaken by Quantum Fears and ApeChain Exploit</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://xeonbit24.com/#crypto-roundup-december-2-2026-at-0414-am-ict-regulation-ai-and-bitcoins-nearter</loc>
