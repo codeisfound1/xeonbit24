@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796345312496",
+      "title": "Crypto Roundup December 4, 2026 at 07:48 AM (ICT): Quantum‑Security Alarm, US Mining Costs, and a Bitcoin Slump Drive Market Sentiment",
+      "summary": "A wave of quantum‑security warnings from Coinbase and Bitcoin Core coincided with a US law forcing data‑centers and crypto miners to shoulder grid costs, while Bitcoin hit fresh lows amid Metaplanet’s US launch. The combined regulatory and technical pressures are reshaping risk perception across the crypto ecosystem.",
+      "content": "<p>December 4, 2026 was a turbulent day for the crypto sector. Two parallel narratives dominated headlines: a surge of quantum‑security concerns that prompted Coinbase and Bitcoin Core developers to fast‑track post‑quantum upgrades, and a new U.S. law shifting electricity expenses onto crypto mining facilities. At the same time, Bitcoin’s price slumped to new lows, dragging related assets and prompting high‑profile criticism from investors like Mark Cuban. Below we break down each story, connect the dots, and assess what the next few weeks may hold for traders and institutions.</p>\n<h2>1. Quantum‑Security Alarm: Coinbase’s “Code Red” and Bitcoin Core’s Fixes</h2>\n<p>Both Coinbase (Decrypt, Cointelegraph) and the Bitcoin Core development team (CoinDesk) announced accelerated timelines for quantum‑resistant upgrades. Coinbase’s CEO Brian Armstrong called the situation a “code red,” citing a U.S. intelligence warning that quantum computers could soon threaten current elliptic‑curve signatures. Bitcoin Core developers responded with a promise to deliver post‑quantum signature proposals by the end of January 2027. While no immediate threat to user funds exists, the announcements have injected uncertainty into institutional lending and custodial services, where quantum‑risk assessments are now a compliance priority.</p>\n<h2>2. Trump‑Signed Law Forces Crypto Miners to Pay Grid Costs</h2>\n<p>In a surprising move, President Trump signed legislation requiring AI data centers and crypto mining sites to cover the full cost of the electricity they consume, ending a previous arrangement where utilities absorbed a portion of the load. The law follows voluntary pledges from Big Tech earlier this year to internalize their energy footprints. For miners, the immediate impact is a rise in operating expenses, especially in states with high wholesale rates. The policy could accelerate a shift toward more efficient hardware, renewable‑energy contracts, or migration to jurisdictions with lower electricity tariffs.</p>\n<h2>3. Bitcoin’s Fresh Lows and Metaplanet’s US Expansion</h2>\n<p>Cointelegraph reported that Japan’s Metaplanet launched a U.S. subsidiary just as Bitcoin plunged to new lows, a 15% drop that sent shockwaves through the market. The timing underscores how macro‑level price moves can affect corporate expansion strategies. Metaplanet’s entry into the U.S. is aimed at tapping the growing NFT and gaming audience, but the price slump may dampen short‑term demand for its services. Additionally, Nvidia’s CEO warned that its high‑performance chips are being smuggled into China, raising supply‑chain concerns for miners who rely on these GPUs.</p>\n<h2>4. Mark Cuban’s Critique: Smart Contracts Missed the Mark</h2>\n<p>The Block captured billionaire investor Mark Cuban’s blunt assessment that “BTC and most of crypto have lost their way,” labeling smart contracts a “bust.” Cuban argues that the promise of decentralized applications has been eclipsed by speculative DeFi tokens and meme coins. While his view is provocative, it reflects a broader sentiment among some traditional investors who see limited real‑world utility emerging from current smart‑contract platforms.</p>\n<h2>5. Upbit Parent’s Co‑Founder Resigns Amid Regulatory Headwinds</h2>\n<p>Cointelegraph detailed the resignation of Kim Hyung‑nyon, co‑founder of Dunamu (the parent of South Korean exchange Upbit), citing “excessive regulation” and delays in a planned merger. South Korea’s tightening of crypto licensing and AML rules has created a challenging environment for exchanges, and the leadership shake‑up may signal further consolidation in the region’s market.</p>\n<h2>6. Starknet’s STRK Soars 40% on Quantum‑Resistant L1 Plans</h2>\n<p>Starknet announced a roadmap for a quantum‑resistant Layer‑1 (L1) mainnet slated for Q1 2027, and its token STRK jumped over 40% in response. The move positions Starknet as a front‑runner in the emerging post‑quantum security niche, attracting developers worried about future cryptographic vulnerabilities. The hiring of cryptography expert Nikita Bier adds credibility to the initiative.</p>\n<h2>7. OpenAI and Anthropic Reassure: RSA‑2048 Still Secure</h2>\n<p>Decrypt reported that recent disclosures from AI giants OpenAI and Anthropic sparked a brief encryption scare, but independent experts confirmed that RSA‑2048 remains unbroken. The reassurance is important for crypto wallets and exchanges that still rely on RSA for certain authentication flows, though the industry is already moving toward elliptic‑curve and post‑quantum schemes.</p>\n<h2>8. Daily Crypto News Recap</h2>\n<p>Cointelegraph’s “What Happened in Crypto Today” roundup highlighted the same themes covered above: Bitcoin’s price dip, regulatory friction in Asia, and the growing focus on quantum security. The piece serves as a useful reference for traders tracking short‑term market catalysts.</p>\n<h2>9. Broader Market Impact: DeFi, NFTs, and Institutional Lending</h2>\n<p>The convergence of quantum‑security concerns and higher energy costs is prompting institutional players to reassess risk models. Custodians are demanding proof of quantum‑resistant key management, while lenders are tightening loan‑to‑value ratios for mining operations facing higher electricity bills. Meanwhile, DeFi protocols that rely on smart contracts are under increased scrutiny after Cuban’s comments, potentially slowing new product launches.</p>\n<h2>10. Outlook for the Next Quarter</h2>\n<p>Looking ahead, three forces will likely dominate market sentiment:</p>\n<ul><li><strong>Technical upgrades:</strong> Successful deployment of post‑quantum signatures in Bitcoin and major custodians will restore confidence.</li><li><strong>Regulatory cost shifts:</strong> The U.S. grid‑cost law may accelerate migration to renewable‑energy‑rich regions (e.g., Texas, Canada, Scandinavia) and spur hardware efficiency drives.</li><li><strong>Price volatility:</strong> Bitcoin’s current trajectory suggests further downside risk, especially if macro‑economic data remains weak. A rebound could be triggered by a clear roadmap for quantum security and a stabilizing regulatory environment.</li></ul>\n<h2>Market Outlook</h2>\n<p>In the short term, we expect continued bearish pressure on Bitcoin and correlated altcoins, with volatility spikes around any regulatory announcements or technical milestones. Mid‑term, projects that can demonstrably address quantum risk—such as Starknet, Bitcoin Core, and forward‑looking exchanges like Coinbase—are positioned to attract institutional capital. Energy‑cost dynamics will favor miners that secure long‑term renewable contracts or relocate to low‑cost jurisdictions.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Quantum‑security is now a top‑priority risk factor; expect accelerated upgrades across major protocols and custodians.</li><li>The new U.S. law will raise mining operating costs, potentially reshaping the geographic distribution of hash power.</li><li>Bitcoin’s price slump intensifies scrutiny of crypto’s real‑world utility, echoing criticisms from investors like Mark Cuban.</li><li>Regulatory pressures in Asia (South Korea) and the U.S. are prompting leadership changes and consolidation among exchanges.</li><li>Projects that combine quantum‑resistance with strong developer ecosystems (e.g., Starknet) are likely to outperform in the coming months.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Trump signs law making data centers pay their own grid costs — <em>Cointelegraph</em></li>\n<li>[2] Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express — <em>Cointelegraph</em></li>\n<li>[3] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[4] Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust — <em>The Block</em></li>\n<li>[5] Upbit parent co-founder tenders resignation over regulatory hurdles — <em>Cointelegraph</em></li>\n<li>[6] Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report — <em>Decrypt</em></li>\n<li>[7] STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier — <em>Cointelegraph</em></li>\n<li>[8] Bitcoin Core developers promise quantum fix proposals by end of January 2027 — <em>CoinDesk</em></li>\n<li>[9] 'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections — <em>Decrypt</em></li>\n<li>[10] Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "market",
+        "crypto news",
+        "quantum",
+        "regulation"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796345311/xeonbit24/posts/crypto-roundup-december-4-2026-at-0748-am-ict-quantumsecurity-alarm-us-mining-co.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796345311/xeonbit24/posts/crypto-roundup-december-4-2026-at-0748-am-ict-quantumsecurity-alarm-us-mining-co.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-4-2026-at-0748-am-ict-quantumsecurity-alarm-us-mining-co",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 4, 2026 at 07:48 AM (ICT): Quantum‑Security Alarm, US Mining Costs, and a Bitcoin Slump Drive Ma"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt / CoinDesk",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Trump signs law making data centers pay their own grid costs",
+          "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+          "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
+          "url": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+          "source": "The Block"
+        },
+        {
+          "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+          "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+          "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+          "source": "Decrypt"
+        },
+        {
+          "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+          "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+          "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+          "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-04T00:48:32.496Z",
+      "slug": "crypto-roundup-december-4-2026-at-0748-am-ict-quantumsecurity-alarm-us-mining-co"
+    },
+    {
       "id": "1796306389834",
       "title": "Crypto Roundup December 3, 2026 at 08:59 PM (ICT): Market Shaken by Quantum Fears and ApeChain Exploit",
       "summary": "Bitcoin slumped to multi‑year lows after NSA‑issued quantum‑security warnings, while a massive ApeChain exploit sent ApeCoin tumbling to record lows. Across the ecosystem, projects from Solana to Zcash raced to roll out quantum‑resistant upgrades, highlighting security as the dominant market theme.",
@@ -35512,15 +35593,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/382556/us-voters-back-ai-data-center-restrictions",
-    "https://decrypt.co/382554/canton-coin-sec-no-action-wall-street-tokenization",
-    "https://cointelegraph.com/news/circles-arc-token-sale-earnings-yields-usdc-income?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/resources/what-is-x402-how-ai-agents-pay-with-crypto",
-    "https://decrypt.co/382528/tech-ai-stocks-split-democratic-microsoft-jumps-tesla-nvidia-tank",
-    "https://www.theblock.co/news/ecosystems/2026-11-04-coinbase-security-cold-storage-binance-hack-432880",
-    "https://decrypt.co/382515/bitcoin-rebounds-democratic-midterm-sweep-crypto-washington",
-    "https://decrypt.co/382513/wall-streets-plumbing-onchain-morgan-stanley-tokenizes-securities",
-    "https://www.theblock.co/news/business/2026-11-04-schroders-centrifuge-tokenized-emerging-markets-debt-fund-solana-432878",
     "https://cointelegraph.com/news/polygon-hard-fork-binance-polymarket-6-8m-hack-recovery?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/tech/2026/11/05/zcash-is-about-to-freeze-usd16-million-in-its-oldest-privacy-pool",
     "https://www.coindesk.com/policy/2026/11/05/the-pile-of-lawsuits-against-kalshi-just-grew-by-one",
@@ -36011,10 +36083,18 @@
     "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
     "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
     "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+    "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+    "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+    "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+    "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+    "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+    "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/376415/hugging-face-13-billion-sale-month-after-openai-hack|https://cointelegraph.com/news/cftc-us-soldier-polymarket-bet-prediction-market-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/376416/strive-buys-81-million-bitcoin-more-shares",
     "https://cointelegraph.com/news/india-tokenized-bonds-digital-rupee?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/tech/2026/08/25/a-3-token-move-just-triggered-usd36-million-in-ethereum-defi-liquidations|https://decrypt.co/376420/grayscale-launches-zcash-etf-following-critical-privacy-flaw-that-rocked-the-cryptocurrency",
     "https://decrypt.co/376573/elon-musk-spacex-100-billion-spaceport|https://www.coindesk.com/policy/2026/08/25/u-s-state-banking-associations-plan-to-launch-their-own-nationwide-blockchain-network|https://decrypt.co/376559/xrp-price-cools-where-next",
     "https://cointelegraph.com/news/taurus-digital-asset-platforms-swift-blockchain-ledger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/376580/morning-minute-layerzero-announces-atlas-as-new-settlement-engine|https://www.theblock.co/news/markets/2026-08-26-altitude-sickness-can-wait-bitcoins-historic-short-squeeze-bessent-catalyst-may-signal-bull-market-reset-analysts-say-412785",
@@ -36213,6 +36293,7 @@
     "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting|https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead|https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
     "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992|https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
     "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540|https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai|https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape|https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees"
+    "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape|https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+    "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
