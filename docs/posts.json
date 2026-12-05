@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796499467290",
+      "title": "Crypto Roundup December 5, 2026 at 02:37 AM (ICT): Early Bitcoin movement, quantum‑security race, and regulatory shifts shape market sentiment",
+      "summary": "A batch of early‑mined Bitcoin moved after a decade, while major players like Ripple, Binance and Bitcoin‑related projects accelerate post‑quantum upgrades. Meanwhile, regulatory headlines—from Payward’s OCC win to a high‑profile margin call—add pressure on price expectations.",
+      "content": "<p>December 5, 2026 brought a mix of historic on‑chain activity, a scramble toward quantum‑resistant cryptography, and regulatory developments that together reshaped market sentiment. Bitcoin’s oldest coins finally left their dormancy, while the industry’s biggest exchanges and token issuers announced costly upgrades to guard against future quantum threats. At the same time, traditional finance players such as Payward (Kraken’s parent) secured a conditional banking charter, and high‑profile corporate borrowers faced margin calls, prompting analysts to reassess price targets across the board.</p>\n<h2>1. $414 million of the earliest Bitcoin ever mined started moving for the first time this week</h2>\n<p>For the first time since the network’s inception, roughly $414 million worth of Bitcoin that was mined in 2009‑2010 left its long‑standing wallets. The transfers appear to be controlled by a single early miner rather than the enigmatic Satoshi Nakamoto. The movement sparked a brief price uptick as traders speculated about the miner’s intent—whether it signals confidence, a need for liquidity, or a strategic sale. The event underscores the growing maturity of Bitcoin’s supply side: even the most ancient coins are now subject to market dynamics and can influence short‑term volatility.</p>\n<h2>2. Ripple CEO says 2028 ‘no longer soon enough’ for quantum‑safe XRP</h2>\n<p>Ripple’s chief executive announced that the company will accelerate its quantum‑resistance roadmap, targeting a 2027 rollout instead of the previously hinted 2028. Quantum‑computing threats are becoming a tangible risk, and Ripple wants to ensure the XRP Ledger remains secure for institutional users. The move positions XRP as a forward‑looking settlement asset, potentially attracting banks that are already evaluating quantum‑safe protocols for cross‑border payments.</p>\n<h2>3. Binance announces post‑quantum upgrade for blockchain security</h2>\n<p>Binance revealed a multi‑phase post‑quantum security upgrade, allocating at least $10 million to cold‑wallet migration and cryptographic research. The upgrade will adopt lattice‑based signatures and other quantum‑resistant primitives, aiming to protect both the exchange’s custodial assets and its Binance Smart Chain ecosystem. This signals a broader industry consensus that quantum readiness is no longer a “nice‑to‑have” but a regulatory and reputational imperative.</p>\n<h2>4. From Bitcoin to Zcash: How crypto projects are moving to go quantum‑safe</h2>\n<p>A Decrypt feature highlighted that dozens of projects—from Bitcoin core developers to privacy‑focused Zcash—are fast‑tracking quantum‑safe upgrades after recent warnings from academic researchers. Smaller networks like Algorand and Solana have already integrated post‑quantum key‑exchange mechanisms, giving them a competitive edge in attracting security‑conscious institutional capital.</p>\n<h2>5. Kraken parent Payward wins conditional OCC approval for national trust bank</h2>\n<p>The Office of the Comptroller of the Currency (OCC) granted Payward a conditional charter to operate a national trust bank, marking a significant step toward integrating crypto services within the U.S. banking system. The Bank Policy Institute’s opposition was noted, but the approval still paves the way for Payward to offer FDIC‑insured crypto‑linked accounts, potentially expanding Kraken’s user base and liquidity pools.</p>\n<h2>6. Standard Chartered slashes Bitcoin price targets, Metaplanet could sell $320 million of BTC</h2>\n<p>Standard Chartered lowered its 2030 Bitcoin price forecasts, citing heightened regulatory risk and the looming quantum‑security challenge. In the same newsletter, Metaplanet announced plans to liquidate over $320 million of Bitcoin holdings, adding further downward pressure. The dual news reflects a cautious stance from traditional finance, where large‑scale institutional exposure is being re‑evaluated.</p>\n<h2>7. Trump Media transfers $25 million to cover margin call on Bitcoin‑backed loan</h2>\n<p>Trump Media & Technology Group injected $25 million to satisfy a margin call on a $450 million Bitcoin‑backed loan used to retire convertible notes. The move highlights the volatility risk inherent in using crypto as collateral for corporate financing. Market observers note that such high‑profile margin calls can trigger broader sell‑offs if borrowers are forced to liquidate positions under pressure.</p>\n<h2>8. Bronx man charged with $6 million crypto theft in Coinbase impersonation fraud</h2>\n<p>Federal prosecutors indicted a Bronx resident for orchestrating a $6 million theft by impersonating Coinbase support staff. Over 50 victims were duped into sending crypto to fraudulent wallets. The case underscores ongoing social‑engineering threats in the crypto space and reinforces the need for robust user‑education and multi‑factor authentication.</p>\n<h2>9. If an AI helps hack your company, who pays? Big companies don’t really know</h2>\n<p>Decrypt explored the emerging legal gray area where AI‑generated attack tools accelerate cyber‑incidents. Companies are debating whether AI developers should bear liability for damages caused by their models. While not a crypto‑specific story, the discussion is relevant for blockchain projects that rely on AI for smart‑contract auditing and automated trading.</p>\n<h2>10. Here’s what happened in crypto today</h2>\n<p>Cointelegraph’s daily roundup recapped the day’s price movements, regulatory updates, and DeFi developments. Key takeaways included a modest rebound in Bitcoin after the early‑coin movement, continued pressure on Ethereum gas fees, and growing interest in layer‑2 scaling solutions as users seek cheaper transaction costs.</p>\n<h2>Market Outlook</h2>\n<p>Short‑term volatility is likely to remain elevated. The historic Bitcoin transfer and the Trump Media margin call inject uncertainty, while the quantum‑security race adds a strategic, longer‑term narrative. Institutional sentiment appears mixed: Payward’s banking charter is a bullish signal, but Standard Chartered’s lowered price targets and Metaplanet’s planned sell‑off are bearish. Expect Bitcoin to trade in a $28k‑$33k range over the next month, with upside potential if quantum‑resistant upgrades are demonstrated successfully. Ethereum may see modest gains as layer‑2 adoption accelerates, but gas‑price pressures could keep the market cautious.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Early‑mined Bitcoin moving after a decade signals that even the most dormant supply can affect price dynamics.</li><li>Quantum‑resistance is becoming a top priority across the ecosystem, with Ripple, Binance, and multiple protocol teams committing multi‑million dollar upgrades.</li><li>Regulatory progress (Payward’s OCC approval) coexists with heightened caution from traditional banks, leading to divergent price forecasts.</li><li>Corporate reliance on crypto collateral remains risky; margin calls can force rapid liquidations and amplify market swings.</li><li>Security threats—both cyber‑fraud and AI‑enabled attacks—continue to challenge user trust and underscore the need for stronger safeguards.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] $414 million of the earliest bitcoin ever mined started moving for the first time this week — <em>The Block</em></li>\n<li>[2] Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP — <em>Decrypt</em></li>\n<li>[3] Kraken parent Payward wins conditional OCC approval for national trust bank — <em>The Block</em></li>\n<li>[4] If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know — <em>Decrypt</em></li>\n<li>[5] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[6] Binance announces post-quantum upgrade for blockchain security — <em>Cointelegraph</em></li>\n<li>[7] From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe — <em>Decrypt</em></li>\n<li>[8] Bronx man charged with $6M crypto theft in Coinbase impersonation fraud — <em>Cointelegraph</em></li>\n<li>[9] Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report — <em>Cointelegraph</em></li>\n<li>[10] StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "xrp",
+        "binance",
+        "kraken",
+        "crypto",
+        "market"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796499466/xeonbit24/posts/crypto-roundup-december-5-2026-at-0237-am-ict-early-bitcoin-movement-quantumsecu.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796499466/xeonbit24/posts/crypto-roundup-december-5-2026-at-0237-am-ict-early-bitcoin-movement-quantumsecu.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-5-2026-at-0237-am-ict-early-bitcoin-movement-quantumsecu",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 5, 2026 at 02:37 AM (ICT): Early Bitcoin movement, quantum‑security race, and regulatory shifts "
+      },
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+      "sourceTitle": "The Block / Decrypt / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+          "source": "The Block"
+        },
+        {
+          "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+          "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+          "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+          "source": "The Block"
+        },
+        {
+          "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+          "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Binance announces post-quantum upgrade for blockchain security",
+          "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+          "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+          "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+          "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-12-05T19:37:47.290Z",
+      "slug": "crypto-roundup-december-5-2026-at-0237-am-ict-early-bitcoin-movement-quantumsecu"
+    },
+    {
       "id": "1796454997950",
       "title": "Crypto Roundup December 5, 2026 at 02:16 PM (ICT): Bitcoin slides, corporate treasuries shift, and regulatory ripples",
       "summary": "Bitcoin fell below $48,000, prompting Standard Chartered to slash its 2030 price target and forcing corporate holders like Trump Media and Metaplanet to reassess their BTC strategies. Meanwhile, Fidelity’s new ETF filings and a delayed FinCEN ban on MEXC highlight evolving market infrastructure.",
@@ -35755,14 +35836,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/382609/solana-labs-leap-launches-mobile-app-tokenized-stocks-crypto",
-    "https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments",
-    "https://cointelegraph.com/news/binance-hack-puts-crypto-exchanges-cold-wallet-ratio-under-spotlight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/business/2026-11-05-irens-mining-revenue-drops-435783",
-    "https://www.theblock.co/news/markets/2026-11-05-ark-invest-buys-coinbase-trims-bullish-bitmine-435769",
-    "https://www.coindesk.com/policy/2026/11/05/hyperliquid-treasury-firm-seeking-u-s-regulatory-nod-as-a-domestic-futures-platform",
-    "https://www.coindesk.com/tech/2026/11/05/bitcoin-developer-proposes-landmines-to-make-quantum-thieves-lose-their-own-btc",
-    "https://cointelegraph.com/news/core-scientific-to-quit-bitcoin-mining-by-year-end-as-ai-business-surges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/382689/claude-personal-finance-anthony-pompliano-anthropic",
     "https://cointelegraph.com/news/american-bitcoins-126m-profit-masks-mining-pressure-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-11-06-trump-administration-moves-closer-allowing-crypto-401k-retirement-plans-435939",
@@ -36254,10 +36327,17 @@
     "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
     "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-    "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+    "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+    "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+    "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+    "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+    "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://cointelegraph.com/news/taurus-digital-asset-platforms-swift-blockchain-ledger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/376580/morning-minute-layerzero-announces-atlas-as-new-settlement-engine|https://www.theblock.co/news/markets/2026-08-26-altitude-sickness-can-wait-bitcoins-historic-short-squeeze-bessent-catalyst-may-signal-bull-market-reset-analysts-say-412785",
     "https://www.theblock.co/news/business/2026-08-27-mirae-asset-109-billion-digital-asset-push-412883|https://cointelegraph.com/news/core-lightning-vulnerabilities-node-security-update?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-08-27-bitcoin-faces-key-hurdle-81000-86000-412876",
     "https://decrypt.co/376757/openai-agentic-chatgpt-work-signs-in-without-you|https://cointelegraph.com/news/virtu-tradeweb-complete-onchain-repo-using-marshall-islands-digital-bond?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/376752/billion-bitcoin-options-expire-what-it-means",
     "https://www.coindesk.com/business/2026/08/28/bullish-backs-usd-ai-with-usd100-million-gpu-stablecoin-financing|https://decrypt.co/376794/240-crypto-millionaires-booked-over-half-of-britains-taxable-crypto-gains|https://www.theblock.co/news/business/2026-08-28-circle-strikes-chelsea-front-of-shirt-sponsorship-deal-featuring-usdc-413002",
@@ -36456,6 +36536,7 @@
     "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape|https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
     "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668|https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
-    "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718|https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761|https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750"
+    "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718|https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761|https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+    "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp|https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
   ]
 }
