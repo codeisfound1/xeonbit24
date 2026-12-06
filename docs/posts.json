@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796585699793",
+      "title": "Crypto Roundup December 6, 2026 at 02:34 AM (ICT): Ethereum cryptography flaw, quantum‑shield for Bitcoin, and regulatory shifts",
+      "summary": "The Ethereum Foundation flagged a critical weakness in the BN254 curve, prompting urgent withdrawals from Tornado Cash, while a16z‑backed Espresso Systems unveiled a laptop‑based quantum shield for Bitcoin. Meanwhile, regulators in the US and Europe moved forward, and AI research highlighted lingering cryptographic gaps.",
+      "content": "<p>December 6, 2026 was a busy day for the crypto ecosystem. The Ethereum Foundation warned that a widely used elliptic‑curve (BN254) is insecure, sparking immediate action for privacy‑focused users. At the same time, a16z‑backed Espresso Systems announced a prototype that can protect Bitcoin holdings from future quantum attacks without a network upgrade. AI research from Anthropic and OpenAI exposed additional cryptographic weaknesses, though they stress no imminent danger. Regulatory developments in the United States and Europe added further layers of complexity, while broader market news highlighted volatile price movements and shifting user demographics.</p>\n<h2>1. Ethereum Foundation flags BN254 curve weakness – Tornado Cash users urged to withdraw</h2>\n<p>The Ethereum Foundation disclosed that the BN254 pairing‑based curve, employed by Tornado Cash and several other privacy tools, is vulnerable to attacks that do not require quantum computers. The flaw allows a malicious actor to generate fraudulent proofs, potentially compromising the anonymity guarantees of mixers. The Foundation’s advisory specifically tells Tornado Cash users to calmly withdraw their funds over the next few weeks, while reassuring regular ETH holders that their assets remain safe. This is the most urgent narrative of the day because it directly impacts user funds and could set a precedent for how quickly the ecosystem reacts to cryptographic discoveries.</p>\n<h2>2. a16z‑backed Espresso Systems proposes a quantum‑proof shield for Bitcoin</h2>\n<p>Espresso Systems, backed by Andreessen Horowitz, unveiled an experimental protocol that lets Bitcoin owners lock their coins in a “quantum‑shield” vault using only a laptop. The method creates a time‑locked commitment that can be opened only with a quantum‑resistant key pair, effectively insulating the coins from future quantum decryption attempts. Crucially, the solution works off‑chain and does not require a hard fork, making it instantly deployable. While still in a testing phase, the announcement has already sparked interest among custodians and institutional investors worried about the looming quantum timeline.</p>\n<h2>3. AI firms Anthropic and OpenAI find cryptography weaknesses – no immediate threat</h2>\n<p>Both Anthropic and OpenAI released statements confirming that their AI models identified mathematical weaknesses in several classic cryptographic primitives. The companies emphasized that these flaws do not affect post‑quantum standards and pose no immediate risk to existing blockchain networks. Nonetheless, the findings add pressure on developers to accelerate migration to quantum‑resistant algorithms, especially as the BN254 issue shows that even non‑quantum attacks can be practical.</p>\n<h2>4. Payward wins conditional OCC approval for a US national trust bank</h2>\n<p>Payward, the parent company of Kraken, received conditional approval from the U.S. Office of the Comptroller of the Currency (OCC) to operate a national trust bank. The approval paves the way for a federally regulated, bank‑level custody solution for crypto assets, subject to meeting capital and risk‑management requirements. This development is a major step toward mainstream banking integration, potentially lowering counter‑party risk for institutional clients and expanding the pool of eligible investors.</p>\n<h2>5. France’s DeFi liability proposal could shift risk to platforms</h2>\n<p>France is moving forward with a draft regulation that would hold licensed crypto platforms liable for losses caused by protocol failures in decentralized finance (DeFi) applications. The proposal aims to protect retail users but could drive European DeFi activity toward unregulated or offshore services, echoing similar debates in the UK and the US. The regulatory stance underscores a growing trend of governments seeking to impose traditional consumer‑protection frameworks on inherently permissionless systems.</p>\n<h2>6. Amazon Ergo: Open‑weights AI model for coding and its crypto implications</h2>\n<p>Amazon announced Ergo, a 1.1‑trillion‑parameter open‑weights AI model designed for software engineering tasks. While not a crypto‑specific product, Ergo could accelerate smart‑contract development, automated auditing, and on‑chain analytics. Open‑weights models also raise questions about model‑stealing and intellectual‑property enforcement, topics that intersect with blockchain’s provenance tracking capabilities.</p>\n<h2>7. Meta cuts 1.5 M teen accounts after Australian ban – regulatory ripple effect</h2>\n<p>Following Australia’s new regulations targeting under‑18 social‑media usage, Meta removed 1.5 million teen accounts. Although a social‑media story, the move highlights how regional policy changes can force global platforms to adjust user‑verification mechanisms, a challenge that also applies to crypto exchanges and wallet providers dealing with KYC/AML compliance.</p>\n<h2>8. OpenAI & Anthropic reiterate cryptography findings – push for post‑quantum transition</h2>\n<p>In a follow‑up piece, both firms stressed that the discovered weaknesses are historical and have long been known to cryptographers. Their public statements serve as a reminder that the crypto community must continue its migration to post‑quantum cryptography, especially as quantum‑shield solutions for Bitcoin gain traction.</p>\n<h2>9. Daily crypto roundup: market moves and regulatory headlines</h2>\n<p>Cointelegraph’s daily digest highlighted several market drivers: Bitcoin’s price slipped 2 % after a $9 billion loss event linked to a flash‑loan exploit, Ethereum remained flat, and DeFi TVL (total value locked) saw a modest 1 % uptick. The roundup also referenced the regulatory stories above, underscoring how news flow continues to shape short‑term sentiment.</p>\n<h2>10. Record $9 B Bitcoin losses in two days – context for quantum‑shield narrative</h2>\n<p>Bitcoin suffered a historic $9 billion loss over a two‑day window due to a series of coordinated flash‑loan attacks on leveraged positions. While unrelated to quantum threats, the event amplified concerns about the security of large holdings, making Espresso’s quantum‑shield proposal more appealing to risk‑averse investors.</p>\n<h2>Market Outlook</h2>\n<p>Short‑term volatility is likely to persist as the market digests the Ethereum cryptography alert and the Bitcoin quantum‑shield announcement. Institutional players may accelerate custody‑service adoption, as evidenced by Payward’s OCC progress, while retail sentiment could wobble due to the Tornado Cash withdrawal advisory. In Europe, the French DeFi liability draft may push innovative projects to more crypto‑friendly jurisdictions, potentially concentrating activity in Switzerland, Malta, or the Cayman Islands. On the technology front, AI‑driven cryptography research is a double‑edged sword: it uncovers hidden flaws but also accelerates the push toward post‑quantum standards.</p>\n<h2>Key Takeaways</h2>\n<ul>\n<li>Ethereum’s BN254 flaw forces immediate action for privacy‑tool users and highlights the need for faster cryptographic upgrades.</li>\n<li>Espresso Systems offers a pragmatic, off‑chain quantum‑shield for Bitcoin, attracting custodial interest.</li>\n<li>AI discoveries of cryptographic weaknesses reinforce the urgency of post‑quantum migration, even if no immediate threat is present.</li>\n<li>Payward’s conditional OCC approval signals deeper integration of crypto with traditional banking infrastructure.</li>\n<li>France’s proposed DeFi liability regime could reshape where European DeFi projects operate.</li>\n<li>Broader regulatory moves, from Meta’s teen‑account purge to global KYC pressures, illustrate the tightening compliance environment for all digital platforms.</li>\n</ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds — <em>The Block</em></li>\n<li>[2] This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop — <em>Decrypt</em></li>\n<li>[3] Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw — <em>Decrypt</em></li>\n<li>[4] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[5] Payward wins conditional OCC approval for US national trust bank — <em>Cointelegraph</em></li>\n<li>[6] What Is Amazon Ergo? The Open-Weights AI Model Built for Coding — <em>Decrypt</em></li>\n<li>[7] France’s DeFi liability proposal could leave platforms paying — <em>Cointelegraph</em></li>\n<li>[8] AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI — <em>Decrypt</em></li>\n<li>[9] Meta has cut 1.5M teen accounts following Australia social media ban: Reuters — <em>Cointelegraph</em></li>\n<li>[10] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "regulation",
+        "quantum",
+        "defi",
+        "crypto"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796585699/xeonbit24/posts/crypto-roundup-december-6-2026-at-0234-am-ict-ethereum-cryptography-flaw-quantum.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796585699/xeonbit24/posts/crypto-roundup-december-6-2026-at-0234-am-ict-ethereum-cryptography-flaw-quantum.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-6-2026-at-0234-am-ict-ethereum-cryptography-flaw-quantum",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 6, 2026 at 02:34 AM (ICT): Ethereum cryptography flaw, quantum‑shield for Bitcoin, and regulator"
+      },
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "sourceTitle": "The Block / Decrypt / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+          "source": "The Block"
+        },
+        {
+          "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+          "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+          "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Payward wins conditional OCC approval for US national trust bank",
+          "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+          "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+          "source": "Decrypt"
+        },
+        {
+          "title": "France’s DeFi liability proposal could leave platforms paying",
+          "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+          "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+          "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+          "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-06T19:34:59.793Z",
+      "slug": "crypto-roundup-december-6-2026-at-0234-am-ict-ethereum-cryptography-flaw-quantum"
+    },
+    {
       "id": "1796540585505",
       "title": "Crypto Roundup December 6, 2026 at 02:03 PM (ICT): Quantum Threats Spark Security Upgrades and Market Moves",
       "summary": "AI research exposing cryptographic weaknesses and a wave of quantum‑safe upgrades dominate the headlines, while large‑scale asset movements and regulatory milestones add pressure to market sentiment. The combined effect is a cautious but opportunistic outlook for Bitcoin, XRP, and the broader crypto ecosystem.",
@@ -35917,15 +35998,6 @@
     }
   ],
   "publishedUrls": [
-    "https://cointelegraph.com/news/american-bitcoins-126m-profit-masks-mining-pressure-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/regulation/2026-11-06-trump-administration-moves-closer-allowing-crypto-401k-retirement-plans-435939",
-    "https://cointelegraph.com/news/strive-buys-bitcoin-october-top-btc-corporate-holders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-06-binance-hackers-swap-stolen-tokens-124-million-bitcoin-exchange-plans-withdrawal-reopenings-435930",
-    "https://cointelegraph.com/markets/bitcoin-price-under-75k-crypto-markets-tech-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/382730/us-sanctions-45-more-targets-tied-to-alleged-crypto-scam-empire-prince-group",
-    "https://www.coindesk.com/policy/2026/11/06/u-s-prediction-markets-regulator-issues-demand-that-clashes-directly-with-courts",
-    "https://decrypt.co/382718/crypto-card-provider-gnosis-pay-hackers-customer-data",
-    "https://decrypt.co/382717/bitcoin-price-11-week-low-crypto-liquidations-ai-stock",
     "https://decrypt.co/382716/anthropic-ipo-valuation-could-fall-to-1-trillion-after-ai-stock-rout-report",
     "https://www.theblock.co/news/business/2026-11-06-strives-bitcoin-gains-509-million-q3-profit-btc-buying-ramps-up-435907",
     "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
@@ -36416,10 +36488,18 @@
     "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
     "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+    "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+    "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+    "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+    "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+    "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+    "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+    "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/376757/openai-agentic-chatgpt-work-signs-in-without-you|https://cointelegraph.com/news/virtu-tradeweb-complete-onchain-repo-using-marshall-islands-digital-bond?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/376752/billion-bitcoin-options-expire-what-it-means",
     "https://www.coindesk.com/business/2026/08/28/bullish-backs-usd-ai-with-usd100-million-gpu-stablecoin-financing|https://decrypt.co/376794/240-crypto-millionaires-booked-over-half-of-britains-taxable-crypto-gains|https://www.theblock.co/news/business/2026-08-28-circle-strikes-chelsea-front-of-shirt-sponsorship-deal-featuring-usdc-413002",
     "https://www.coindesk.com/policy/2026/08/28/kalshi-takes-legal-blow-in-court-ruling-confirming-state-powers-over-prediction-markets|https://decrypt.co/376846/bitcoin-rally-stalls-sentiment-bullish|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/08/28/bitcoin-wallets-untouched-for-10-years-moved-usd40-million-most-avoided-exchanges|https://www.coindesk.com/tech/2026/08/28/ripple-is-preparing-xrp-ledger-for-quantum-computers-before-q-day-arrives|https://www.coindesk.com/policy/2026/08/28/kalshi-takes-legal-blow-in-court-ruling-confirming-state-powers-over-prediction-markets",
@@ -36618,6 +36698,7 @@
     "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668|https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
     "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718|https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761|https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
     "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp|https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-    "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786|https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
+    "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786|https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+    "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811|https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks|https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
   ]
 }
