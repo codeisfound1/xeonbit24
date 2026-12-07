@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796629218270",
+      "title": "Crypto Roundup December 7, 2026 at 02:40 PM (ICT): ETF Outflows, Quantum Fears, and a New Bitcoin Shield",
+      "summary": "Spot Bitcoin ETFs recorded a $1.8 billion weekly outflow, while Ethereum’s core cryptography faces fresh scrutiny. At the same time, quantum‑resistance solutions emerge, sparking debate over the next security frontier.",
+      "content": "<p>December 7 2026 was a turbulent day for crypto markets. Capital fled spot Bitcoin exchange‑traded funds (ETFs) at a rate only surpassed by early‑2025, and the Ethereum ecosystem issued stark warnings about the weakening of its signature mathematics. Simultaneously, high‑profile voices—from Michael Saylor to Vitalik Buterin—reaffirmed confidence in Bitcoin’s resilience, while a‑16‑z‑backed Espresso Systems unveiled a laptop‑based quantum shield for BTC. Across the board, regulators and intelligence agencies are probing AI‑driven cryptography research, adding another layer of uncertainty.</p>\n<h2>1. Spot Bitcoin ETFs shed $1.8 billion in second‑largest weekly outflow on record</h2>\n<p>The Block reports that spot Bitcoin ETFs experienced a net outflow of $1.8 billion this week, the second‑largest on record after the $2.6 billion drain in February 2025. The outflow reflects growing investor anxiety amid heightened macro‑risk, a flattening risk‑on rally, and the looming specter of quantum‑related headlines. Institutional investors appear to be reallocating toward cash or alternative crypto‑linked products, while retail participation in ETFs remains muted.</p>\n<h2>2. Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’</h2>\n<p>Buterin warned that “whisper networks” suggest the elliptic‑curve math underpinning Ethereum’s validator signatures has been significantly weakened. This admission aligns with recent Ethereum Foundation alerts (see article 9) urging Tornado Cash users to withdraw funds. The concern centers on the BN254 curve, widely used for zk‑SNARKs and other privacy primitives. If the curve is vulnerable to advanced lattice attacks—potentially accelerated by AI‑enhanced algorithms—Ethereum’s consensus security could be compromised.</p>\n<h2>3. Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds</h2>\n<p>The Foundation’s advisory highlights that the cryptographic primitives employed by Tornado Cash, a privacy mixer, may no longer be trustworthy. While regular ETH holders are told they need not act, the message underscores a broader shift: core Ethereum tooling may need rapid migration to post‑quantum or lattice‑based schemes. The warning also fuels market sentiment, as privacy‑focused DeFi projects face heightened scrutiny.</p>\n<h2>4. BN254 explained: What Ethereum’s warning means for crypto</h2>\n<p>Cointelegraph’s deep‑dive clarifies that dozens of protocols—ranging from Layer‑2 rollups to NFT marketplaces—rely on the BN254 pairing‑based curve. Its potential breakage would ripple through zk‑Rollups (e.g., zkSync, StarkNet) and cross‑chain bridges that depend on zero‑knowledge proofs. Developers are now racing to adopt newer curves like BN256 or the post‑quantum friendly Falcon, but migration timelines remain uncertain.</p>\n<h2>5. Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says</h2>\n<p>The Ethereum Foundation’s statement sparked debate among cryptographers, some of whom argue the warning may be premature. Critics point out that while theoretical attacks exist, practical exploitation at scale still requires massive computational resources. Nonetheless, the public nature of the warning has already prompted a dip in privacy‑token volumes and increased withdrawals from mixers.</p>\n<h2>6. NSA mulls restrictions on AI‑powered cryptography research: Reuters</h2>\n<p>Reports reveal the NSA is considering policy limits on AI‑driven cryptanalysis after Google, OpenAI, and Anthropic paused certain projects. The agency fears that large language models could autonomously discover weaknesses in widely deployed cryptographic standards, accelerating the timeline for a “cryptographic arms race.” This regulatory pressure adds another variable for developers weighing AI assistance against compliance risk.</p>\n<h2>7. NSA weighs restrictions on AI‑powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters</h2>\n<p>The Block echoes the Reuters story, noting that unreleased AI models have already flagged vulnerabilities in internet‑wide cryptography. The pause signals a cautious approach from the industry, but also highlights the dual‑use nature of AI: a tool for both strengthening and breaking security.\n</p>\n<h2>8. Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest</h2>\n<p>Cointelegraph’s magazine piece frames the AI‑cryptography clash as a “race to PQAI” (post‑quantum AI). Some politicians and cryptographers argue that AI may be surfacing attacks the NSA already knows, raising concerns about undisclosed backdoors. While sensational, the article underscores the need for transparent, open‑source audits of AI‑generated cryptanalysis.</p>\n<h2>9. Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase</h2>\n<p>Michael Saylor reaffirmed his confidence in Bitcoin’s SHA‑256 and ECDSA security, describing the network’s cryptography as “quantum‑resistant enough for now.” He also hinted at a new BTC acquisition under his “Quantum Transition” strategy, suggesting that institutional players may view Bitcoin as a hedge against future quantum disruption.</p>\n<h2>10. This a16z‑Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop</h2>\n<p>Espresso Systems unveiled a prototype that lets Bitcoin holders encrypt their private keys with a post‑quantum lattice scheme, all from a standard laptop. The solution does not require a hard fork; instead, it creates an off‑chain “shield” that can be verified later. While still experimental, the demo demonstrates that practical quantum‑resistance tools are emerging faster than many expected.</p>\n<h2>Market Outlook</h2>\n<p>Collectively, the headlines paint a picture of a market at a crossroads. Capital outflows from Bitcoin ETFs signal short‑term risk aversion, yet the same period sees renewed confidence from high‑profile Bitcoin advocates. Ethereum’s cryptographic alarm is likely to accelerate migration to newer curves and possibly spur a wave of post‑quantum research, which could temporarily fragment the ecosystem as projects scramble to upgrade. Meanwhile, regulatory attention on AI‑driven cryptanalysis introduces an additional compliance layer that could slow innovation but also incentivize more rigorous, open‑source security audits.</p>\n<p>In the near term, we expect continued volatility in BTC‑linked products as investors weigh quantum‑risk narratives against traditional macro factors. ETH may experience a modest dip in price, especially for privacy‑oriented tokens, while DeFi protocols that rely on zk‑proofs could see liquidity shifts toward platforms already experimenting with quantum‑safe primitives. The emergence of practical quantum shields (Espresso) may create a niche market for “quantum‑insurance” services, attracting institutional capital seeking long‑term protection.</p>\n<h2>Key Takeaways</h2>\n<ul>\n<li><strong>ETF outflows highlight short‑term caution:</strong> $1.8 billion left spot Bitcoin ETFs, indicating investors are reallocating amid security‑related headlines.</li>\n<li><strong>Ethereum’s core cryptography is under fire:</strong> Both Vitalik and the Ethereum Foundation warn that the BN254 curve and related elliptic‑curve signatures may be vulnerable, prompting urgent migration plans.</li>\n<li><strong>AI‑enabled cryptanalysis is attracting regulatory scrutiny:</strong> The NSA’s potential restrictions could shape how AI research is conducted in the crypto space.</li>\n<li><strong>Quantum‑risk narratives are diverging:</strong> Saylor remains bullish on Bitcoin’s security, while Espresso Systems offers a tangible, laptop‑based quantum shield.</li>\n<li><strong>Privacy tools face immediate pressure:</strong> Tornado Cash users are urged to withdraw, and privacy‑token volumes may contract until new cryptographic guarantees are in place.</li>\n<li><strong>Opportunities arise from the uncertainty:</strong> Projects that can deliver post‑quantum‑ready solutions or audit AI‑found vulnerabilities are likely to attract both developer talent and capital.</li>\n</ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record — <em>The Block</em></li>\n<li>[2] BN254 explained: What Ethereum’s warning means for crypto — <em>Cointelegraph</em></li>\n<li>[3] NSA mulls restrictions on AI-powered cryptography research: Reuters — <em>Cointelegraph</em></li>\n<li>[4] Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says — <em>Cointelegraph</em></li>\n<li>[5] Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest — <em>Cointelegraph</em></li>\n<li>[6] Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase — <em>The Block</em></li>\n<li>[7] NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters — <em>The Block</em></li>\n<li>[8] Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’ — <em>The Block</em></li>\n<li>[9] Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds — <em>The Block</em></li>\n<li>[10] This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop — <em>Decrypt</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "quantum",
+        "crypto",
+        "market",
+        "defi"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796629217/xeonbit24/posts/crypto-roundup-december-7-2026-at-0240-pm-ict-etf-outflows-quantum-fears-and-a-n.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796629217/xeonbit24/posts/crypto-roundup-december-7-2026-at-0240-pm-ict-etf-outflows-quantum-fears-and-a-n.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-7-2026-at-0240-pm-ict-etf-outflows-quantum-fears-and-a-n",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 7, 2026 at 02:40 PM (ICT): ETF Outflows, Quantum Fears, and a New Bitcoin Shield"
+      },
+      "sourceUrl": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+      "sourceTitle": "The Block / Cointelegraph / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+          "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+          "source": "The Block"
+        },
+        {
+          "title": "BN254 explained: What Ethereum’s warning means for crypto",
+          "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+          "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+          "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+          "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+          "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+          "source": "The Block"
+        },
+        {
+          "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+          "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+          "source": "The Block"
+        },
+        {
+          "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+          "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+          "source": "The Block"
+        },
+        {
+          "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+          "source": "The Block"
+        },
+        {
+          "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+          "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+          "source": "Decrypt"
+        }
+      ],
+      "publishedAt": "2026-12-07T07:40:18.270Z",
+      "slug": "crypto-roundup-december-7-2026-at-0240-pm-ict-etf-outflows-quantum-fears-and-a-n"
+    },
+    {
       "id": "1796585699793",
       "title": "Crypto Roundup December 6, 2026 at 02:34 AM (ICT): Ethereum cryptography flaw, quantum‑shield for Bitcoin, and regulatory shifts",
       "summary": "The Ethereum Foundation flagged a critical weakness in the BN254 curve, prompting urgent withdrawals from Tornado Cash, while a16z‑backed Espresso Systems unveiled a laptop‑based quantum shield for Bitcoin. Meanwhile, regulators in the US and Europe moved forward, and AI research highlighted lingering cryptographic gaps.",
@@ -35998,14 +36079,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/382716/anthropic-ipo-valuation-could-fall-to-1-trillion-after-ai-stock-rout-report",
-    "https://www.theblock.co/news/business/2026-11-06-strives-bitcoin-gains-509-million-q3-profit-btc-buying-ramps-up-435907",
-    "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
-    "https://cointelegraph.com/news/us-treasury-bans-mexc-over-alleged-16b-illicit-transactions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/regulation/2026-11-06-treasury-cuts-off-mexc-global-over-alleged-16-billion-in-transactions-linked-to-iran-north-korea-and-russia-435957",
-    "https://cointelegraph.com/news/gnosis-pay-breach-exposes-card-details-personal-data-crypto-wallet-information?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/regulation/2026-11-06-us-treasury-walks-back-crypto-surveillance-travel-rule-proposal-435951",
-    "https://cointelegraph.com/interview/trm-labs-binance-hack-interview?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/382756/greece-passes-crypto-tax-law-staking-defi",
     "https://www.coindesk.com/policy/2026/11/06/apple-meta-reject-okx-ice-tokenized-stock-plans-leaving-crypto-firms-as-the-ones-to-watch",
     "https://cointelegraph.com/news/us-401k-proposal-leaves-door-open-altcoins-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -36497,10 +36570,17 @@
     "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
     "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+    "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+    "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+    "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/business/2026/08/28/bullish-backs-usd-ai-with-usd100-million-gpu-stablecoin-financing|https://decrypt.co/376794/240-crypto-millionaires-booked-over-half-of-britains-taxable-crypto-gains|https://www.theblock.co/news/business/2026-08-28-circle-strikes-chelsea-front-of-shirt-sponsorship-deal-featuring-usdc-413002",
     "https://www.coindesk.com/policy/2026/08/28/kalshi-takes-legal-blow-in-court-ruling-confirming-state-powers-over-prediction-markets|https://decrypt.co/376846/bitcoin-rally-stalls-sentiment-bullish|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/08/28/bitcoin-wallets-untouched-for-10-years-moved-usd40-million-most-avoided-exchanges|https://www.coindesk.com/tech/2026/08/28/ripple-is-preparing-xrp-ledger-for-quantum-computers-before-q-day-arrives|https://www.coindesk.com/policy/2026/08/28/kalshi-takes-legal-blow-in-court-ruling-confirming-state-powers-over-prediction-markets",
     "https://decrypt.co/376866/bitcoin-oldest-coins-waking-up-2026|https://www.coindesk.com/business/2026/08/28/ditch-digital-gold-bpi-study-suggests-everyday-americans-prefer-control-and-micro-investing|https://www.coindesk.com/business/2026/08/29/swift-s-usd1-5-quadrillion-network-faces-a-blockchain-test",
@@ -36699,6 +36779,7 @@
     "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718|https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761|https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
     "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp|https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
     "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786|https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-    "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811|https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks|https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
+    "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811|https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks|https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+    "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864|https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
