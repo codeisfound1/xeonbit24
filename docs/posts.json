@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796726481441",
+      "title": "Crypto Roundup December 8, 2026 at 05:41 PM (ICT): Tokenized Gold, Bitcoin Treasury Sale, Post‑Quantum Moves",
+      "summary": "Ionic Digital’s $175 million Bitcoin dump and Fidelity’s fresh ETF inflows dominate today’s market narrative, while a wave of post‑quantum initiatives—from smaller Bitcoin signatures to industry‑wide security groups—signals a shifting security focus. Meanwhile, Singapore’s DBS bank brings tokenized gold to retail, and an AI‑discovered ECC flaw adds a fresh layer of risk awareness.",
+      "content": "<p>December 8 2026 was a busy day for crypto, with headline‑grabbing moves in Bitcoin treasury management, fresh institutional money flowing into ETFs, and a surge of post‑quantum security activity. At the same time, traditional finance continued to bridge the gap to digital assets, exemplified by Singapore’s DBS bank launching tokenized physical gold for retail investors. Below we break down each story, assess its market relevance, and stitch together the broader narrative shaping the crypto landscape.</p>\n<h2>1. Ionic Digital sells entire Bitcoin treasury for $175 million to fund AI expansion</h2>\n<p>Ionic Digital, a publicly listed crypto‑focused firm, liquidated its remaining Bitcoin holdings—approximately 3,000 BTC—raising $175 million at an average price of $58,446 per coin. The proceeds are earmarked for a rapid build‑out of AI‑driven data‑center infrastructure slated for 2027. The sale represents one of the largest single‑day Bitcoin exits by a corporate treasury in 2026, temporarily adding downward pressure on spot BTC prices. However, the market absorbed the volume without a sharp dip, suggesting that institutional demand remains robust enough to cushion large‑scale disposals.</p>\n<h2>2. Fidelity’s $340 million haul drags Bitcoin ETFs out of slump</h2>\n<p>U.S. Bitcoin ETFs recorded a net inflow of $214 million on Monday, driven primarily by Fidelity’s newly launched Bitcoin fund, which attracted $340 million of fresh capital. This inflow more than offset a $120 million outflow from BlackRock’s IBIT, marking the first notable reversal of the ETF slump that began in early 2026. The surge underscores growing confidence among traditional investors, especially as the SEC continues to approve new spot‑based products. The net positive flow also helped stabilize Bitcoin’s price, which hovered around $58,500 after the Ionic sale.</p>\n<h2>3. BitTorrent creator proposes 41% smaller post‑quantum Bitcoin signatures</h2>\n<p>Bram Cohen, the founder of BitTorrent, unveiled a new post‑quantum signature scheme that could shrink Bitcoin’s Schnorr‑style signatures from 5,777 bytes to 3,429 bytes—a 41 % reduction. The design maintains current verification costs while offering resistance to quantum attacks, a concern that has been gaining traction after several high‑profile quantum‑related research papers. If adopted, the smaller signatures would lower transaction size, reduce fees, and improve block‑space efficiency, making Bitcoin more scalable in a post‑quantum world.</p>\n<h2>4. Anthropic, OpenAI find flaw in weaker version of elliptic‑curve cryptography</h2>\n<p>Researchers from Anthropic and OpenAI reported a vulnerability in a less‑used variant of elliptic‑curve cryptography (ECC) that can be exploited without a quantum computer. While the flaw does not affect the widely deployed curves (secp256k1, P‑256, etc.), it raises alarm bells about legacy systems still relying on older curves for key exchange and digital signatures. The discovery accelerates the industry’s push toward quantum‑resistant algorithms and reinforces the relevance of the post‑quantum initiatives highlighted elsewhere today.</p>\n<h2>5. Tempo launches post‑quantum security group with Coinbase, Stripe and others</h2>\n<p>Payments infrastructure provider Tempo announced a collaborative post‑quantum security working group that includes heavyweights such as Coinbase, Stripe, and several crypto‑native firms. The group aims to define standards, share research, and accelerate migration to quantum‑safe primitives on Tempo’s platform by Q1 2027. This coordinated effort reflects a maturing ecosystem where cross‑industry cooperation is deemed essential to mitigate future quantum threats.</p>\n<h2>6. Bitcoin OG miner moves $879 million in BTC then pauses: on‑chain analysts</h2>\n<p>On‑chain analysts observed a veteran Bitcoin miner transferring roughly $879 million worth of BTC from legacy addresses to newly created wallets. The move appears to be a defensive strategy against emerging quantum‑computing risks, echoing the sentiment expressed in today’s post‑quantum discussions. After the transfer, the miner halted further movements, possibly awaiting clearer guidance on migration pathways.</p>\n<h2>7. Singapore’s largest bank opens its gold vault to retail with 1‑gram tokens</h2>\n<p>DBS Bank, Singapore’s biggest financial institution, rolled out a tokenized physical gold product that allows retail customers to purchase 1‑gram gold tokens via its digibank app. Each token is fully backed by one gram of bullion stored in a secure DBS vault, offering a bridge between traditional precious‑metal investing and blockchain‑based ownership. The move signals growing acceptance of tokenized commodities in mainstream finance and could spur similar offerings across the region.</p>\n<h2>8. DBS launches tokenized physical gold from as little as 1 gram</h2>\n<p>In a parallel announcement, DBS highlighted the broader launch of its Physical Gold Token, emphasizing its status as the first Singaporean bank to provide tokenized gold to the public. The product is built on a permissioned blockchain, ensuring regulatory compliance while delivering near‑instant settlement. By lowering the entry barrier to gold investment, DBS is positioning itself at the intersection of wealth management and digital assets.</p>\n<h2>9. Here’s what happened in crypto today</h2>\n<p>Cointelegraph’s daily roundup recapped the day’s major headlines, including the Bitcoin ETF inflows, the Ionic Digital treasury sale, and the surge of post‑quantum initiatives. The summary reinforced the narrative that institutional capital is re‑entering the market while the industry collectively prepares for a quantum‑ready future.</p>\n<h2>10. BitTorrent creator proposes 41% smaller post‑quantum Bitcoin signatures (duplicate coverage)</h2>\n<p>This entry reiterates the significance of Cohen’s proposal, underscoring its potential impact on transaction efficiency and future protocol upgrades.</p>\n<h2>Market Outlook</h2>\n<p>Short‑term price action is likely to stay range‑bound around $58k as the market digests the large Bitcoin sell‑off and the fresh ETF inflows. The net effect is a modest bullish bias, supported by institutional demand and a perception that the Bitcoin supply shock is temporary. Over the medium term, the accelerating focus on post‑quantum security—spanning signature research, industry working groups, and on‑chain defensive moves—could drive capital toward projects offering quantum‑resistant solutions. Meanwhile, tokenized commodities like DBS’s gold token may attract a new class of retail investors seeking low‑cost exposure to traditional assets via blockchain, expanding the overall addressable market.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Corporate Bitcoin treasury sales can create short‑term price volatility but are being offset by renewed ETF inflows, indicating sustained institutional appetite.</li><li>Post‑quantum readiness is moving from academic research to concrete product proposals and cross‑industry collaborations.</li><li>Traditional finance continues to embrace tokenization, with DBS’s gold tokens exemplifying how banks can offer regulated, blockchain‑backed assets to retail customers.</li><li>AI‑driven security research, such as the ECC flaw discovered by Anthropic and OpenAI, adds urgency to the quantum‑resistance agenda.</li><li>On‑chain activity, like the massive BTC transfer by a veteran miner, reflects proactive risk management ahead of potential quantum breakthroughs.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Singapore’s largest bank opens its gold vault to retail with 1-gram tokens — <em>Cointelegraph</em></li>\n<li>[2] Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion — <em>The Block</em></li>\n<li>[3] Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report — <em>Decrypt</em></li>\n<li>[4] BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures — <em>Cointelegraph</em></li>\n<li>[5] Tempo launches post-quantum security group with Coinbase, Stripe and others — <em>The Block</em></li>\n<li>[6] Fidelity’s $340M haul drags Bitcoin ETFs out of slump — <em>Cointelegraph</em></li>\n<li>[7] DBS launches tokenized physical gold from as little as 1 gram — <em>The Block</em></li>\n<li>[8] Ionic Digital sells remaining Bitcoin for $175M to fund data center push — <em>Cointelegraph</em></li>\n<li>[9] Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts — <em>The Block</em></li>\n<li>[10] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "gold",
+        "post-quantum",
+        "etfs",
+        "ai",
+        "crypto market"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796726480/xeonbit24/posts/crypto-roundup-december-8-2026-at-0541-pm-ict-tokenized-gold-bitcoin-treasury-sa.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796726480/xeonbit24/posts/crypto-roundup-december-8-2026-at-0541-pm-ict-tokenized-gold-bitcoin-treasury-sa.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-8-2026-at-0541-pm-ict-tokenized-gold-bitcoin-treasury-sa",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 8, 2026 at 05:41 PM (ICT): Tokenized Gold, Bitcoin Treasury Sale, Post‑Quantum Moves"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+          "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+          "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+          "source": "The Block"
+        },
+        {
+          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+          "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+          "source": "Decrypt"
+        },
+        {
+          "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+          "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
+          "url": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+          "source": "The Block"
+        },
+        {
+          "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+          "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "DBS launches tokenized physical gold from as little as 1 gram",
+          "url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+          "source": "The Block"
+        },
+        {
+          "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+          "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+          "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+          "source": "The Block"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-08T10:41:21.441Z",
+      "slug": "crypto-roundup-december-8-2026-at-0541-pm-ict-tokenized-gold-bitcoin-treasury-sa"
+    },
+    {
       "id": "1796691236937",
       "title": "Crypto Roundup December 8, 2026 at 07:53 AM (ICT): Bitcoin moves, quantum security push, and regulatory battles",
       "summary": "Bitcoin’s on‑chain activity surged as a dormant stash and Binance’s wallets shifted billions, while major institutions rallied behind post‑quantum defenses. At the same time, U.S. regulators and courts grapple with prediction‑market rules and stable‑coin oversight, keeping market sentiment volatile.",
@@ -36159,15 +36240,6 @@
     }
   ],
   "publishedUrls": [
-    "https://cointelegraph.com/news/us-sanctions-canadian-money-exchange-firms-over-iran-ties?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/suspicious-prediction-market-activity-seen-before-election-poll-release-nyt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/business/2026-11-07-binance-cfo-steps-down-nine-days-after-record-hack-co-ceo-says-transition-was-planned-six-months-ago-435992",
-    "https://www.theblock.co/news/regulation/2026-11-07-ex-fbi-agent-pleads-guilty-to-stealing-2-47-million-in-crypto-from-wallets-tied-to-35-investigations-435988",
-    "https://www.coindesk.com/business/2026/11/07/binance-users-in-some-european-countries-told-to-pull-crypto-before-fees-kick-in-with-accounts-closing-by-year-end",
-    "https://www.coindesk.com/business/2026/11/07/u-s-treasury-moves-to-cut-off-crypto-exchange-mexc-over-usd16-billion-in-alleged-illicit-flows",
-    "https://www.theblock.co/news/ecosystems/2026-11-08-vitalik-buterin-says-eth-should-be-valued-as-a-store-of-value-not-a-fee-burning-token-436022",
-    "https://decrypt.co/382761/bitcoin-developer-quantum-landmines-losing-bet",
-    "https://cointelegraph.com/news/binance-france-emails-announce-closure-of-its-users-accounts-on-dec-31?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/11/08/these-finland-homes-get-free-heat-from-bitcoin-miners-as-long-as-btc-stays-above-usd70-000",
     "https://cointelegraph.com/news/amsterdam-data-center-protesters-break-into-construction-site-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/binances-finance-chief-kaiser-ng-to-leave-company-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -36658,10 +36730,18 @@
     "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
     "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
     "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+    "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+    "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+    "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+    "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/markets/2026/08/28/bitcoin-wallets-untouched-for-10-years-moved-usd40-million-most-avoided-exchanges|https://www.coindesk.com/tech/2026/08/28/ripple-is-preparing-xrp-ledger-for-quantum-computers-before-q-day-arrives|https://www.coindesk.com/policy/2026/08/28/kalshi-takes-legal-blow-in-court-ruling-confirming-state-powers-over-prediction-markets",
     "https://decrypt.co/376866/bitcoin-oldest-coins-waking-up-2026|https://www.coindesk.com/business/2026/08/28/ditch-digital-gold-bpi-study-suggests-everyday-americans-prefer-control-and-micro-investing|https://www.coindesk.com/business/2026/08/29/swift-s-usd1-5-quadrillion-network-faces-a-blockchain-test",
     "https://www.coindesk.com/web3/2026/08/29/a-usd1-1-million-crypto-card-hack-crashed-a-neobank-s-token-49|https://www.theblock.co/news/defi/2026-08-29-layer-1-blockchain-fogo-halts-mainnet-after-attacker-receives-400-million-fogo-tokens-10-of-circulating-supply-413064|https://cointelegraph.com/news/polygon-discloses-security-flaws-fixed-in-recent-hard-forks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/business/2026/08/30/from-hawala-to-swift-inside-the-1-000-year-battle-to-move-money-safely|https://decrypt.co/376863/ai-models-hacked-companies-ai-labs-cyber-defenses|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -36860,6 +36940,7 @@
     "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786|https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
     "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811|https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks|https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
     "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864|https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc|https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc|https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236|https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report"
   ]
 }
