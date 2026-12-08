@@ -1,6 +1,86 @@
 {
   "posts": [
     {
+      "id": "1796691236937",
+      "title": "Crypto Roundup December 8, 2026 at 07:53 AM (ICT): Bitcoin moves, quantum security push, and regulatory battles",
+      "summary": "Bitcoin’s on‑chain activity surged as a dormant stash and Binance’s wallets shifted billions, while major institutions rallied behind post‑quantum defenses. At the same time, U.S. regulators and courts grapple with prediction‑market rules and stable‑coin oversight, keeping market sentiment volatile.",
+      "content": "<p>The crypto market opened the day with a flurry of on‑chain and off‑chain headlines that underline two dominant themes: the scramble to protect Bitcoin against emerging quantum threats and the growing friction between regulators and innovative finance platforms. While large‑scale Bitcoin movements hint at renewed confidence, regulatory skirmishes—from the U.S. House banking lobby to state‑level prediction‑market disputes—continue to inject uncertainty into price dynamics.</p><h2>1. Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens</h2><p>Galaxy Research identified a previously dormant address, allegedly linked to an early Bitcoin miner who publicly called Craig Wright a fraud, that transferred roughly 15,800 BTC (about $714 million at current prices). The move marks the first activation of a stash that had sat untouched for years, suggesting the holder is either cashing out or repositioning assets for strategic reasons. Such large, unannounced transfers often trigger short‑term volatility, as traders scramble to interpret the intent behind the liquidity injection.</p><h2>2. Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears</h2><p>Binance announced the migration of over 340,000 BTC—valued at more than $15 billion—to fresh addresses. The exchange framed the shift as a precaution against AI‑driven attacks and future quantum‑computing capabilities that could threaten private‑key security. By spreading holdings across multiple wallets, Binance reduces the risk of a single point of failure and signals to the market that it is taking proactive steps to safeguard client assets.</p><h2>3. BlackRock, Fidelity Back Plan to Shield Bitcoin from Quantum Attacks</h2><p>Nine members of the Bitcoin Security Consortium, including asset managers BlackRock and Fidelity, pledged resources to develop post‑quantum cryptographic signatures for Bitcoin. The initiative aims to replace the current ECDSA algorithm with lattice‑based or hash‑based schemes that are believed to resist quantum decryption. This collaborative effort underscores a growing consensus that quantum‑resilience will become a prerequisite for institutional participation in Bitcoin.</p><h2>4. Bitcoin Regains Ground as Investors Weigh Quantum Risks, Fed Decision</h2><p>Despite heavy outflows from Bitcoin ETFs and muted demand, Bitcoin’s price nudged higher as investors balanced two macro factors: looming quantum‑computing risks and the Federal Reserve’s upcoming interest‑rate decision. The Fed’s stance on rates often influences risk‑on assets; a dovish outlook can buoy Bitcoin, while a hawkish tone may depress it. The quantum narrative adds a layer of technical risk that sophisticated investors are now pricing into their models.</p><h2>5. Bitcoin Treasury Firms Split on Strategy Amid Market Downturn</h2><p>Corporate treasuries are diverging in their Bitcoin strategies. Strive and Strategy doubled down, buying more BTC as a hedge against fiat inflation, whereas Smarter Web sold BTC to meet debt obligations, and Metaplanet abandoned its year‑end accumulation target. The split reflects differing balance‑sheet pressures and risk appetites, highlighting that Bitcoin is still viewed as a discretionary asset rather than a universal treasury reserve.</p><h2>6. Kalshi Urges Supreme Court to Pump the Brakes on New Jersey’s Prediction Market Challenge</h2><p>Prediction‑market platform Kalshi filed a petition asking the U.S. Supreme Court to intervene in New Jersey’s legal challenge to its operations. Kalshi argues that the state’s suit conflicts with the Commodity Futures Trading Commission’s (CFTC) recent rulemaking, which seeks to create a uniform national framework for event‑based contracts. The case could set a precedent for how state regulators interact with federal oversight of emerging financial products.</p><h2>7. Kalshi Asks Supreme Court to Hold Off on Sports Betting Case</h2><p>In a related filing, Kalshi requested a stay on a separate New Jersey case concerning sports‑event contracts. The company contends that the CFTC’s new rules would resolve the jurisdictional split among courts, allowing it to operate without state‑by‑state litigation. The outcome will influence the broader debate over whether prediction markets fall under gambling law or commodity regulation.</p><h2>8. TD Cowen Says Crypto Slump, Unlike 2008 Financial Crisis, Puts No Pressure on Congress to Pass Clarity Act</h2><p>Investment bank TD Cowen noted that the recent crypto price slump lacks the systemic risk profile of the 2008 financial crisis, reducing congressional urgency to pass the “Clarity Act,” which would provide clearer legal definitions for digital assets. The statement suggests that policymakers may view crypto volatility as a market‑specific issue rather than a macro‑financial threat, at least for now.</p><h2>9. Bank Lobby Backs Maxine Waters’ Bid to Reclaim House Committee Chair</h2><p>Banking interests have thrown their support behind Rep. Maxine Waters’ effort to regain the chair of the House Financial Services Committee. The lobbying push is aimed at curbing stable‑coin reward programs that could compete with traditional deposit products. If successful, the move could tighten regulatory scrutiny on stable‑coin issuers and limit their ability to offer yield‑bearing services.</p><h2>10. Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy</h2><p>A security researcher discovered that Hisense smart TVs transmit a detailed “fingerprint” of on‑screen content—including gaming consoles and streaming services—to an advertising firm, even when users toggle the privacy setting. While not a blockchain story per se, the finding underscores broader privacy concerns that affect crypto users, especially those relying on hardware wallets or IoT‑connected devices for key management.</p><h2>Market Outlook</h2><p>The convergence of massive Bitcoin movements, institutional quantum‑security initiatives, and regulatory turbulence creates a mixed‑signal environment. On‑chain activity suggests that large holders are repositioning, potentially indicating confidence in Bitcoin’s long‑term value. However, the ongoing legal battles over prediction markets and stable‑coin regulation could dampen risk appetite, especially among retail participants. In the short term, Bitcoin’s price is likely to stay range‑bound, reacting to Fed cues and any breakthrough in quantum‑resistant cryptography. Over the medium term, successful implementation of post‑quantum signatures could unlock further institutional capital, while adverse regulatory rulings may constrain growth in the DeFi and prediction‑market sectors.</p><h2>Key Takeaways</h2><ul><li>Large on‑chain Bitcoin transfers (>$700 M and $15 B) signal renewed confidence but also raise short‑term volatility.</li><li>Institutional focus on quantum‑resistant technology is accelerating, with major asset managers backing a Bitcoin security consortium.</li><li>Corporate treasuries remain split on Bitcoin exposure, reflecting divergent balance‑sheet pressures.</li><li>Regulatory friction is intensifying around prediction markets and stable‑coin rewards, with potential Supreme Court involvement.</li><li>Privacy concerns extend beyond crypto, as hardware and IoT devices may expose user data to third parties.</li></ul><p>Investors should monitor the Fed’s rate decision, any progress on post‑quantum signatures, and the outcomes of the Kalshi and Maxine Waters legal battles to gauge the market’s direction.</p>\n<h2>Sources</h2>\n<ol>\n<li>[1] Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens — <em>Decrypt</em></li>\n<li>[2] Bitcoin treasury firms split on strategy amid market downturn — <em>Cointelegraph</em></li>\n<li>[3] Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg — <em>Cointelegraph</em></li>\n<li>[4] Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy — <em>Decrypt</em></li>\n<li>[5] Bitcoin regains ground as investors weigh quantum risks, Fed decision — <em>Cointelegraph</em></li>\n<li>[6] Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge — <em>The Block</em></li>\n<li>[7] TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act — <em>The Block</em></li>\n<li>[8] Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears — <em>Decrypt</em></li>\n<li>[9] Kalshi asks Supreme Court to hold off on sports betting case — <em>Cointelegraph</em></li>\n<li>[10] BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "crypto",
+        "regulation",
+        "quantum",
+        "market"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796691236/xeonbit24/posts/crypto-roundup-december-8-2026-at-0753-am-ict-bitcoin-moves-quantum-security-pus.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796691236/xeonbit24/posts/crypto-roundup-december-8-2026-at-0753-am-ict-bitcoin-moves-quantum-security-pus.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-8-2026-at-0753-am-ict-bitcoin-moves-quantum-security-pus",
+        "width": 1280,
+        "height": 720,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 8, 2026 at 07:53 AM (ICT): Bitcoin moves, quantum security push, and regulatory battles"
+      },
+      "sourceUrl": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+      "sourceTitle": "Decrypt / Cointelegraph / The Block",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+          "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bitcoin treasury firms split on strategy amid market downturn",
+          "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+          "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
+          "url": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+          "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
+          "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+          "source": "The Block"
+        },
+        {
+          "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
+          "url": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
+          "source": "The Block"
+        },
+        {
+          "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+          "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+          "url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+          "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-08T00:53:56.938Z",
+      "slug": "crypto-roundup-december-8-2026-at-0753-am-ict-bitcoin-moves-quantum-security-pus"
+    },
+    {
       "id": "1796629218270",
       "title": "Crypto Roundup December 7, 2026 at 02:40 PM (ICT): ETF Outflows, Quantum Fears, and a New Bitcoin Shield",
       "summary": "Spot Bitcoin ETFs recorded a $1.8 billion weekly outflow, while Ethereum’s core cryptography faces fresh scrutiny. At the same time, quantum‑resistance solutions emerge, sparking debate over the next security frontier.",
@@ -36079,16 +36159,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/382756/greece-passes-crypto-tax-law-staking-defi",
-    "https://www.coindesk.com/policy/2026/11/06/apple-meta-reject-okx-ice-tokenized-stock-plans-leaving-crypto-firms-as-the-ones-to-watch",
-    "https://cointelegraph.com/news/us-401k-proposal-leaves-door-open-altcoins-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/382768/apple-meta-every-magnificent-seven-stock-opts-out-okx-ice-venue",
-    "https://www.coindesk.com/business/2026/11/07/gnosis-pay-breach-exposes-card-numbers-home-addresses-and-linked-crypto-wallets",
-    "https://www.theblock.co/news/markets/2026-11-07-bitcoin-etfs-flip-negative-for-2026-after-1-28-billion-outflow-week-worst-since-june-435984",
-    "https://decrypt.co/382770/ai-chip-stocks-bounce-global-rout-bubble-starting-burst",
-    "https://cointelegraph.com/news/ex-fbi-counterintelligence-agent-stole-almost-25m-in-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/382714/sony-axing-game-discs-will-have-outsized-impact-on-low-income-gamers-experts-say",
-    "https://cointelegraph.com/magazine/bitcoin-holders-have-received-ecash-what-can-you-with-it?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/us-sanctions-canadian-money-exchange-firms-over-iran-ties?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/suspicious-prediction-market-activity-seen-before-election-poll-release-nyt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/business/2026-11-07-binance-cfo-steps-down-nine-days-after-record-hack-co-ceo-says-transition-was-planned-six-months-ago-435992",
@@ -36578,10 +36648,19 @@
     "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
     "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-    "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816"
+    "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+    "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+    "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
+    "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+    "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
+    "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+    "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/policy/2026/08/28/kalshi-takes-legal-blow-in-court-ruling-confirming-state-powers-over-prediction-markets|https://decrypt.co/376846/bitcoin-rally-stalls-sentiment-bullish|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/08/28/bitcoin-wallets-untouched-for-10-years-moved-usd40-million-most-avoided-exchanges|https://www.coindesk.com/tech/2026/08/28/ripple-is-preparing-xrp-ledger-for-quantum-computers-before-q-day-arrives|https://www.coindesk.com/policy/2026/08/28/kalshi-takes-legal-blow-in-court-ruling-confirming-state-powers-over-prediction-markets",
     "https://decrypt.co/376866/bitcoin-oldest-coins-waking-up-2026|https://www.coindesk.com/business/2026/08/28/ditch-digital-gold-bpi-study-suggests-everyday-americans-prefer-control-and-micro-investing|https://www.coindesk.com/business/2026/08/29/swift-s-usd1-5-quadrillion-network-faces-a-blockchain-test",
     "https://www.coindesk.com/web3/2026/08/29/a-usd1-1-million-crypto-card-hack-crashed-a-neobank-s-token-49|https://www.theblock.co/news/defi/2026-08-29-layer-1-blockchain-fogo-halts-mainnet-after-attacker-receives-400-million-fogo-tokens-10-of-circulating-supply-413064|https://cointelegraph.com/news/polygon-discloses-security-flaws-fixed-in-recent-hard-forks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -36780,6 +36859,7 @@
     "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp|https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
     "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786|https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781|https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
     "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811|https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks|https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-    "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864|https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864|https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc|https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
