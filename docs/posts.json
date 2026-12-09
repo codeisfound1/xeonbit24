@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1796813706105",
+      "title": "Crypto Roundup December 9, 2026 at 05:54 PM (ICT): ETFs rebound, quantum security race, and a Senate crackdown on insider trading",
+      "summary": "Spot Bitcoin ETFs saw a sharp $418 million inflow after weeks of outflows, while the Ethereum Foundation entered \"war mode\" to fast‑track post‑quantum defenses. Meanwhile, a Senate defense bill aims to bar insider trading on prediction markets, and traditional firms push tokenized stocks on‑chain.",
+      "content": "<p>December 9, 2026 was a busy day for crypto, with market‑moving ETF flows, high‑stakes regulatory proposals, and a flurry of quantum‑security initiatives. The week’s headline was the resurgence of spot Bitcoin ETF inflows, reversing a $7.8 billion outflow streak, while Ethereum’s post‑quantum testnet proved its resilience. At the same time, policymakers in Washington moved to tighten insider‑trading rules on prediction markets, and legacy finance players explored tokenized equities. Below we break down each story, explain the technical backdrop, and assess what these developments mean for the broader market.</p>\n<h2>1. Spot Bitcoin ETFs attract $418 million in a single day</h2>\n<p>U.S. spot Bitcoin exchange‑traded funds (ETFs) recorded a record‑sized daily net inflow of $418 million, driven primarily by Fidelity’s and BlackRock’s products. The surge follows a volatile price swing that saw Bitcoin dip below $30,000 over the weekend before rebounding. Investors appear to be using ETFs as a low‑friction way to gain exposure without dealing with custodial wallets, especially as regulatory clarity around spot Bitcoin products solidifies after the 2024 SEC approvals.</p>\n<h2>2. Bitcoin ETFs reverse $7.8 billion outflow trend with $632 million in fresh capital</h2>\n<p>Cointelegraph reported that after six weeks of net outflows totalling $7.8 billion, Bitcoin ETFs posted $632 million of inflows over two consecutive days. Fidelity alone accounted for roughly $639 million, indicating a strong re‑allocation from other risk‑on assets back into Bitcoin as the cryptocurrency recovered from its weekend low. The rapid reversal underscores the growing liquidity of ETF structures and suggests that institutional sentiment is becoming more resilient to short‑term price turbulence.</p>\n<h2>3. Ethereum Foundation declares “war mode” to fast‑track quantum security</h2>\n<p>The Ethereum Foundation announced a “war mode” initiative aimed at delivering a quantum‑resistant execution layer by the first quarter of 2027 (the Hegotá release). The effort focuses on integrating post‑quantum cryptographic primitives that can withstand attacks from future quantum computers and advanced AI‑driven threats. By prioritising research, testing, and community coordination, the Foundation hopes to avoid a hard fork and instead roll out upgrades via a coordinated, backward‑compatible hard‑fork‑like process.</p>\n<h2>4. Ethereum’s post‑quantum testnet runs smoothly 18 hours after launch</h2>\n<p>Cointelegraph’s coverage of the testnet showed that validator nodes successfully processed quantum‑resistant signatures without noticeable latency, keeping block finalization times within the usual 12‑second window. This early success is critical because larger signature sizes could otherwise increase bandwidth and storage demands. The testnet’s performance suggests that Ethereum’s roadmap to quantum security is technically feasible, though real‑world deployment will require extensive validator onboarding.</p>\n<h2>5. Senate defense bill seeks to bar insider trading on prediction markets</h2>\n<p>A Senate‑drafted defense bill expands the definition of “prediction markets” to include sports, military actions, and elections, explicitly prohibiting military and intelligence personnel from trading on them. The move mirrors earlier concerns about insider information leaking from classified sources. While the bill targets traditional markets, its language could set a precedent for regulating crypto‑based prediction platforms that allow betting on geopolitical events, potentially limiting a niche but growing segment of decentralized finance.</p>\n<h2>6. Cboe partners with Ondo to explore a U.S. venue for tokenized stocks</h2>\n<p>Cboe Global Markets and fintech firm Ondo announced a memorandum of understanding to develop a regulated U.S. trading venue for tokenized equities and ETFs. The platform would enable eligible overseas investors to buy and sell tokenized representations of U.S. listed securities on‑chain, blending traditional market oversight with blockchain efficiency. If approved, this could be a watershed moment for the tokenization of real‑world assets, bridging the gap between legacy finance and decentralized markets.</p>\n<h2>7. GameStop liquidates its $329 million Bitcoin treasury</h2>\n<p>GameStop disclosed that it sold its entire Bitcoin holdings—originally purchased for $500 million in 2025—for $329 million, realizing a roughly 34% loss. The move reflects a broader trend of corporate treasuries re‑evaluating crypto exposure after the 2025 market correction. While the sale reduces GameStop’s balance‑sheet volatility, it also signals to other corporates that crypto assets remain a high‑risk, high‑reward proposition.</p>\n<h2>8. Stanford’s David Tse unveils Praxis, a new encryption scheme for Bitcoin</h2>\n<p>David Tse, a Stanford professor, introduced Praxis, an encryption framework that could let Bitcoin enforce complex transaction rules without needing soft‑fork upgrades. Praxis replaces the current “challenge‑games” used in bridges and covenants with a single ordinary transaction, potentially simplifying cross‑chain interactions and reducing attack surfaces. If adopted, Praxis could streamline Bitcoin’s smart‑contract capabilities while preserving its core consensus model.</p>\n<h2>9. Anthropic bans Claude from cryptography‑breaking work; Bitcoin developers outline post‑quantum plan</h2>\n<p>The AI research lab Anthropic announced it will prohibit its Claude model from being used to develop tools that break cryptography. The decision follows growing concerns that large language models could accelerate the discovery of vulnerabilities. In the same newsletter, Bitcoin core developers released a roadmap for a post‑quantum upgrade, emphasizing a phased approach that starts with optional quantum‑resistant address types before moving to a full network transition.</p>\n<h2>10. Daily crypto news roundup</h2>\n<p>Cointelegraph’s daily digest highlighted a mix of price movements, DeFi protocol updates, and regulatory chatter. While not a single headline, the roundup reinforces the market’s breadth: from stablecoin governance proposals to NFT marketplace volume spikes, the ecosystem remains vibrant despite macro‑economic headwinds.</p>\n<h2>Market Outlook</h2>\n<p>The convergence of strong ETF inflows, quantum‑security initiatives, and regulatory tightening suggests a market in transition. Institutional capital is re‑entering Bitcoin via ETFs, indicating confidence in the asset’s long‑term store‑of‑value narrative. Meanwhile, Ethereum’s proactive stance on quantum threats positions it as the most technically prepared smart‑contract platform for the next decade. However, the Senate’s prediction‑market bill could curtail a niche but innovative segment of decentralized betting, and corporate Bitcoin sell‑offs like GameStop’s remind investors of the volatility inherent in crypto treasuries.</p>\n<p>Overall, we expect continued ETF growth, especially as new products launch, while the quantum‑security race may create short‑term technical risk but long‑term resilience. Tokenized securities could unlock a new wave of institutional participation, provided regulators grant clear guidance. Investors should monitor ETF flow data, Ethereum testnet results, and legislative developments for early signals of market direction.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Spot Bitcoin ETFs rebounded with $418 million in a single day, ending a multi‑week outflow streak.</li><li>Ethereum is accelerating post‑quantum upgrades, with a successful testnet and a “war mode” roadmap targeting 2027.</li><li>The Senate defense bill could restrict crypto‑based prediction markets, adding regulatory headwinds.</li><li>Cboe’s tokenized‑stock initiative may bridge traditional finance and blockchain, expanding on‑chain asset classes.</li><li>Corporate Bitcoin exposure remains volatile, as shown by GameStop’s $329 million liquidation loss.</li><li>New cryptographic tools like Praxis and AI‑policy changes (Anthropic) signal a focus on security and responsible innovation.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets — <em>The Block</em></li>\n<li>[2] Cboe taps Ondo to explore US trading venue for tokenized stocks — <em>Cointelegraph</em></li>\n<li>[3] GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M — <em>Decrypt</em></li>\n<li>[4] Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month — <em>The Block</em></li>\n<li>[5] Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks — <em>The Block</em></li>\n<li>[6] Ethereum Foundation declares ‘war mode’ to fast-track quantum security — <em>Cointelegraph</em></li>\n<li>[7] Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows — <em>Cointelegraph</em></li>\n<li>[8] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[9] Ethereum’s post-quantum testnet hums along 18 hours after launch — <em>Cointelegraph</em></li>\n<li>[10] Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "market",
+        "regulation",
+        "quantum",
+        "tokenization"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796813705/xeonbit24/posts/crypto-roundup-december-9-2026-at-0554-pm-ict-etfs-rebound-quantum-security-race.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796813705/xeonbit24/posts/crypto-roundup-december-9-2026-at-0554-pm-ict-etfs-rebound-quantum-security-race.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-9-2026-at-0554-pm-ict-etfs-rebound-quantum-security-race",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 9, 2026 at 05:54 PM (ICT): ETFs rebound, quantum security race, and a Senate crackdown on inside"
+      },
+      "sourceUrl": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+      "sourceTitle": "The Block / Cointelegraph / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+          "source": "The Block"
+        },
+        {
+          "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+          "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+          "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+          "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+          "source": "The Block"
+        },
+        {
+          "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+          "source": "The Block"
+        },
+        {
+          "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+          "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+          "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+          "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-12-09T10:55:06.105Z",
+      "slug": "crypto-roundup-december-9-2026-at-0554-pm-ict-etfs-rebound-quantum-security-race"
+    },
+    {
       "id": "1796769788507",
       "title": "Crypto Roundup December 8, 2026 at 05:43 AM (ICT): Bitcoin’s quantum upgrade timeline, 401(k) crypto rules, and DeFi expansion",
       "summary": "Bitcoin’s long‑term quantum‑resistance plan may not be live until mid‑2027, while U.S. regulators clear a path for crypto in retirement accounts. Meanwhile, lenders and stablecoins are reshaping DeFi, and Solana pushes ahead with post‑quantum upgrades.",
@@ -36320,15 +36401,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.theblock.co/learn/ecosystems/what-is-zcash-zec-435779",
-    "https://www.theblock.co/news/defi/2026-11-08-onchain-data-casts-doubt-on-insider-trading-theory-in-nyts-suspicious-election-betting-story-436034",
-    "https://cointelegraph.com/magazine/vitaliks-pivots-to-eth-as-a-store-of-value-us-election-weighs-on-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/policy/2026/11/08/what-the-election-results-mean-for-crypto-state-of-crypto",
-    "https://decrypt.co/382890/ai-data-centers-used-jet-engines-power-turbines",
-    "https://cointelegraph.com/magazine/should-you-leave-australia-to-avoid-47-tax-on-crypto-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/north-korean-hackers-memecoins-launder-binance-hack-elliptic?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/382874/google-nvidia-new-ai-chips-privacy-massive-memory-ai",
-    "https://www.theblock.co/news/regulation/2026-11-09-senate-banking-elizabeth-warren-scrutiny-prediction-markets-trump-crypto-ventures-436898",
     "https://cointelegraph.com/news/formation-securities-solana-stock-trading-venue-sec-exemption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/business/2026/11/09/robinhood-backs-tokenization-of-its-stock-on-okx-ice-platform-even-as-most-companies-opt-out",
     "https://decrypt.co/382873/binance-hack-elon-musk-animal-meme-coins-launder-stolen-crypto",
@@ -36819,10 +36891,18 @@
     "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
     "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
     "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576"
+    "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+    "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+    "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+    "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+    "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+    "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/web3/2026/08/29/a-usd1-1-million-crypto-card-hack-crashed-a-neobank-s-token-49|https://www.theblock.co/news/defi/2026-08-29-layer-1-blockchain-fogo-halts-mainnet-after-attacker-receives-400-million-fogo-tokens-10-of-circulating-supply-413064|https://cointelegraph.com/news/polygon-discloses-security-flaws-fixed-in-recent-hard-forks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/business/2026/08/30/from-hawala-to-swift-inside-the-1-000-year-battle-to-move-money-safely|https://decrypt.co/376863/ai-models-hacked-companies-ai-labs-cyber-defenses|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/tech/2026/08/31/cronos-halts-blockchain-after-usd75-million-lending-exploit-hits-lending-app-tectonic|https://www.coindesk.com/markets/2026/08/31/bitcoin-barely-blinks-as-u-s-hits-iran-sending-oil-higher-and-stocks-lower|https://cointelegraph.com/news/cronos-network-halt-tectonic-exploit-75-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/markets/2026-08-31-hyperliquid-eyes-us-entry-kraken-parent-payward-perpetual-futures-deal-bloomberg-413129|https://www.theblock.co/news/markets/2026-08-31-opensea-solana-nft-trading-413128|https://decrypt.co/376963/hyperliquid-crypto-perps-us-kraken-parent",
@@ -37021,6 +37101,7 @@
     "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864|https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc|https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236|https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
-    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618|https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619"
+    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618|https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+    "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589|https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
   ]
 }
