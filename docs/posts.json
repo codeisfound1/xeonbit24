@@ -1,6 +1,86 @@
 {
   "posts": [
     {
+      "id": "1796911694427",
+      "title": "Crypto Roundup December 10, 2026 at 09:08 PM (ICT): Dormant Bitcoin Whales, Tokenized Stocks, and New AI‑Security Services",
+      "summary": "A series of high‑value Bitcoin movements from long‑dormant wallets sparked fresh security debates, while the NYSE’s tokenized‑stock initiative on Avalanche and Ethereum’s Kernel funding plan signal deeper institutional integration. Meanwhile, regulatory and AI‑security developments add layers of complexity to the market outlook.",
+      "content": "<p>December 10, 2026 was a busy day for the crypto ecosystem. Two long‑dormant Bitcoin wallets—one belonging to an early miner and another linked to an Irish drug‑dealer’s stash—moved more than $50 million worth of BTC to custodial platforms, reigniting conversations about on‑chain privacy, custodial risk, and the longevity of Bitcoin's cryptography. At the same time, the New York Stock Exchange announced a partnership with Clear Street to launch a tokenized‑stock platform built on Avalanche, underscoring the growing convergence of traditional finance and decentralized infrastructure. Ethereum’s Foundation introduced its first Kernel funding review for Q2 2027, while security‑focused firms like BitGo rolled out AI‑assisted services. Smaller but still noteworthy stories—Dolomite’s near‑empty USD1 pool, a bipartisan U.S. bill targeting anonymous AI‑tool access, and fresh educational pieces on crypto regulation—round out a picture of a market that is both maturing and facing fresh risk vectors.</p>\n<h2>1. Dormant Bitcoin whale moves $28 million after 15 years</h2>\n<p>According to The Block, a wallet tied to an early Bitcoin miner transferred 568 BTC (≈ $28 million) to what appears to be a Fidelity custody account. The move marks the first activity from this address in over a decade and mirrors a similar 500‑BTC transfer to Coinbase reported by Decrypt. Analysts speculate the owner is finally liquidating or re‑balancing holdings, possibly in response to recent market volatility and the upcoming Kernel funding round that could increase institutional demand for secure custody solutions.</p>\n<h2>2. OG Bitcoin miner awakens with $27 million transfer</h2>\n<p>Decrypt detailed another early‑miner wallet that sent 568 BTC (≈ $27 million) to a fresh address. The transaction, flagged by on‑chain analytics firm Arkham, adds to a pattern of “sleeping” Bitcoin whales resurfacing. While the exact motive remains unknown, the timing aligns with heightened scrutiny of Bitcoin’s SHA‑256 algorithm after academic papers questioned its long‑term resilience. The moves have prompted renewed calls for post‑quantum research and for custodians to revisit multi‑sig and hardware‑security policies.</p>\n<h2>3. Irish drug dealer’s $24 million Bitcoin lands at Coinbase</h2>\n<p>Decrypt reported that a 500‑BTC wallet linked to Irish drug dealer Clifton Collins transferred another $24 million worth of BTC to Coinbase, marking the sixth such movement this year. Law‑enforcement agencies are tracking the flow, but the repeated deposits into a major exchange highlight the persistent tension between illicit finance and the transparency afforded by blockchain analytics. For the market, the influx of seized assets can create short‑term sell pressure, though Coinbase’s deep liquidity typically absorbs such shocks without major price impact.</p>\n<h2>4. NYSE taps Clear Street for Avalanche‑based tokenized‑stock platform</h2>\n<p>The Block announced that the NYSE has selected Clear Street as the clearing broker for an upcoming tokenized‑stock ATS (Alternative Trading System) that will settle trades on an Avalanche ledger. Avalanche’s high throughput (up to 4,500 TPS) and sub‑second finality make it attractive for securities tokenization, promising near‑instant settlement and reduced counterparty risk. This partnership signals a broader acceptance of layer‑1 blockchains by legacy exchanges and could accelerate the migration of a portion of equity trading volume to decentralized infrastructures.</p>\n<h2>5. Ethereum Foundation’s Kernel funding review for Q2 2027</h2>\n<p>Cointelegraph explained that the Ethereum Foundation is launching its first “Kernel” funding review, a framework to assess and finance the core infrastructure that keeps the network running—client development, rollup data availability, and post‑merge upgrades. By earmarking funds for critical work, the Foundation aims to reduce the risk of under‑investment in the protocol’s backbone, a concern that has grown as DeFi and rollup adoption push transaction volumes beyond 100 million daily.</p>\n<h2>6. BitGo launches AI‑assisted security service</h2>\n<p>The Block reported BitGo’s new Managed Security offering, which combines AI‑driven code reviews with human security engineers. The service targets both crypto‑native firms and traditional enterprises that are increasingly integrating blockchain components. By automating vulnerability detection while retaining expert oversight, BitGo hopes to close the gap between rapid development cycles and robust security—a gap that recent high‑profile exploits have exposed.</p>\n<h2>7. Dolomite’s USD1 pool dwindles to less than a cent</h2>\n<p>Cointelegraph highlighted that Dolomite’s “USD1” stable‑coin pool now holds under a cent for withdrawals after World Liberty Financial repaid roughly 88 % of its debt. Bitquery data shows lenders rushed to pull funds as soon as repayments were made, exposing the fragility of low‑liquidity DeFi pools. The incident serves as a cautionary tale for investors chasing high‑yield, low‑capital‑requirement products without adequate risk buffers.</p>\n<h2>8. US bipartisan “TRACE” Act targets anonymous AI‑hacking tools</h2>\n<p>Cointelegraph covered a new U.S. bill that would force platforms like GitHub and Hugging Face to verify the identity of users accessing AI tools deemed a national security risk. While not directly about crypto, the legislation could affect blockchain‑related AI projects, especially those that use generative models for smart‑contract auditing or automated trading. Compliance costs may rise for developers who rely on open‑source AI libraries.</p>\n<h2>9. Crypto Regulation Explained – The Block’s learning hub</h2>\n<p>The Block’s “Crypto Regulation 101” guide was updated to include fresh sections on CBDCs, DeFi, and NFT tax treatment. The piece demystifies the Howey Test, asset classification, and the evolving stance of regulators worldwide. For market participants, the guide underscores that regulatory clarity is still uneven, but the trend is toward tighter oversight of stablecoins and cross‑border tokenized assets.</p>\n<h2>10. Daily crypto news roundup – Cointelegraph</h2>\n<p>Cointelegraph’s daily digest recapped price movements, DeFi launches, and policy updates, serving as a quick reference for traders. Highlights included Bitcoin hovering around $57,800, Ethereum near $4,200, and a modest uptick in rollup TVL (Total Value Locked). While the roundup itself is not news, it reflects the market’s steady state after the volatility triggered by the large Bitcoin transfers earlier in the day.</p>\n<h2>Market Outlook</h2>\n<p>The confluence of massive dormant‑wallet activity and institutional tokenization initiatives suggests a market at a crossroads. On one hand, the sudden appearance of $55 million in BTC on major exchanges could create short‑term sell pressure, yet deep order books and high liquidity are likely to cushion price swings. On the other hand, the NYSE‑Avalanche partnership and Ethereum’s Kernel funding indicate that institutional capital is preparing for a more robust, infrastructure‑heavy future. Security remains a top concern, as evidenced by BitGo’s AI service and the Dolomite liquidity crunch, prompting investors to prioritize custodial resilience and risk‑adjusted yields.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Long‑dormant Bitcoin wallets are resurfacing, moving over $50 million in total; this may signal liquidity events or strategic repositioning ahead of institutional demand.</li><li>The NYSE’s tokenized‑stock platform on Avalanche could accelerate the migration of equity trading to blockchain, offering near‑instant settlement and new revenue streams for both exchanges and clearing brokers.</li><li>Ethereum’s Kernel funding review underscores the need for sustained investment in core protocol work as DeFi and rollup usage scale.</li><li>AI‑assisted security services, like BitGo’s Managed Security, are becoming mainstream, reflecting heightened awareness of code‑level vulnerabilities.</li><li>DeFi liquidity risks remain acute, illustrated by Dolomite’s USD1 pool collapse; investors should scrutinize pool depth and redemption mechanisms.</li><li>Regulatory developments—both crypto‑specific and AI‑related—are converging, increasing compliance burdens but also offering clearer rules for long‑term participants.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase — <em>Decrypt</em></li>\n<li>[2] NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche — <em>The Block</em></li>\n<li>[3] OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC — <em>Decrypt</em></li>\n<li>[4] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[5] Crypto Regulation Explained — <em>The Block</em></li>\n<li>[6] Ethereum Foundation sets first Kernel funding review for Q2 2027 — <em>Cointelegraph</em></li>\n<li>[7] BitGo launches AI-assisted security service for businesses in and beyond crypto — <em>The Block</em></li>\n<li>[8] Dolomite’s USD1 pool has less than a cent available for withdrawals — <em>Cointelegraph</em></li>\n<li>[9] Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years — <em>The Block</em></li>\n<li>[10] US bill targets anonymous access to foreign AI hacking tools — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "avalanche",
+        "defi",
+        "regulation"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1796911693/xeonbit24/posts/crypto-roundup-december-10-2026-at-0908-pm-ict-dormant-bitcoin-whales-tokenized-.png",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1796911693/xeonbit24/posts/crypto-roundup-december-10-2026-at-0908-pm-ict-dormant-bitcoin-whales-tokenized-.png",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-10-2026-at-0908-pm-ict-dormant-bitcoin-whales-tokenized-",
+        "width": 1280,
+        "height": 720,
+        "format": "png",
+        "alt": "Crypto Roundup December 10, 2026 at 09:08 PM (ICT): Dormant Bitcoin Whales, Tokenized Stocks, and New AI‑Security Servic"
+      },
+      "sourceUrl": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+      "sourceTitle": "Decrypt / The Block / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+          "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+          "source": "Decrypt"
+        },
+        {
+          "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+          "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+          "source": "The Block"
+        },
+        {
+          "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+          "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Crypto Regulation Explained",
+          "url": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
+          "source": "The Block"
+        },
+        {
+          "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+          "url": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+          "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+          "source": "The Block"
+        },
+        {
+          "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+          "url": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
+          "url": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+          "source": "The Block"
+        },
+        {
+          "title": "US bill targets anonymous access to foreign AI hacking tools",
+          "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-10T14:08:14.428Z",
+      "slug": "crypto-roundup-december-10-2026-at-0908-pm-ict-dormant-bitcoin-whales-tokenized-"
+    },
+    {
       "id": "1796867508219",
       "title": "Crypto Roundup December 10, 2026 at 08:51 AM (ICT): Security, Fed Policy, and Quantum Threats Shape Market",
       "summary": "A wave of security concerns—from Anthropic’s elliptic‑curve attack to Ethereum’s quantum‑resistance push—combined with a hawkish Fed decision to raise rates, creating short‑term pressure on Bitcoin and Ether. Meanwhile, regulatory moves on crypto ETFs and tokenization signal longer‑term institutional integration.",
@@ -36482,15 +36562,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.theblock.co/news/business/2026-11-09-trump-media-q3-profit-436964",
-    "https://www.coindesk.com/markets/2026/11/10/bitcoin-faces-u-s-cpi-test-as-analysts-warn-inflation-relief-may-not-be-enough",
-    "https://cointelegraph.com/news/openai-builds-kill-switch-stop-rogue-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/business/2026-11-09-securitize-shares-surge-river-one-436955",
-    "https://cointelegraph.com/markets/hives-bitcoin-output-jumps-49-but-mining-revenue-falls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/382953/goldman-citi-global-banks-270-million-challenge-crypto-stablecoin-giants",
-    "https://cointelegraph.com/news/pix-withdrawals-resume-mercado-bitcoin-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-10-grayscale-pledges-1-million-alongside-zcash-ad-blitz-as-token-and-etf-fall-12-437277",
-    "https://www.coindesk.com/business/2026/11/10/goldman-sachs-citi-among-banks-said-to-commit-usd270-million-to-stablecoin-venture",
     "https://cointelegraph.com/news/hot-us-inflation-raises-rate-hike-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/markets/2026-11-10-ton-strategy-tonx-q3-2026-earnings-gram-staking-437278",
     "https://cointelegraph.com/news/polymarket-us-trading-volume-jumps-regulatory-battles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -36981,10 +37052,18 @@
     "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-    "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+    "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+    "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+    "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+    "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+    "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
+    "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+    "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+    "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/tech/2026/08/31/cronos-halts-blockchain-after-usd75-million-lending-exploit-hits-lending-app-tectonic|https://www.coindesk.com/markets/2026/08/31/bitcoin-barely-blinks-as-u-s-hits-iran-sending-oil-higher-and-stocks-lower|https://cointelegraph.com/news/cronos-network-halt-tectonic-exploit-75-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/markets/2026-08-31-hyperliquid-eyes-us-entry-kraken-parent-payward-perpetual-futures-deal-bloomberg-413129|https://www.theblock.co/news/markets/2026-08-31-opensea-solana-nft-trading-413128|https://decrypt.co/376963/hyperliquid-crypto-perps-us-kraken-parent",
     "https://www.coindesk.com/markets/2026/09/01/bitcoin-steady-above-usd78-000-hype-leads-as-majors-slip-on-hawkish-fed-bets|https://www.coindesk.com/business/2026/09/01/trump-jr-s-firm-leads-usd1-billion-polymarket-raise-at-usd21-billion-value-report|https://www.coindesk.com/markets/2026/09/01/xrp-futures-are-shifting-toward-cme-as-institutional-participation-grows",
     "https://www.coindesk.com/business/2026/09/01/citi-goldman-other-global-banks-and-asset-managers-team-up-on-stablecoin-venture|https://www.coindesk.com/markets/2026/09/01/robinhood-s-new-crypto-network-is-printing-cash-and-it-s-sending-arbitrum-s-token-soaring|https://www.coindesk.com/tech/2026/09/01/musk-s-x-hit-by-wave-of-unsolicited-password-reset-emails",
@@ -37183,6 +37262,7 @@
     "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236|https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618|https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
     "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589|https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
-    "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase|https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180|https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc"
   ]
 }
