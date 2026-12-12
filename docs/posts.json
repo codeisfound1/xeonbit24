@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797050414340",
+      "title": "Crypto Roundup December 12, 2026 at 11:40 AM (ICT): Bitcoin rallies, regulatory turbulence, and miner squeeze",
+      "summary": "Bitcoin surged toward $45K as oil prices fell, while U.S. regulators and lawmakers clashed over CFTC’s prediction‑market rules. At the same time, miner revenues crunched, Goldman Sachs abandoned its Bitcoin ETF plan, and Ledger disclosed a broader private‑key vulnerability.",
+      "content": "<p>December 12, 2026 was a busy day for the crypto ecosystem. Bitcoin reclaimed strength, climbing toward the $45,000 level, even as oil prices slumped and tech equities rebounded. Meanwhile, regulatory friction intensified in the United States, with a congressional push to overturn the CFTC’s new prediction‑market framework. On the corporate front, Goldman Sachs withdrew its Bitcoin Premium Income ETF filing, and Ledger expanded a security alert to seven additional blockchain apps. Miner profitability hit a new low, prompting concerns about hash‑rate sustainability. Below, we break down each headline, draw connections, and outline what the next weeks may hold for the market.</p>\n<h2>1. Bitcoin eyes $45K as oil tumbles, tech stocks rebound</h2>\n<p>The price of Bitcoin rose to roughly $44,800, edging toward the $45,000 psychological barrier. The rally mirrored a broader risk‑on sentiment: crude oil fell to its lowest level since early August, and major tech indices recovered from early‑day losses. Analysts attribute Bitcoin’s bounce to a combination of lower energy costs for miners, renewed institutional appetite, and the “flight‑to‑digital‑assets” effect that often follows equity market rebounds. The move underscores Bitcoin’s growing correlation with traditional risk assets, a trend that has accelerated since 2024.</p>\n<h2>2. Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust</h2>\n<p>Federal Reserve Governor Christopher Waller warned that decentralized finance (DeFi) projects remain dependent on legal and governance frameworks, dismissing central bank digital currencies (CBDCs) as “a solution searching for a problem.” His comments highlight the tension between the promise of trust‑less protocols and the reality that regulators still demand accountability. The statement may foreshadow tighter scrutiny of DeFi platforms, especially those offering tokenized assets that could intersect with traditional finance.</p>\n<h2>3. US lawmaker moves to block CFTC’s prediction market framework</h2>\n<p>Representative Dina Titus introduced legislation aimed at overturning the Commodity Futures Trading Commission’s new event‑contracts rule. Titus argues the rule erodes state and tribal authority over sports betting, a sector that has been rapidly integrating crypto‑based prediction markets. If successful, the bill could stall the rollout of regulated crypto‑based betting platforms, slowing a nascent revenue stream for both traditional bookmakers and blockchain innovators.</p>\n<h2>4. Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition</h2>\n<p>Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF filing just eight days after completing the acquisition of NEOS Investments, a specialist in income‑focused ETFs. The move follows seven prior delays and reflects a strategic shift: Goldman now controls a suite of Bitcoin funds that are struggling with shrinking assets under management and lower payout yields. The withdrawal signals that major banks remain cautious about launching crypto‑centric products amid volatile market conditions.</p>\n<h2>5. Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows</h2>\n<p>JPMorgan’s latest warning materialized as the hashprice—a metric that translates mining revenue into a per‑hash value—dropped 63% below its 2022 bear‑market trough. Lower Bitcoin prices, rising electricity costs in key mining regions, and a slowdown in transaction fees have squeezed profit margins. Some operators are reportedly selling part of their Bitcoin reserves to fund operational costs and to invest in AI‑related infrastructure, a diversification trend that could reshape the mining landscape.</p>\n<h2>6. Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says</h2>\n<p>BitGo CEO Mike Belshe argued that even a massive theft of Satoshi’s estimated 1 million BTC would not cause a lasting price collapse. He cited Bitcoin’s deep liquidity, broad institutional ownership, and the network’s historical resilience. While the comment is reassuring for investors, it also underscores the lingering uncertainty around the fate of Satoshi’s holdings and the potential market shock of a large, sudden sell‑off.</p>\n<h2>7. Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network</h2>\n<p>U.S. crypto‑payments provider Mesh announced its acquisition of Brazilian fintech Aurex, aiming to integrate the country’s fast, low‑cost Pix instant‑payment system. The deal, pending Brazilian regulator approval, would enable cross‑border crypto transfers and merchant payments on a scale previously unavailable in Latin America. Mesh’s move reflects a broader industry push to embed crypto services within existing national payment rails, potentially accelerating adoption in emerging markets.</p>\n<h2>8. Ledger finds 7 more apps affected by private key vulnerability</h2>\n<p>Hardware‑wallet maker Ledger expanded its security advisory to include seven additional blockchain applications, among them Kaspa and Qtum. The update follows the disclosure of a Bitcoin Taproot vulnerability that could expose private keys under certain conditions. Ledger’s swift response highlights the ongoing security challenges faced by multi‑chain wallets and the importance of timely firmware patches for protecting user assets.</p>\n<h2>9. Here’s what happened in crypto today</h2>\n<p>Cointelegraph’s daily roundup compiled the day’s most significant moves, from Bitcoin’s price action to regulatory developments in the U.S. and Europe. While the piece serves as a useful digest, it reinforces the narrative that the market is being driven simultaneously by macro‑economic factors (oil, equities), regulatory pressure, and infrastructure upgrades.</p>\n<h2>10. Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook</h2>\n<p>In a separate but related report, Cointelegraph detailed Goldman’s decision to pull its Bitcoin Income ETF after the NEOS acquisition reshaped its product strategy. The bank now faces the challenge of integrating NEOS’s existing crypto funds while managing investor expectations for yield‑focused products in a low‑interest‑rate environment.</p>\n<h2>Market Outlook</h2>\n<p>The convergence of macro‑economic recovery, regulatory headwinds, and miner stress creates a mixed‑signal environment. Bitcoin’s price rally suggests that risk‑on sentiment can lift crypto assets, yet the hashprice collapse warns that underlying production economics remain fragile. Regulatory actions—both the Fed’s trust‑focused remarks and the congressional push against the CFTC—could introduce compliance costs for DeFi and prediction‑market platforms. Institutional players like Goldman Sachs are re‑evaluating product pipelines, indicating that large‑scale crypto offerings will likely emerge only after clearer regulatory guidance.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Bitcoin is testing the $45K level, buoyed by lower energy costs and a broader risk‑on market rally.</li><li>Regulators are tightening the narrative around trust and governance, especially for DeFi and prediction‑market products.</li><li>Major financial institutions remain cautious; Goldman Sachs withdrew its Bitcoin ETF amid strategic realignment.</li><li>Miner profitability is under severe pressure, prompting reserve sales and diversification into AI infrastructure.</li><li>Security remains a priority, with Ledger expanding its vulnerability disclosures across multiple chains.</li><li>Emerging‑market expansion continues, exemplified by Mesh’s Brazil push via the Pix network.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[2] US lawmaker moves to block CFTC’s prediction market framework — <em>Cointelegraph</em></li>\n<li>[3] Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network — <em>Cointelegraph</em></li>\n<li>[4] Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust — <em>The Block</em></li>\n<li>[5] Ledger finds 7 more apps affected by private key vulnerability — <em>Cointelegraph</em></li>\n<li>[6] Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says — <em>The Block</em></li>\n<li>[7] Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition — <em>The Block</em></li>\n<li>[8] Bitcoin eyes $45K as oil tumbles, tech stocks rebound — <em>Cointelegraph</em></li>\n<li>[9] Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook — <em>Cointelegraph</em></li>\n<li>[10] Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "defi",
+        "regulation",
+        "mining",
+        "etf",
+        "payments"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797050413/xeonbit24/posts/crypto-roundup-december-12-2026-at-1140-am-ict-bitcoin-rallies-regulatory-turbul.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797050413/xeonbit24/posts/crypto-roundup-december-12-2026-at-1140-am-ict-bitcoin-rallies-regulatory-turbul.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-12-2026-at-1140-am-ict-bitcoin-rallies-regulatory-turbul",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 12, 2026 at 11:40 AM (ICT): Bitcoin rallies, regulatory turbulence, and miner squeeze"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "US lawmaker moves to block CFTC’s prediction market framework",
+          "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+          "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
+          "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+          "source": "The Block"
+        },
+        {
+          "title": "Ledger finds 7 more apps affected by private key vulnerability",
+          "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+          "source": "The Block"
+        },
+        {
+          "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+          "source": "The Block"
+        },
+        {
+          "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+          "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+          "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-12-12T04:40:14.340Z",
+      "slug": "crypto-roundup-december-12-2026-at-1140-am-ict-bitcoin-rallies-regulatory-turbul"
+    },
+    {
       "id": "1797000205808",
       "title": "Crypto Roundup December 11, 2026 at 09:43 PM (ICT): Ledger flaw, post‑quantum push, and dormant ETH awaken",
       "summary": "Ledger’s urgent Taproot warning, Zcash’s quantum‑resistant testnet, and a massive ETH movement dominate today’s headlines, while regulatory pressure on Bitcoin ATMs and rising interest in prediction markets reshape market sentiment.",
@@ -36724,15 +36805,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/resources/what-are-solana-privacy-rings-inside-helius-privacy-protocol-for-solana",
-    "https://www.theblock.co/news/deals/2026-11-11-apex-group-joins-hedera-council-tokenization-437917",
-    "https://decrypt.co/383044/bitcoin-core-patches-bug-could-have-stalled-btc-mining",
-    "https://www.theblock.co/news/web3/2026-11-11-pyth-network-nyse-data-437928",
-    "https://cointelegraph.com/markets/bitcoin-74k-stocks-us-bond-yield-inflation-cpi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-11-stonex-sees-111-upside-for-securitize-shares-as-tokenization-revenue-rebounds-437910",
-    "https://decrypt.co/383040/okx-ice-tokenized-stock-venue-sets-launch-crypto-companies-big-tech-opts-out",
-    "https://cointelegraph.com/news/south-korea-crypto-withdrawal-freezes-suspected-hacks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/tech/2026/11/12/zcash-holders-to-vote-on-pulling-50-000-zec-from-grants-treasury",
     "https://www.coindesk.com/tech/2026/11/12/bitcoin-core-reveals-bug-that-made-thousands-of-nodes-trust-any-stranger-on-tor",
     "https://www.coindesk.com/tech/2026/11/12/ripple-s-bank-lending-system-moves-closer-to-launch-on-the-xrp-ledger",
     "https://cointelegraph.com/news/binance-cso-foreshadowed-6b-hack-tactic-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -37223,10 +37295,18 @@
     "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
     "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-    "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads"
+    "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+    "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+    "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+    "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+    "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/business/2026/09/01/citi-goldman-other-global-banks-and-asset-managers-team-up-on-stablecoin-venture|https://www.coindesk.com/markets/2026/09/01/robinhood-s-new-crypto-network-is-printing-cash-and-it-s-sending-arbitrum-s-token-soaring|https://www.coindesk.com/tech/2026/09/01/musk-s-x-hit-by-wave-of-unsolicited-password-reset-emails",
     "https://www.theblock.co/news/business/2026-09-01-hyperliquid-strategies-expands-equity-facility-413304|https://www.coindesk.com/policy/2026/09/01/sec-proposes-transfer-agent-rule-sets-event-to-figure-out-round-the-clock-u-s-trading|https://decrypt.co/377135/openclaw-2-0-is-here-whats-new",
     "https://decrypt.co/377169/norway-moves-to-regulate-pervert-glasses-weighs-facial-recognition-ban|https://www.coindesk.com/coindesk-indices/2026/09/02/crypto-long-and-short-crypto-vcs-are-mistaking-consensus-for-discipline|https://decrypt.co/377162/ai-billionaires-fund-ad-blitz-as-data-center-opposition-hits-61",
     "https://www.theblock.co/news/regulation/2026-09-02-cftc-dismiss-cme-413416|https://decrypt.co/377232/anthropic-security-claude-ai-hacks|https://decrypt.co/377231/afterquery-ai-tradining-data-unicorn-y-combinator",
@@ -37425,6 +37505,7 @@
     "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase|https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180|https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
     "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668|https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates"
+    "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
