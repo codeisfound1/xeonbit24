@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797132322320",
+      "title": "Crypto Roundup December 13, 2026 at 10:25 AM (ICT): Bitcoin security, ETF inflows, AI, and regulatory shifts",
+      "summary": "Bitcoin’s cryptographic upgrade debate, fresh inflows into U.S. spot ETFs, and a high‑speed Solana hack dominate today’s headlines, while AI‑driven code audits and new regulatory moves reshape the broader market narrative.",
+      "content": "<p>December 13, 2026 brings a mixed bag of technical, market‑centric, and regulatory developments. Bitcoin’s core security roadmap re‑emerges as a priority, U.S. spot Bitcoin ETFs record a sizable weekly inflow after weeks of outflows, and a Solana protocol suffers a lightning‑fast $5.2 million exploit. At the same time, AI tools are being touted both as bug‑hunting allies and as potential accelerators for attackers, while policymakers in Europe and the United States grapple with digital‑currency frameworks and prediction‑market rules. The following analysis breaks down each story, highlights intersecting trends, and projects how these forces may shape the crypto landscape in the weeks ahead.</p>\n<h2>1. Bitcoin cryptographer calls new signature scheme a top priority</h2>\n<p>Renowned Bitcoin researcher Tim Ruffing warned that a recently disclosed attack—developed by AI labs OpenAI and Anthropic—could impose a hefty one‑time computational cost to break the current Schnorr signature scheme, after which each individual key could be compromised cheaply. The implication is clear: Bitcoin must transition to a post‑quantum, AI‑resistant signature algorithm before the attack becomes cheap enough for mass exploitation. The community is already debating alternatives such as Falcon, Dilithium, and other lattice‑based schemes, but the upgrade path will require careful coordination to avoid chain splits. For investors, the discussion underscores Bitcoin’s long‑term resilience but also signals potential short‑term volatility as the network debates implementation timelines.</p>\n<h2>2. Bitcoin ETFs snap six‑week outflow streak with $571 million weekly inflow</h2>\n<p>U.S. spot Bitcoin ETFs collectively attracted $571 million this week, reversing a six‑week outflow trend despite a modest price dip on Friday. The inflow was led by the Bitcoin and Hyperliquid funds, with the broader ETF universe seeing $493.3 million in net purchases across 15 categories. The surge reflects renewed retail confidence, likely buoyed by the recent ETF‑friendly regulatory climate and the perception that Bitcoin remains a hedge against macro‑uncertainty. Analysts see this as a positive sign for liquidity, though the underlying price action still hinges on broader market sentiment.</p>\n<h2>3. ‘gg no re’: Solana protocol Hylo loses $5.2 million in 12 seconds</h2>\n<p>A hacker exploited a vulnerability in the Solana‑based DeFi protocol Hylo, draining $5.2 million in under a dozen seconds. The attacker posted a taunting on‑chain message, “gg no re see you on x.com,” highlighting the speed and confidence of the exploit. While the total loss is modest relative to Solana’s ecosystem size, the incident raises fresh concerns about audit depth and the speed at which attacks can be executed on high‑throughput chains. The episode also dovetails with the AI‑driven bug‑hunting narrative, suggesting that both defenders and attackers are leveraging similar technologies.</p>\n<h2>4. How AI is hunting bugs in crypto code and cryptography</h2>\n<p>Decrypt’s feature outlines the dual‑edged nature of AI in crypto security. Large language models and specialized code‑analysis AIs can scan smart‑contract codebases at scale, flagging subtle re‑entrancy or arithmetic bugs that human auditors might miss. However, the same models can be repurposed by malicious actors to discover zero‑day exploits faster, as evidenced by the recent Solana hack. The report calls for a coordinated “AI‑first” audit framework, where developers integrate AI tools early in the development lifecycle and share findings with the broader community.</p>\n<h2>5. Coinbase CEO Brian Armstrong says crypto will become the preferred currency of AI</h2>\n<p>In a bold statement, Coinbase’s Brian Armstrong argued that crypto’s mathematical guarantees make it a natural medium of exchange for AI systems, which require deterministic, verifiable value transfers. He cited the emerging “AI‑economy” where autonomous agents pay for compute, data, and model‑training services using programmable money. While still speculative, the claim aligns with growing interest in AI‑driven decentralized finance (DeFi) protocols that need fast, low‑fee settlements—areas where Bitcoin and Ethereum could see renewed utility.</p>\n<h2>6. Scaramucci predicts Bitcoin could slip into the low‑$30,000 range</h2>\n<p>Former White House communications director Anthony Scaramucci warned that Bitcoin might dip into the low‑$30,000s amid ongoing security concerns and macro‑economic headwinds. His comment coincided with the post‑quantum upgrade debate and a modest price correction (BTC $47,988 + 1.21%). While Scaramucci’s forecast is bearish, it reflects broader market anxiety about Bitcoin’s ability to adapt quickly to emerging cryptographic threats.</p>\n<h2>7. ECB explores adaptable digital euro with ‘crypto‑agility’</h2>\n<p>The European Central Bank is evaluating a digital euro architecture that can swap cryptographic algorithms on demand—a concept dubbed “crypto‑agility.” This design would allow the central bank to respond swiftly to breakthroughs in cryptanalysis, mirroring the concerns raised by Ruffing for Bitcoin. If adopted, the digital euro could set a regulatory benchmark for algorithmic flexibility, potentially influencing other sovereign digital currency projects.</p>\n<h2>8. Ledger confirms Bitcoin app flaw; BitGo CEO comments on potential Satoshi‑coin dump</h2>\n<p>The Block’s daily newsletter reported that Ledger identified a flaw in its Bitcoin mobile app that could expose private keys under specific conditions. Ledger has issued a patch, but the incident underscores the persistent risk of software bugs in hardware‑wallet ecosystems. In the same briefing, BitGo’s CEO reassured investors that a hypothetical “Satoshi‑coin dump” (a massive, sudden sell‑off of Bitcoin) would see the market recover quickly, citing deep liquidity and resilient order‑book depth.</p>\n<h2>9. US lawmaker seeks to overturn CFTC’s prediction‑market framework</h2>\n<p>Representative Dina Titus introduced legislation to block the CFTC’s new event‑contracts rule, arguing it infringes on state and tribal authority over sports betting. While the proposal targets traditional prediction markets, its broader implication is a tightening of regulatory oversight that could spill over into crypto‑based derivatives platforms, many of which rely on similar event‑contract structures.</p>\n<h2>10. Daily crypto roundup: market trends and price snapshot</h2>\n<p>Cointelegraph’s daily digest highlighted the day’s price movements: Bitcoin up 1.21% to $47,988, Ethereum up 1.11% to $1,471, Solana modestly higher at $57.68, and other altcoins showing mixed performance. The roundup also noted heightened activity around AI‑related tokens and the continued interest in DeFi yield opportunities despite recent security scares.</p>\n<h2>Market Outlook</h2>\n<p>Collectively, the headlines point to three converging forces shaping the market:</p>\n<ul><li><strong>Security & cryptography upgrades:</strong> Bitcoin’s signature‑scheme debate and the ECB’s “crypto‑agility” concept signal that both decentralized and sovereign actors are prioritizing future‑proof cryptography. Expect increased capital allocation to research firms and a possible short‑term price dip as uncertainty mounts.</li><li><strong>AI as a catalyst:</strong> AI tools are accelerating both bug discovery and the creation of autonomous financial agents. Projects that embed AI‑compatible payment rails (e.g., programmable stablecoins) could capture early market share.</li><li><strong>Regulatory tightening:</strong> From the U.S. prediction‑market pushback to Europe’s digital‑currency design, regulators are moving from reactive to proactive stances. Compliance costs may rise, but clearer rules could also attract institutional inflows, as evidenced by the recent ETF surge.</li></ul>\n<p>In the near term, Bitcoin’s price may experience volatility as the community debates upgrade paths, while ETF inflows suggest a steady base of retail demand. Altcoin markets will likely remain sensitive to security incidents, with high‑throughput chains like Solana under particular scrutiny.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Bitcoin’s cryptographic upgrade is now a top‑priority risk factor; investors should monitor development milestones and potential fork scenarios.</li><li>U.S. spot Bitcoin ETFs are attracting fresh capital, indicating sustained retail confidence despite short‑term price corrections.</li><li>AI is a double‑edged sword: it improves audit efficiency but also speeds up exploit discovery, as shown by the Hylo hack.</li><li>Regulators are actively shaping the future of digital assets, from adaptable digital euros to tighter controls on prediction markets.</li><li>Hardware‑wallet and custodial security remain critical; recent Ledger and BitGo comments highlight the need for continuous software hygiene.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’ — <em>The Block</em></li>\n<li>[2] Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses — <em>The Block</em></li>\n<li>[3] ‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds — <em>The Block</em></li>\n<li>[4] How AI Is Hunting Bugs in Crypto Code and Cryptography — <em>Decrypt</em></li>\n<li>[5] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[6] Coinbase chief Armstrong says crypto will become preferred currency of AI — <em>Cointelegraph</em></li>\n<li>[7] Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report — <em>Cointelegraph</em></li>\n<li>[8] ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says — <em>Cointelegraph</em></li>\n<li>[9] Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more — <em>The Block</em></li>\n<li>[10] US lawmaker moves to block CFTC’s prediction market framework — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "defi",
+        "regulation",
+        "ai",
+        "market"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797132321/xeonbit24/posts/crypto-roundup-december-13-2026-at-1025-am-ict-bitcoin-security-etf-inflows-ai-a.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797132321/xeonbit24/posts/crypto-roundup-december-13-2026-at-1025-am-ict-bitcoin-security-etf-inflows-ai-a.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-13-2026-at-1025-am-ict-bitcoin-security-etf-inflows-ai-a",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 13, 2026 at 10:25 AM (ICT): Bitcoin security, ETF inflows, AI, and regulatory shifts"
+      },
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+      "sourceTitle": "The Block / Decrypt / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+          "source": "The Block"
+        },
+        {
+          "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+          "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+          "source": "The Block"
+        },
+        {
+          "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+          "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+          "source": "The Block"
+        },
+        {
+          "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+          "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+          "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+          "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+          "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+          "source": "The Block"
+        },
+        {
+          "title": "US lawmaker moves to block CFTC’s prediction market framework",
+          "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-13T03:25:22.320Z",
+      "slug": "crypto-roundup-december-13-2026-at-1025-am-ict-bitcoin-security-etf-inflows-ai-a"
+    },
+    {
       "id": "1797085906273",
       "title": "Crypto Roundup December 12, 2026 at 09:31 PM (ICT): Bitcoin dip, AI‑currency push, and fresh Ledger security alerts",
       "summary": "Bitcoin may slip into the low‑$30k range while Coinbase’s CEO touts crypto as the preferred AI currency. Ledger uncovers a new private‑key flaw affecting seven apps, and regulators in Europe and the U.S. grapple with digital euro designs and prediction‑market rules.",
@@ -36886,10 +36967,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/markets/2026/11/12/bitcoin-listless-nvidia-perps-crash-7-as-ceo-jensen-huang-reportedly-faces-the-axe",
-    "https://www.theblock.co/news/business/2026-11-11-solana-company-reports-q3-revenue-growth-438448",
-    "https://www.theblock.co/news/business/2026-11-11-nvidia-perps-board-weighs-ousting-jensen-huang-438447",
-    "https://decrypt.co/383189/who-colette-kress-jensen-huang-successor-nvidia-ceo",
     "https://decrypt.co/383146/nvidia-amd-broadcom-ai-stock-winners-loses-jensen-huang",
     "https://www.theblock.co/news/regulation/2026-11-12-nydfs-sets-fresh-advertising-standards-crypto-firms-439014",
     "https://decrypt.co/383144/illinois-crypto-tax-draws-alliance-doj-banks-defi",
@@ -37385,10 +37462,13 @@
     "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
+    "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+    "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+    "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+    "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+    "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/377169/norway-moves-to-regulate-pervert-glasses-weighs-facial-recognition-ban|https://www.coindesk.com/coindesk-indices/2026/09/02/crypto-long-and-short-crypto-vcs-are-mistaking-consensus-for-discipline|https://decrypt.co/377162/ai-billionaires-fund-ad-blitz-as-data-center-opposition-hits-61",
     "https://www.theblock.co/news/regulation/2026-09-02-cftc-dismiss-cme-413416|https://decrypt.co/377232/anthropic-security-claude-ai-hacks|https://decrypt.co/377231/afterquery-ai-tradining-data-unicorn-y-combinator",
     "https://www.coindesk.com/coindesk-indices/2026/09/03/crypto-for-advisors-why-crypto-earnings-reports-can-be-misleading|https://www.coindesk.com/tech/2026/09/03/a-memecoin-making-app-becomes-crypto-s-top-fee-generators-as-robinhood-chain-activity-explodes|https://www.coindesk.com/business/2026/09/03/bitget-in-talks-with-wall-street-giants-including-blackrock-for-asian-distribution",
     "https://www.coindesk.com/policy/2026/09/03/u-s-banking-agency-gives-blockchain-bank-openreserve-initial-ok-to-operate|https://www.coindesk.com/business/2026/09/03/amc-ceo-blasts-robinhood-for-stock-token-putting-synthetic-shares-in-spotlight|https://cointelegraph.com/magazine/tether-sued-over-frozen-pig-butcher-coins-6600-students-get-crypto-loans-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -37587,6 +37667,7 @@
     "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668|https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046|https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042|https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
   ]
 }
