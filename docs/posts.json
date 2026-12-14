@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797216412080",
+      "title": "Crypto Roundup December 14, 2026 at 09:46 AM (ICT): Bitcoin moves, quantum worries and market pivots",
+      "summary": "Bitcoin saw a massive $30 bn outflow from quantum‑vulnerable wallets and snapped a nine‑week slide, while Ethereum’s core developers push quantum‑resistant upgrades. Institutional buying resurfaces and regulatory pressure mounts, shaping a cautious but opportunistic market outlook.",
+      "content": "<p>December 14, 2026 brings a mixed bag of headlines that underline both the resilience and the growing pains of the crypto ecosystem. From a $30 bn migration away from quantum‑exposed Bitcoin addresses to renewed institutional buying, and from aggressive quantum‑resistance research to heightened regulatory scrutiny, the market is navigating technical, financial, and geopolitical currents simultaneously.</p>\n<h2>1. Bitcoin holders moved $30 bn out of quantum‑vulnerable addresses in a week</h2>\n<p>Chainalysis reports that roughly $30 billion left wallets flagged as vulnerable to future quantum attacks. Almost $1 bn of that flow originated from dormant addresses older than ten years, suggesting that long‑term holders are proactively safeguarding assets. The move signals heightened awareness of quantum risk, a concern that has been largely theoretical until now. By shifting funds to post‑quantum‑secure wallets, the community is pre‑emptively mitigating a potential existential threat to Bitcoin’s cryptographic foundations.</p>\n<h2>2. Bitcoin snaps 9‑week losing streak with nearly 3% gain</h2>\n<p>After nine consecutive weeks of decline—the longest since the 2022 bear market—Bitcoin rallied close to 3 %. The surge broke a pattern that previously preceded a 40 % crash in 2022, but the current macro backdrop differs: tighter monetary policy in the U.S. is easing, and institutional inflows are picking up, as evidenced by Michael Saylor’s hinted re‑entry. The price bounce may also reflect confidence that the quantum‑risk mitigation steps are underway.</p>\n<h2>3. Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P‑521: Hodler’s Digest</h2>\n<p>Ethereum co‑founder Vitalik Buterin publicly reaffirmed his commitment to Ethereum, even as he backs a rapid fork to adopt the P‑521 elliptic‑curve signature scheme—a quantum‑resistant alternative. Simultaneously, two veteran Bitcoin developers are urging a hard fork to integrate similar upgrades. The convergence of Bitcoin and Ethereum communities on quantum‑resistance underscores a broader industry shift toward post‑quantum cryptography.</p>\n<h2>4. Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 bn this quarter</h2>\n<p>MicroStrategy’s CEO Michael Saylor signaled a possible new Bitcoin purchase after the company’s STRC (Strategy) share buybacks exceeded $2 bn this quarter. With 92 % of the capital raised from recent stock sales already allocated to Bitcoin, the firm remains one of the most aggressive institutional holders. This move reinforces the narrative that large‑cap corporations view Bitcoin as a treasury reserve asset, especially amid fiat inflation concerns.</p>\n<h2>5. Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 bn scheme</h2>\n<p>The Block uncovers a $10 bn operation where sanctioned Russian entity A7 exchanged physical cash for USDT, bypassing traditional banking channels. Customers delivered stacks of cash to a Moscow skyscraper and received stablecoins on the spot. The scheme highlights how stablecoins can be leveraged for sanctions evasion, prompting regulators worldwide to tighten AML/KYC requirements for fiat‑to‑crypto on‑ramps.</p>\n<h2>6. What Are Hash‑Based Signatures? Crypto's Back‑to‑Basics Quantum Fix</h2>\n<p>Decrypt explains hash‑based signatures, a cryptographic method that relies solely on hash functions and is believed to be secure against quantum computers. Projects like Zcash, Ethereum, and Bitcoin are evaluating these signatures for future protocol upgrades. Unlike lattice‑based schemes, hash‑based signatures are well‑understood and have smaller implementation risk, making them attractive for a near‑term quantum defense strategy.</p>\n<h2>7. Here’s what happened in crypto today</h2>\n<p>The daily roundup from Cointelegraph aggregates market moves, DeFi developments, and regulatory updates. Key takeaways include a modest uptick in Bitcoin’s price, growing interest in layer‑2 scaling solutions, and continued volatility in meme‑coin markets. While not a headline story, the daily digest reinforces the breadth of activity across the ecosystem.</p>\n<h2>8. Sports betting reportedly linked to increases in US bankruptcy, suicide</h2>\n<p>A Cointelegraph feature links the rise of online sports betting to higher rates of personal bankruptcy and suicide in the United States. Although not directly crypto‑related, the article underscores the social impact of digital gambling platforms, many of which accept cryptocurrency payments, raising questions about consumer protection in the broader fintech space.</p>\n<h2>9. Australian PM to discuss wave of cyberattacks with AI chiefs at G‑20</h2>\n<p>Australia’s prime minister will join AI leaders at the upcoming G‑20 summit to address a surge in cyber‑attacks, with Immunefi reporting that crypto hacks have nearly tripled in 2026. The discussion will likely focus on AI‑driven threat detection, cross‑border cooperation, and the need for stronger smart‑contract auditing standards.</p>\n<h2>10. Hylo offers 10% bounty to recover funds after $9.86 m Solana exploit</h2>\n<p>Following a $9.86 million exploit that manipulated hyloSOL pricing, the Solana‑based protocol posted a 10 % bounty for anyone who can retrieve the stolen assets, demanding 90 % of the recovered funds within 48 hours. The incident highlights ongoing security challenges in DeFi, especially on newer chains where audit coverage may be thinner.</p>\n<h2>Market Outlook</h2>\n<p>Overall sentiment is cautiously optimistic. The quantum‑risk mitigation efforts and institutional buying suggest a longer‑term confidence boost, while regulatory crackdowns on stablecoin misuse and the spike in cyber‑attacks inject short‑term uncertainty. Bitcoin’s price recovery may act as a catalyst for broader market participation, but investors should remain vigilant about security and compliance risks, especially in high‑yield DeFi projects.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Quantum‑resistance is moving from theory to practice, with $30 bn already shifted to safer wallets.</li><li>Bitcoin’s price rebound ends a historic losing streak, hinting at renewed institutional demand.</li><li>Ethereum and Bitcoin developers are aligning on post‑quantum upgrades, signaling industry‑wide coordination.</li><li>Stablecoin usage for sanction evasion is prompting tighter global AML scrutiny.</li><li>Cyber‑attack frequency is accelerating, making robust smart‑contract audits and AI‑driven defenses essential.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week — <em>Cointelegraph</em></li>\n<li>[2] Bitcoin snaps 9-week losing streak with nearly 3% gain — <em>Cointelegraph</em></li>\n<li>[3] Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest — <em>Cointelegraph</em></li>\n<li>[4] Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter — <em>The Block</em></li>\n<li>[5] Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT — <em>The Block</em></li>\n<li>[6] What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix — <em>Decrypt</em></li>\n<li>[7] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[8] Sports betting reportedly linked to increases in US bankruptcy, suicide — <em>Cointelegraph</em></li>\n<li>[9] Australian PM to discuss wave of cyberattacks with AI chiefs at G-20 — <em>Cointelegraph</em></li>\n<li>[10] Hylo offers 10% bounty to recover funds after $9.86M Solana exploit — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "market",
+        "crypto news",
+        "quantum",
+        "regulation"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797216411/xeonbit24/posts/crypto-roundup-december-14-2026-at-0946-am-ict-bitcoin-moves-quantum-worries-and.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797216411/xeonbit24/posts/crypto-roundup-december-14-2026-at-0946-am-ict-bitcoin-moves-quantum-worries-and.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-14-2026-at-0946-am-ict-bitcoin-moves-quantum-worries-and",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 14, 2026 at 09:46 AM (ICT): Bitcoin moves, quantum worries and market pivots"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+          "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+          "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+          "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+          "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+          "source": "The Block"
+        },
+        {
+          "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+          "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+          "source": "The Block"
+        },
+        {
+          "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+          "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+          "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+          "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+          "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-14T02:46:52.080Z",
+      "slug": "crypto-roundup-december-14-2026-at-0946-am-ict-bitcoin-moves-quantum-worries-and"
+    },
+    {
       "id": "1797166790614",
       "title": "Crypto Roundup December 13, 2026 at 07:59 PM (ICT): Bitcoin ETFs rebound, Solana exploits surge, AI‑driven security reshapes the landscape",
       "summary": "Bitcoin ETFs snapped a six‑week outflow streak with a $571 million inflow, while Solana‑based Hylo suffered a $9.86 million exploit that highlighted the growing role of AI in both attacking and defending crypto. Meanwhile, regulators and industry leaders warned of rising hack rates and the need for new signature schemes.",
@@ -37048,12 +37129,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.theblock.co/news/markets/2026-11-12-bitcoin-12-week-low-jensen-huang-exit-nvidia-438992",
-    "https://decrypt.co/383141/massive-mistake-tech-ai-crypto-founders-react-jensen-huang-nvidia-exit",
-    "https://www.theblock.co/news/markets/2026-11-12-exodus-cost-reset-real-payments-offset-crypto-wallet-slowdown-stonex-438988",
-    "https://www.coindesk.com/policy/2026/11/12/illinois-crypto-tax-is-impossible-to-enforce-as-written-crypto-industry-tells-court",
-    "https://decrypt.co/383139/tron-tether-chainalysis-new-crypto-crime-task-force-replacing-trm",
-    "https://decrypt.co/383098/anchorage-digital-stablecoins-settle-payments-visa-network",
     "https://www.coindesk.com/markets/2026/11/13/bitcoin-firm-nakamoto-owes-kraken-usd165-million-more-than-its-entire-market-value",
     "https://cointelegraph.com/markets/bitcoin-falls-below-70k-crypto-extreme-fear?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/11/13/bitcoin-etfs-are-now-down-over-usd1-5-billion-in-net-outflows-for-the-year",
@@ -37547,10 +37622,15 @@
     "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
     "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+    "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+    "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/coindesk-indices/2026/09/03/crypto-for-advisors-why-crypto-earnings-reports-can-be-misleading|https://www.coindesk.com/tech/2026/09/03/a-memecoin-making-app-becomes-crypto-s-top-fee-generators-as-robinhood-chain-activity-explodes|https://www.coindesk.com/business/2026/09/03/bitget-in-talks-with-wall-street-giants-including-blackrock-for-asian-distribution",
     "https://www.coindesk.com/policy/2026/09/03/u-s-banking-agency-gives-blockchain-bank-openreserve-initial-ok-to-operate|https://www.coindesk.com/business/2026/09/03/amc-ceo-blasts-robinhood-for-stock-token-putting-synthetic-shares-in-spotlight|https://cointelegraph.com/magazine/tether-sued-over-frozen-pig-butcher-coins-6600-students-get-crypto-loans-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/377414/bitcoin-slides-blowout-jobs-report-fed-hike-odds|https://decrypt.co/377411/bitmex-co-founder-ben-delo-gives-farages-reform-uk-another-4-million|https://www.coindesk.com/business/2026/09/04/amc-ceo-tells-robinhood-to-stop-issuing-stock-token-as-industry-executives-weigh-in",
     "https://decrypt.co/377489/tiktok-bytedance-loan-ai|https://decrypt.co/377486/g7-warns-quantum-threat-crypto-fixes|https://decrypt.co/377483/polymarket-crypto-perpetual-futures",
@@ -37749,6 +37829,7 @@
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046|https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042|https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-    "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
