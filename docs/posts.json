@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797325245066",
+      "title": "Crypto Roundup December 15, 2026 at 04:00 PM (ICT): Bitcoin slides, Ethereum security push, US regulatory heat",
+      "summary": "Bitcoin slipped below $45,000 as equity markets sold off and tax‑loss harvesting intensified, while Vitalik Buterin’s call for a 160‑bit security baseline put Ethereum’s future on the cryptographic agenda. Meanwhile, U.S. regulators and state attorneys are clashing over prediction‑market rules, and a dormant BTC whale moved $186 million after six years.",
+      "content": "<p>December 15 proved a turbulent day for crypto markets. A broad equity sell‑off triggered tax‑loss harvesting, pulling Bitcoin under $45K, while Ethereum’s core developer warned that AI‑driven attacks could outpace current cryptographic safeguards. At the same time, U.S. regulators and state governments escalated legal battles over prediction‑market platforms, and a long‑dormant Bitcoin whale resurfaced with a six‑figure transfer. The following roundup dissects each headline and ties the threads together.</p>\n<h2>1. Bitcoin slides to $44,000 amid equities sell‑off and year‑end tax‑loss harvesting</h2>\n<p>The Block reported that Bitcoin fell to $44,000, its lowest level in nine days, as U.S. and Asian equity markets retreated on macro uncertainty. Investors are harvesting tax losses before year‑end, a strategy that traditionally depresses risk assets. The sell‑off was amplified by outflows from Bitcoin‑linked ETFs, suggesting that institutional exposure is also feeling the pressure. Technical analysis points to $40,000 as a near‑term support, but the price could rebound if equity markets stabilize.</p>\n<h2>2. Bitcoin falls below $45K as tech sell‑off spreads to Asia</h2>\n<p>Cointelegraph highlighted a parallel decline in Asia, where a tech‑sector slump—fueled by concerns over AI financing—dragged Bitcoin further down. Analysts flagged $40,000 as a critical support level, noting that a break could trigger a deeper correction toward the $35,000‑$38,000 range. The confluence of equity weakness and AI‑related risk sentiment underscores Bitcoin’s growing correlation with broader risk assets.</p>\n<h2>3. Vitalik Buterin proposes 160‑bit security target for Ethereum to make network AI‑proof</h2>\n<p>In a The Block interview, Vitalik Buterin argued that Ethereum should adopt a 160‑bit security baseline to stay ahead of AI‑enhanced cryptanalysis. He warned that staying at the current 128‑bit level could become “overkill” in a few years, as quantum‑resistant research accelerates. Upgrading would require a hard fork and a new address format, but the proposal aims to future‑proof the network against emerging threats.</p>\n<h2>4. “Rip that bandaid off”: Vitalik Buterin pitches 160‑bit Ethereum security</h2>\n<p>Cointelegraph echoed Buterin’s message, emphasizing the urgency of the upgrade. The article explained that 160‑bit security would increase the difficulty of brute‑force attacks exponentially, making it substantially harder for AI models to derive private keys. For non‑technical readers, the piece clarified that “bits” refer to the length of cryptographic keys; more bits mean exponentially more possible combinations, thus stronger security.</p>\n<h2>5. Jack Mallers opposes freezing Satoshi’s bitcoin; dormant BTC whale moves $186 million</h2>\n<p>The Block’s daily newsletter covered two notable Bitcoin‑related events. Jack Mallers, founder of Strike, argued against any attempt to freeze the legendary Satoshi‑controlled $47 billion stash, citing legal and technical impracticalities. Meanwhile, a dormant Bitcoin address that had been inactive for six years transferred $186 million, reigniting speculation about the identity of the holder and potential market impact. Such large, unexpected moves can create short‑term volatility, especially when the source is unknown.</p>\n<h2>6. US states sue to block CFTC’s new prediction market rule</h2>\n<p>Cointelegraph reported that a coalition of 24 states filed a lawsuit to halt the CFTC’s rule allowing traditional sportsbooks to operate prediction‑market platforms. The states argue the rule could let operators bypass state gambling laws, creating an uneven regulatory landscape. If successful, the lawsuit could limit the growth of crypto‑based prediction markets in the U.S., affecting platforms that rely on CFTC clearance.</p>\n<h2>7. NYC Council threatens Polymarket with subpoena at heated prediction market hearing</h2>\n<p>The Block detailed a contentious New York City Council hearing where council members threatened legal action against Polymarket, a leading crypto prediction‑market platform. The council’s concerns mirror those of the 24‑state coalition, focusing on consumer protection and the potential for unregulated gambling. The outcome could set a precedent for how municipal authorities regulate decentralized finance (DeFi) applications.</p>\n<h2>8. Trezor says more data leaked from Skladon, affecting 114K customers</h2>\n<p>Cointelegraph warned that the hardware‑wallet maker Trezor suffered an additional data breach from the Skladon leak, exposing personal information of 114,000 users. The breach raises phishing and physical‑security risks, prompting users to verify device authenticity and adopt multi‑factor authentication. For the broader crypto community, the incident underscores the importance of supply‑chain security and vigilant personal data hygiene.</p>\n<h2>9. Looksmaxxing influencer Clavicular was about to “unmask” Satoshi – then didn’t</h2>\n<p>Decrypt covered the saga of influencer Clavicular, who promised to reveal Bitcoin’s creator within two weeks. He later retracted, citing a family member’s concerns about harassment. While the story adds a human‑interest angle, it also highlights the persistent fascination with Satoshi’s identity and the potential legal and ethical ramifications of exposing a pseudonymous figure.</p>\n<h2>10. Here’s what happened in crypto today</h2>\n<p>Cointelegraph’s daily roundup summarized the day’s major moves: Bitcoin’s price dip, Ethereum’s security debate, regulatory skirmishes over prediction markets, and security incidents at Trezor. The article serves as a quick reference for traders and enthusiasts, reinforcing the interconnected nature of price action, technical upgrades, and regulatory developments.</p>\n<h2>Market Outlook</h2>\n<p>Short‑term sentiment remains bearish as equity markets continue to wobble and tax‑loss harvesting drains liquidity from risk assets. Bitcoin’s price is likely to test the $40,000 support zone; a decisive break could trigger a deeper correction, while a bounce off that level may signal the start of a modest recovery. Ethereum’s security discussion could attract developer capital, but any hard fork to implement 160‑bit keys will need broad consensus and could introduce short‑term uncertainty.</p>\n<p>Regulatory pressure on prediction‑market platforms is intensifying, with both state‑level lawsuits and municipal subpoenas indicating a coordinated effort to curb unlicensed gambling. This could slow the growth of DeFi‑based market products, at least in the U.S., and push innovators toward more crypto‑friendly jurisdictions.</p>\n<p>Security breaches, such as the Trezor data leak, remind investors that hardware‑wallet hygiene remains critical. Meanwhile, large, unexplained BTC movements continue to inject volatility, especially when the actors behind them are unknown.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Bitcoin is under pressure from macro‑economic sell‑offs and tax‑loss harvesting, testing the $40,000 support level.</li><li>Ethereum’s community is debating a major cryptographic upgrade to 160‑bit security to counter AI‑driven attacks.</li><li>U.S. regulators and state governments are converging on a crackdown of crypto prediction markets, potentially limiting DeFi expansion.</li><li>Large, dormant Bitcoin transfers can spark short‑term price swings and speculation about whale activity.</li><li>Security incidents (Trezor leak) highlight the ongoing need for robust user‑level safeguards.</li><li>Public fascination with Satoshi’s identity persists, but personal safety and legal concerns are prompting caution among would‑be whistleblowers.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting — <em>The Block</em></li>\n<li>[2] Bitcoin falls below $45K as tech sell-off spreads to Asia — <em>Cointelegraph</em></li>\n<li>[3] Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof — <em>The Block</em></li>\n<li>[4] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[5] ‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security — <em>Cointelegraph</em></li>\n<li>[6] Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more — <em>The Block</em></li>\n<li>[7] US states sue to block CFTC’s new prediction market rule — <em>Cointelegraph</em></li>\n<li>[8] NYC Council threatens Polymarket with subpoena at heated prediction market hearing — <em>The Block</em></li>\n<li>[9] Trezor says more data leaked from Skladon, affecting 114K customers — <em>Cointelegraph</em></li>\n<li>[10] Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't. — <em>Decrypt</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "regulation",
+        "market",
+        "crypto",
+        "decentralized"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797325244/xeonbit24/posts/crypto-roundup-december-15-2026-at-0400-pm-ict-bitcoin-slides-ethereum-security-.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797325244/xeonbit24/posts/crypto-roundup-december-15-2026-at-0400-pm-ict-bitcoin-slides-ethereum-security-.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-15-2026-at-0400-pm-ict-bitcoin-slides-ethereum-security-",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 15, 2026 at 04:00 PM (ICT): Bitcoin slides, Ethereum security push, US regulatory heat"
+      },
+      "sourceUrl": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+      "sourceTitle": "The Block / Cointelegraph / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+          "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+          "source": "The Block"
+        },
+        {
+          "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+          "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+          "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+          "source": "The Block"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+          "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
+          "source": "The Block"
+        },
+        {
+          "title": "US states sue to block CFTC’s new prediction market rule",
+          "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
+          "url": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+          "source": "The Block"
+        },
+        {
+          "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+          "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+          "url": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+          "source": "Decrypt"
+        }
+      ],
+      "publishedAt": "2026-12-15T09:00:45.066Z",
+      "slug": "crypto-roundup-december-15-2026-at-0400-pm-ict-bitcoin-slides-ethereum-security-"
+    },
+    {
       "id": "1797255612286",
       "title": "Crypto Roundup December 14, 2026 at 08:40 PM (ICT): Strategy’s $24 M Bitcoin Grab, UK Stablecoin Probe, and Vitalik’s Wallet Reversal Proposal",
       "summary": "Michael Saylor’s Strategy adds another 500 BTC, pushing its stash past 853,500 coins, while the UK launches a wide‑ranging stablecoin inquiry and Ethereum co‑founder Vitalik Buterin unveils a two‑day transfer‑cancellation model. Together these moves signal growing institutional confidence, regulatory scrutiny, and a push for stronger user protections.",
@@ -37210,15 +37291,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.theblock.co/news/regulation/2026-11-13-cftcs-selig-accuses-states-trying-lock-up-prediction-market-founders-440199",
-    "https://www.coindesk.com/markets/2026/11/13/bitcoin-slides-to-usd68k-as-nvidia-turmoil-anthropic-ipo-fuel-broader-market-sell-off",
-    "https://decrypt.co/383259/fed-chair-warsh-wants-answers-ai-inflation-bitcoin",
-    "https://cointelegraph.com/news/metaplanet-swings-170m-loss-bitcoin-sale-earnings?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/383260/trump-first-democratic-picks-sec-cftc-could-reshape-crypto",
-    "https://decrypt.co/383231/bitcoin-hits-12-week-low-fed-rate-fears-undo-summer-rally",
-    "https://www.coindesk.com/policy/2026/11/13/u-s-senate-banking-committee-races-toward-hearing-on-new-sec-nominations",
-    "https://cointelegraph.com/markets/bitcoin-below-70k-stocks-slip-cooler-us-ppi-print?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-13-hyperliquid-leapfrogs-bybit-kraken-okx-open-interest-q3-positions-grow-440053",
     "https://www.coindesk.com/markets/2026/11/13/bitcoin-heads-for-sixth-weekly-loss-as-anthropic-s-blockbuster-ipo-looms",
     "https://www.theblock.co/newsletters/the-daily/2026-11-14-meta-prediction-market-app-doj-binance-hack-more-crypto-news-440304",
     "https://www.coindesk.com/markets/2026/11/13/satoshi-era-wallet-served-in-a-usd260-billion-lawsuit-moves-75-btc-it-held-since-2011",
@@ -37709,10 +37781,18 @@
     "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
     "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-    "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+    "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+    "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
+    "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+    "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/377414/bitcoin-slides-blowout-jobs-report-fed-hike-odds|https://decrypt.co/377411/bitmex-co-founder-ben-delo-gives-farages-reform-uk-another-4-million|https://www.coindesk.com/business/2026/09/04/amc-ceo-tells-robinhood-to-stop-issuing-stock-token-as-industry-executives-weigh-in",
     "https://decrypt.co/377489/tiktok-bytedance-loan-ai|https://decrypt.co/377486/g7-warns-quantum-threat-crypto-fixes|https://decrypt.co/377483/polymarket-crypto-perpetual-futures",
     "https://www.theblock.co/news/deals/2026-09-05-lebron-james-teases-polymarket-partnership-in-new-social-media-video-413608|https://decrypt.co/377491/ai-solved-350-year-old-math-problem|https://www.coindesk.com/business/2026/09/02/british-investor-thought-he-lost-usd2-000-in-bitcoin-in-2012-he-just-recovered-usd4-5-million",
     "https://www.theblock.co/news/defi/2026-09-05-ubs-jane-street-among-firms-with-combined-75-million-in-hyperliquid-etf-holdings-bloomberg-413616|https://www.coindesk.com/markets/2026/09/05/why-crypto-experts-say-buying-and-holding-bitcoin-easily-beats-trying-to-time-the-market|https://decrypt.co/377510/ancient-bitcoin-wallet-3-million-wakes-up",
@@ -37911,6 +37991,7 @@
     "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046|https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042|https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
     "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings|https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132"
+    "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings|https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
+    "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411|https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403"
   ]
 }
