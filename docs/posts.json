@@ -1,6 +1,86 @@
 {
   "posts": [
     {
+      "id": "1797362262055",
+      "title": "Crypto Roundup December 15, 2026 at 02:17 AM (ICT): AI hype, ETF tokenisation and regulatory pressure reshape the market",
+      "summary": "The SEC’s green‑light for WisdomTree’s on‑chain ETF and new U.S. stablecoin reserve rules dominate today’s headlines, while AI‑driven stock moves and infrastructure shifts add fresh volatility. Bitcoin’s slide toward a key support level underscores the market’s sensitivity to macro‑data and regulatory signals.",
+      "content": "<p>December 15, 2026 brings a mixed bag of catalysts that are reshaping the crypto landscape. From a historic SEC no‑action letter that paves the way for tokenised exchange‑traded funds, to tighter U.S. stablecoin reserve limits that could force major issuers into Treasury‑only holdings, the regulatory front is as active as ever. At the same time, AI‑related equity moves, infrastructure pull‑backs, and a renewed focus on post‑quantum security are adding layers of complexity for investors and developers alike. Bitcoin’s recent dip to $44,000, coupled with a broader macro‑economic backdrop of stubborn inflation, sets the stage for a cautious market outlook.</p>\n<h2>1. SEC clears the way for WisdomTree’s tokenised 500‑company ETF</h2>\n<p>The SEC’s Division of Corporation Finance issued a no‑action letter allowing WisdomTree to issue shares of its 500‑company ETF both in traditional form and as a blockchain‑based token. The token will be convertible one‑for‑one with the physical share, effectively making the token the legal share certificate. This marks the first time a 1940 Act fund can operate a fully tokenised share structure, opening the door for broader on‑chain ETF adoption. For investors, this could mean faster settlement, lower custody costs, and 24/7 tradability, while regulators gain a clearer audit trail via immutable ledger data.</p>\n<h2>2. U.S. stablecoin rules could push Circle and SoFi toward Treasurys</h2>\n<p>New U.S. regulations impose a 40% concentration limit on the assets that stablecoin issuers can hold, effectively capping the amount of any single asset class, such as U.S. Treasuries, at 40% of the reserve pool. Circle, the issuer of USDC, may need to shift a larger portion of its reserves into higher‑yielding Treasury securities to stay compliant, potentially improving the yield profile for USDC holders. SoFi, which has leveraged its banking charter to offer a higher‑interest stablecoin, could lose that competitive edge as the rule forces it to diversify away from its bank‑derived assets. The broader implication is a push toward more transparent, government‑backed collateral, which may boost confidence but also compress the yield premium that crypto‑native stablecoins have traditionally offered.</p>\n<h2>3. Coinbase fast‑tracks post‑quantum vault upgrade</h2>\n<p>Coinbase announced an accelerated rollout of its post‑quantum cryptography (PQC) vault, a move driven by the looming threat of quantum computers that could break current elliptic‑curve signatures. The upgrade, led by Head of Cryptography Yehuda Lindell, involves migrating private keys to lattice‑based algorithms that are believed to be resistant to quantum attacks. This \"all‑hands‑on‑deck\" effort underscores the industry’s growing awareness of long‑term security risks and may set a new security benchmark for custodial services. For users, the transition should be seamless, but it reinforces the need for continuous innovation in cryptographic standards.</p>\n<h2>4. Google Cloud shuts down blockchain node services</h2>\n<p>Google Cloud is ending two developer‑facing blockchain node services, a decision that reflects a broader institutional shift away from cloud‑based public node offerings. The services, launched four years ago to attract crypto startups, will be discontinued as Google refocuses on enterprise‑grade solutions and compliance requirements. This move could increase operational costs for projects that relied on Google’s managed nodes, pushing them toward self‑hosted infrastructure or alternative providers like AWS or specialized blockchain cloud platforms. The withdrawal also signals that major tech firms are reassessing the risk‑reward balance of supporting decentralized infrastructure at scale.</p>\n<h2>5. Anthropic stock jumps after Australian data centre deal</h2>\n<p>AI startup Anthropic saw its shares surge to a fresh high after securing a 15‑year lease for a data centre in Sydney, Australia. The deal, valued at $1.9 billion, underscores the massive compute demand driving AI development and highlights the spill‑over effects on crypto markets, where AI‑related equities often trade alongside digital assets. The bullish sentiment around Anthropic contributed to heightened activity in crypto‑perpetual contracts for assets like BTC, ETH, and even AI‑linked stocks such as Nvidia (NVDA), as traders chased correlated risk‑on opportunities.</p>\n<h2>6. Saylor’s Strategy admits over‑issuing STRC to fund Bitcoin buying</h2>\n<p>Michael Saylor’s investment vehicle, Strategy, publicly acknowledged that it oversold its Stretch preferred stock (STRC) during the early‑2026 rally, using the proceeds to accelerate Bitcoin accumulation. The admission, made by head of investor relations CJ Jain, is rare in the crypto treasury space and raises questions about governance and capital allocation transparency. While the over‑issuance helped Strategy increase its Bitcoin holdings, it also diluted existing STRC investors and may prompt tighter scrutiny from regulators and shareholders alike.</p>\n<h2>7. Bitcoin slides to $44K amid producer‑price data</h2>\n<p>Bitcoin fell nearly 4% to $44,000 after U.S. producer‑price numbers showed a smaller‑than‑expected decline, keeping inflation concerns alive and fueling speculation about a possible January Fed rate hike. The price dip highlights Bitcoin’s continued sensitivity to macro‑economic data, especially when inflation metrics suggest that monetary tightening may be on the horizon. Technical analysis points to a key support zone around $42,500‑$43,000, a level that has historically acted as a springboard for short‑term rebounds.</p>\n<h2>8. Most traded perpetuals on Decrypt: ANT, NVDA, BTC, ETH, NEAR</h2>\n<p>Decrypt’s latest perpetuals leaderboard shows Anthropic (ANT) and Nvidia (NVDA) leading the pack, followed closely by Bitcoin (BTC) and Ethereum (ETH). Near Protocol (NEAR) slipped, reflecting a rotation away from smaller‑cap layer‑1 projects toward assets with clearer macro narratives. The data illustrates how AI‑related equities are now intertwined with crypto trading patterns, reinforcing the cross‑asset dynamics that many institutional players are monitoring.</p>\n<h2>9. Bitcoin is now down 64% from its peak: what happens next?</h2>\n<p>A Decrypt feature analyses Bitcoin’s 64% decline from its all‑time high, emphasizing that the digital gold is approaching a historically significant support zone. The article warns that persistent inflation, a strong bearish trend, and the lack of a clear catalyst could delay a sustained recovery. However, it also notes that Bitcoin’s scarcity and network effects remain intact, suggesting that any bounce could be sharp if macro conditions improve or if a major institutional inflow occurs.</p>\n<h2>10. SEC no‑action letter opens the door for WisdomTree’s tokenised ETF (The Block)</h2>\n<p>The Block’s coverage reiterates the significance of the SEC’s no‑action stance, highlighting that the regulator’s decision not to recommend charges against WisdomTree effectively validates the legal framework for tokenised fund shares. This parallel reporting underscores the market’s confidence that the SEC is moving toward a more permissive environment for crypto‑linked securities, potentially encouraging other asset managers to explore on‑chain offerings.</p>\n<h2>Market Outlook</h2>\n<p>Overall, the market is navigating a convergence of regulatory clarity, infrastructure realignment, and AI‑driven capital flows. The SEC’s approval for tokenised ETFs could accelerate the migration of traditional assets onto blockchain, boosting demand for custody, settlement, and compliance solutions. At the same time, tighter stablecoin reserve rules may improve the safety profile of fiat‑backed tokens but could also compress yield differentials, prompting investors to seek higher‑return alternatives such as decentralized finance (DeFi) protocols.</p>\n<p>On the macro side, Bitcoin’s price action remains tethered to inflation data and Fed policy expectations. Should producer‑price and CPI figures continue to signal persistent price pressures, a further dip toward the $42,000 support is plausible before any bullish reversal. Conversely, a surprise rate‑cut or a clear regulatory win (e.g., broader ETF tokenisation) could spark a short‑term rally.</p>\n<p>Infrastructure shifts—Google Cloud’s exit and Coinbase’s post‑quantum upgrade—highlight a bifurcation: legacy cloud providers are pulling back, while custodians are hardening security. Projects may need to diversify node providers and allocate budget for next‑gen cryptography, adding operational overhead but also fostering resilience.</p>\n<h2>Key Takeaways</h2>\n<ul><li>SEC’s no‑action letter for WisdomTree marks a watershed moment for on‑chain ETFs, likely spurring further tokenisation efforts across the asset management industry.</li><li>U.S. stablecoin reserve limits will push major issuers toward Treasury‑only collateral, enhancing regulatory compliance but potentially narrowing yield spreads.</li><li>Bitcoin’s slide to $44K underscores its vulnerability to macro‑economic data; the $42.5K‑$43K support zone is now a critical watchpoint.</li><li>AI‑related equity moves (Anthropic, Nvidia) are increasingly influencing crypto trading patterns, reflecting a broader risk‑on sentiment.</li><li>Infrastructure realignment—Google Cloud’s node service shutdown and Coinbase’s post‑quantum vault—signals a shift toward self‑hosted solutions and heightened security standards.</li><li>Saylor’s admission of over‑issuing STRC highlights governance challenges in crypto‑focused investment vehicles and may invite tighter oversight.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal — <em>Decrypt</em></li>\n<li>[2] The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain — <em>Decrypt</em></li>\n<li>[3] US stablecoin rules could push Circle and SoFi toward Treasurys — <em>Cointelegraph</em></li>\n<li>[4] Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying — <em>Decrypt</em></li>\n<li>[5] US producer prices fall less than expected as Bitcoin slides to $44K — <em>Cointelegraph</em></li>\n<li>[6] Google Cloud shuts down blockchain node services amid institutional push — <em>Cointelegraph</em></li>\n<li>[7] SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF — <em>The Block</em></li>\n<li>[8] ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt — <em>Decrypt</em></li>\n<li>[9] Bitcoin Is Now Down 64% From Its Peak: What Happens Next? — <em>Decrypt</em></li>\n<li>[10] Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’ — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "etf",
+        "stablecoins",
+        "regulation"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797362261/xeonbit24/posts/crypto-roundup-december-15-2026-at-0217-am-ict-ai-hype-etf-tokenisation-and-regu.png",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797362261/xeonbit24/posts/crypto-roundup-december-15-2026-at-0217-am-ict-ai-hype-etf-tokenisation-and-regu.png",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-15-2026-at-0217-am-ict-ai-hype-etf-tokenisation-and-regu",
+        "width": 1280,
+        "height": 720,
+        "format": "png",
+        "alt": "Crypto Roundup December 15, 2026 at 02:17 AM (ICT): AI hype, ETF tokenisation and regulatory pressure reshape the market"
+      },
+      "sourceUrl": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+      "sourceTitle": "Decrypt / Cointelegraph / The Block",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+          "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+          "source": "Decrypt"
+        },
+        {
+          "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+          "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+          "source": "Decrypt"
+        },
+        {
+          "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+          "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+          "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+          "source": "Decrypt"
+        },
+        {
+          "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+          "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Google Cloud shuts down blockchain node services amid institutional push",
+          "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+          "source": "The Block"
+        },
+        {
+          "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+          "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+          "url": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-12-15T19:17:42.055Z",
+      "slug": "crypto-roundup-december-15-2026-at-0217-am-ict-ai-hype-etf-tokenisation-and-regu"
+    },
+    {
       "id": "1797325245066",
       "title": "Crypto Roundup December 15, 2026 at 04:00 PM (ICT): Bitcoin slides, Ethereum security push, US regulatory heat",
       "summary": "Bitcoin slipped below $45,000 as equity markets sold off and tax‑loss harvesting intensified, while Vitalik Buterin’s call for a 160‑bit security baseline put Ethereum’s future on the cryptographic agenda. Meanwhile, U.S. regulators and state attorneys are clashing over prediction‑market rules, and a dormant BTC whale moved $186 million after six years.",
@@ -37291,16 +37371,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/markets/2026/11/13/bitcoin-heads-for-sixth-weekly-loss-as-anthropic-s-blockbuster-ipo-looms",
-    "https://www.theblock.co/newsletters/the-daily/2026-11-14-meta-prediction-market-app-doj-binance-hack-more-crypto-news-440304",
-    "https://www.coindesk.com/markets/2026/11/13/satoshi-era-wallet-served-in-a-usd260-billion-lawsuit-moves-75-btc-it-held-since-2011",
-    "https://www.coindesk.com/tech/2026/11/13/bitcoin-miners-pay-paraguay-usd350-million-a-year-but-ai-is-pushing-them-out",
-    "https://decrypt.co/383276/nvidia-arm-ceo-rene-haas-replace-jensen-huang",
-    "https://cointelegraph.com/news/openai-ai-payments-chatgpt-wallet-visa-mastercard-amex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/adam-back-simpler-security-blockstream-bitcoin-custody-system?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/383271/government-officials-banned-prediction-markets-house-oversight",
-    "https://cointelegraph.com/news/kraken-parent-payward-gains-market-share-slower-trading-earnings?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-13-meta-tests-prediction-market-app-using-cred-points-instead-cash-wsj-440215",
     "https://decrypt.co/383270/openai-anthropic-google-ai-giants-lawsuit-development-freeze",
     "https://www.coindesk.com/markets/2026/11/14/bitcoin-drifts-back-to-usd65-000-deep-value-zone-says-analyst",
     "https://www.coindesk.com/business/2026/11/14/ethereum-scaling-project-megaeth-slashes-staff-by-20-as-it-pursues-ai-business",
@@ -37790,10 +37860,19 @@
     "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
     "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto"
+    "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+    "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+    "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+    "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+    "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+    "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+    "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+    "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/377489/tiktok-bytedance-loan-ai|https://decrypt.co/377486/g7-warns-quantum-threat-crypto-fixes|https://decrypt.co/377483/polymarket-crypto-perpetual-futures",
     "https://www.theblock.co/news/deals/2026-09-05-lebron-james-teases-polymarket-partnership-in-new-social-media-video-413608|https://decrypt.co/377491/ai-solved-350-year-old-math-problem|https://www.coindesk.com/business/2026/09/02/british-investor-thought-he-lost-usd2-000-in-bitcoin-in-2012-he-just-recovered-usd4-5-million",
     "https://www.theblock.co/news/defi/2026-09-05-ubs-jane-street-among-firms-with-combined-75-million-in-hyperliquid-etf-holdings-bloomberg-413616|https://www.coindesk.com/markets/2026/09/05/why-crypto-experts-say-buying-and-holding-bitcoin-easily-beats-trying-to-time-the-market|https://decrypt.co/377510/ancient-bitcoin-wallet-3-million-wakes-up",
     "https://www.coindesk.com/business/2026/09/06/better-and-coinbase-s-bitcoin-backed-mortgages-can-reuse-borrowers-collateral|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/satoshi-era-bitcoin-wakes-16-years-600-btc-moves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -37992,6 +38071,7 @@
     "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings|https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
-    "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411|https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403"
+    "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411|https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+    "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal|https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain|https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
