@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797398352829",
+      "title": "Crypto Roundup December 16, 2026 at 12:19 PM (ICT): Quantum‑risk, legal crackdowns and a surprise Bitcoin move",
+      "summary": "A quantum‑related sell‑off rattled Bitcoin and liquid funds, while US courts and regulators tightened pressure on Tornado Cash and prediction‑market platforms. Meanwhile, a dormant Bitcoin stash resurfaced, and crypto insurers are eye‑ing post‑quantum safeguards.",
+      "content": "<p>The crypto landscape on December 16, 2026 was dominated by two intersecting narratives: the looming threat of quantum computing and a wave of regulatory enforcement. A three‑day Bitcoin plunge of nearly 30 % sparked panic among liquid fund managers, while courts in the United States moved closer to a verdict on Tornado Cash co‑founder Roman Storm. At the same time, early Bitcoin holdings that have sat untouched for 15 years finally moved, hinting at a possible shift in risk appetite. Across the ecosystem, insurers, developers, and exchanges are scrambling to adapt to post‑quantum realities, and a surprising cultural moment—streamer xQc’s AI‑rage coding—underscored how quickly crypto‑adjacent tech can become mainstream fodder.</p>\n<h2>1. The quantum sell‑off and what’s next for crypto liquid funds</h2>\n<p>The Block’s newsletter highlighted a dramatic 30 % drop in Bitcoin over three days, triggered by fears that quantum computers could soon break current elliptic‑curve signatures. Liquid fund managers reported heavy redemptions and a pivot toward cash‑equivalent assets, while still keeping a modest exposure to Bitcoin as a hedge against a potential “quantum reset.” The consensus is cautious optimism: the market expects a short‑term correction, but most funds are preparing contingency plans, such as allocating capital to post‑quantum‑ready assets and diversifying into non‑crypto liquid alternatives.</p>\n<h2>2. Bitcoin dormant for 15 years moves at record pace</h2>\n<p>Galaxy Digital disclosed that a wallet holding roughly 23,100 BTC—coins that have not moved since 2009—was transferred to an exchange for the first time. The move set a record for the fastest velocity of such an old stash, suggesting that early adopters are finally liquidating or re‑balancing their holdings. Analysts interpret this as a sign that long‑term holders are responding to heightened market risk, possibly to protect assets from future cryptographic attacks or to capitalize on the current price volatility.</p>\n<h2>3. US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal</h2>\n<p>The Block reported that a federal judge will hear oral arguments on January 8 regarding Roman Storm’s request to overturn his conviction for operating an unlicensed money‑transmitting business. The case remains a bellwether for how U.S. law will treat decentralized mixers and other privacy‑enhancing tools. A favorable ruling for Storm could soften the regulatory climate for DeFi anonymity services, while an adverse decision would likely tighten enforcement and increase compliance costs for similar projects.</p>\n<h2>4. Rushing to quantum‑safe wallets isn’t worth the risk, Ethereum dev says</h2>\n<p>Cointelegraph quoted an Ethereum core developer warning that premature migration to post‑quantum wallets could lock users out of their accounts. The developer emphasized that most quantum‑resistant cryptography is still experimental, and that wallet providers should prioritize thorough testing and user‑education over a rushed rollout. This perspective aligns with the broader industry view that a measured transition—rather than a panic‑driven scramble—is the safest path forward.</p>\n<h2>5. Crypto insurers could scrutinize post‑quantum plans at next renewals</h2>\n<p>Relm’s CEO, speaking to Cointelegraph, suggested that insurers will soon demand concrete post‑quantum strategies before renewing coverage for crypto firms. The “invisible hand of progress” will push companies to demonstrate robust risk‑mitigation plans, including hardware security module upgrades and diversified key‑management practices. Insurers are expected to raise premiums for entities lacking clear quantum‑resilience roadmaps, creating a financial incentive for early adoption of quantum‑safe protocols.</p>\n<h2>6. Ava Labs CEO denies promoting prediction markets amid Turkey probe</h2>\n<p>Cointelegraph covered a denial from Ava Labs’ founder, who refuted allegations that his X (Twitter) account was used to steer Turkish users toward illicit prediction‑market platforms. The Turkish investigation reflects broader concerns about the use of social media to facilitate gambling‑style crypto products, which many regulators classify as unlicensed financial services. Ava Labs’ response underscores the delicate balance between community engagement and regulatory compliance for blockchain projects operating in high‑risk jurisdictions.</p>\n<h2>7. Kalshi settles Michigan contempt motion as sports betting lawsuit continues</h2>\n<p>The Block detailed a $150,000 settlement by Kalshi, a regulated prediction‑market exchange, to resolve a contempt motion filed by the state of Michigan. The settlement does not admit wrongdoing but acknowledges the need to comply with a preliminary injunction that barred certain betting activities. The case highlights the growing scrutiny of prediction markets in the United States and the importance of clear licensing frameworks for platforms that blend finance and gaming.</p>\n<h2>8. DOJ charges alleged facilitator of multimillion‑dollar crypto scam center in Myanmar</h2>\n<p>The Block reported that the U.S. Department of Justice has charged a Myanmar‑based facilitator accused of running a multimillion‑dollar crypto‑scam operation. The indictment also sanctions Laos Mobile for providing internet services to the scam center. This action signals a renewed focus on cross‑border cyber‑crime networks that exploit crypto’s pseudo‑anonymous nature, and it may lead to tighter sanctions on service providers that enable illicit activity.</p>\n<h2>9. xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead</h2>\n<p>Decrypt chronicled a viral livestream where popular streamer xQc attempted to build a Roblox game by shouting at AI agents, threatening to fire them, and throwing money at the system. The chaotic session illustrated the limits of current prompt‑engineering techniques and suggested that, for many creative tasks, human intuition still outperforms AI when the prompts become overly aggressive. While not directly crypto‑related, the episode reflects the broader hype‑cycle surrounding AI tools that many crypto projects are now integrating.</p>\n<h2>10. Here’s what happened in crypto today</h2>\n<p>Cointelegraph’s daily roundup summarized the day’s headline‑making events, from Bitcoin’s price swing to regulatory updates in the U.S. and Europe. The piece serves as a reminder that the market’s narrative is being shaped simultaneously by technical risk (quantum), legal risk (court rulings, DOJ actions), and cultural moments (xQc’s AI experiment). Readers are encouraged to track these threads to gauge short‑term sentiment and long‑term structural shifts.</p>\n<h2>Market Outlook</h2>\n<p>Looking ahead, the market is likely to experience a short‑term “quantum‑fear” correction, with Bitcoin and major altcoins testing support levels around $30,000 and $1,800 respectively. Liquid funds are expected to keep a defensive posture, favoring cash and stablecoins while monitoring quantum‑readiness milestones from major protocols. Regulatory pressure will remain high, especially in the U.S., where the Tornado Cash ruling and the Kalshi case could set precedents for DeFi compliance. Meanwhile, the movement of dormant Bitcoin may inject fresh liquidity, potentially softening the sell‑off if large holders decide to diversify rather than hoard.</p>\n<h2>Key Takeaways</h2>\n<p>• Quantum‑computing risk is now a mainstream market factor, influencing insurance, wallet design, and fund allocation.<br>\n• Legal actions against Tornado Cash and prediction‑market platforms signal tighter enforcement of anti‑money‑laundering rules.<br>\n• Early Bitcoin holders are beginning to move, suggesting a re‑evaluation of long‑term risk exposure.<br>\n• Insurers will likely demand documented quantum‑resilience plans before renewing coverage.<br>\n• Cultural moments like xQc’s AI experiment highlight the rapid diffusion of emerging tech into the crypto community, even if the hype outpaces practical utility.</p>\n<h2>Sources</h2>\n<ol>\n<li>[1] Crypto insurers could scrutinize post-quantum plans at next renewals — <em>Cointelegraph</em></li>\n<li>[2] US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal — <em>The Block</em></li>\n<li>[3] Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues — <em>The Block</em></li>\n<li>[4] Ava Labs CEO denies promoting prediction markets amid Turkey probe — <em>Cointelegraph</em></li>\n<li>[5] Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says — <em>Cointelegraph</em></li>\n<li>[6] The quantum sell-off and what’s next for crypto liquid funds — <em>The Block</em></li>\n<li>[7] xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead — <em>Decrypt</em></li>\n<li>[8] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[9] Bitcoin dormant for 15 years moves at record pace: Galaxy — <em>Cointelegraph</em></li>\n<li>[10] DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "quantum",
+        "regulation",
+        "defi",
+        "market"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797398352/xeonbit24/posts/crypto-roundup-december-16-2026-at-1219-pm-ict-quantumrisk-legal-crackdowns-and-.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797398352/xeonbit24/posts/crypto-roundup-december-16-2026-at-1219-pm-ict-quantumrisk-legal-crackdowns-and-.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-16-2026-at-1219-pm-ict-quantumrisk-legal-crackdowns-and-",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 16, 2026 at 12:19 PM (ICT): Quantum‑risk, legal crackdowns and a surprise Bitcoin move"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+          "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+          "source": "The Block"
+        },
+        {
+          "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+          "source": "The Block"
+        },
+        {
+          "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+          "url": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+          "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "The quantum sell-off and what’s next for crypto liquid funds",
+          "url": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
+          "source": "The Block"
+        },
+        {
+          "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+          "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+          "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-12-16T05:19:12.829Z",
+      "slug": "crypto-roundup-december-16-2026-at-1219-pm-ict-quantumrisk-legal-crackdowns-and-"
+    },
+    {
       "id": "1797362262055",
       "title": "Crypto Roundup December 15, 2026 at 02:17 AM (ICT): AI hype, ETF tokenisation and regulatory pressure reshape the market",
       "summary": "The SEC’s green‑light for WisdomTree’s on‑chain ETF and new U.S. stablecoin reserve rules dominate today’s headlines, while AI‑driven stock moves and infrastructure shifts add fresh volatility. Bitcoin’s slide toward a key support level underscores the market’s sensitivity to macro‑data and regulatory signals.",
@@ -37371,15 +37452,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/383270/openai-anthropic-google-ai-giants-lawsuit-development-freeze",
-    "https://www.coindesk.com/markets/2026/11/14/bitcoin-drifts-back-to-usd65-000-deep-value-zone-says-analyst",
-    "https://www.coindesk.com/business/2026/11/14/ethereum-scaling-project-megaeth-slashes-staff-by-20-as-it-pursues-ai-business",
-    "https://decrypt.co/resources/what-is-canton-network-the-privacy-blockchain-built-for-wall-street",
-    "https://www.coindesk.com/business/2026/11/14/kazakhstan-plans-tokenized-government-bonds-in-first-quarter-after-usd22-million-note-sale",
-    "https://www.coindesk.com/policy/2026/11/14/uk-singapore-and-thailand-central-banks-test-cross-border-fx-settlement-as-stablecoins-gain-ground",
-    "https://decrypt.co/383278/openai-chatgpt-wallet-ai-agents-shop-without-crypto",
-    "https://www.coindesk.com/policy/2026/11/13/britain-could-turn-wasted-scottish-wind-power-into-bitcoin-to-cut-its-usd1-3-billion-grid-bill",
-    "https://www.coindesk.com/markets/2026/11/14/a-behind-the-scenes-force-may-amplify-bitcoin-and-ether-price-volatility",
     "https://www.coindesk.com/markets/2026/11/15/xrp-crashes-to-its-lowest-since-november-2024-as-money-leaves-crypto",
     "https://www.theblock.co/news/defi/2026-11-14-kava-lend-loses-roughly-3-8-million-to-hack-sending-kava-token-down-nearly-40-440350",
     "https://www.theblock.co/news/regulation/2026-11-14-louisiana-ag-calls-cftc-chair-an-obsequious-standard-bearer-for-prediction-markets-following-agency-lawsuit-440342",
@@ -37870,10 +37942,18 @@
     "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
     "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
     "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
-    "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628"
+    "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
+    "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+    "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+    "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
+    "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+    "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701"
   ],
   "publishedBatchKeys": [
-    "https://www.theblock.co/news/deals/2026-09-05-lebron-james-teases-polymarket-partnership-in-new-social-media-video-413608|https://decrypt.co/377491/ai-solved-350-year-old-math-problem|https://www.coindesk.com/business/2026/09/02/british-investor-thought-he-lost-usd2-000-in-bitcoin-in-2012-he-just-recovered-usd4-5-million",
     "https://www.theblock.co/news/defi/2026-09-05-ubs-jane-street-among-firms-with-combined-75-million-in-hyperliquid-etf-holdings-bloomberg-413616|https://www.coindesk.com/markets/2026/09/05/why-crypto-experts-say-buying-and-holding-bitcoin-easily-beats-trying-to-time-the-market|https://decrypt.co/377510/ancient-bitcoin-wallet-3-million-wakes-up",
     "https://www.coindesk.com/business/2026/09/06/better-and-coinbase-s-bitcoin-backed-mortgages-can-reuse-borrowers-collateral|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/satoshi-era-bitcoin-wakes-16-years-600-btc-moves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/09/07/bitcoin-network-used-by-exchanges-hit-by-usd320-million-exploit-hackers-claim-they-re-the-good-guys|https://www.theblock.co/news/web3/2026-09-06-harmony-sunset-network-413635|https://www.theblock.co/news/markets/2026-09-06-bitcoin-etfs-987-million-weekly-inflow-413639",
@@ -38072,6 +38152,7 @@
     "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings|https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
     "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411|https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
-    "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal|https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain|https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal|https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain|https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725|https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716"
   ]
 }
