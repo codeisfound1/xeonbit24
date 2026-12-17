@@ -1,6 +1,86 @@
 {
   "posts": [
     {
+      "id": "1797485472371",
+      "title": "Crypto Roundup December 17, 2026 at 12:31 PM (ICT): Regulation, DeFi Clarity, and AI‑Driven Shifts",
+      "summary": "Regulatory scrutiny intensifies as Nebraska sues Crypto.com and DeFi lending gains clearer guidance, while AI breakthroughs spark fresh debate over Bitcoin’s cryptography and mining economics. The market reacts with cautious optimism, balancing new opportunities against emerging risks.",
+      "content": "<p>December 17, 2026 was a busy day for the crypto ecosystem. From a state‑level lawsuit targeting a major exchange to the SEC’s nuanced stance on DeFi lending, and from AI models that claim to read lips to miners securing multi‑billion‑dollar AI contracts, the headlines illustrate a market at the intersection of regulation, technology, and traditional finance. Below we break down each story, assess its immediate impact, and weave the broader narrative that is shaping the next quarter of crypto activity.</p>\n<h2>1. Nebraska sues Crypto.com and Underdog prediction markets over sports contracts</h2>\n<p>The state of Nebraska filed a lawsuit against Crypto.com’s OG.com platform and the Underdog prediction‑market operator, alleging that both facilitate illegal online sports betting. The complaint seeks injunctions to halt the offering of “sports contracts” that the state classifies as gambling under Nebraska law. While the case is state‑specific, it underscores a growing trend of U.S. regulators treating crypto‑based betting and prediction markets as gambling rather than purely financial services. For Crypto.com, the legal exposure could translate into tighter compliance requirements, potential fines, and a need to re‑engineer product offerings for U.S. users. Underdog, still in its early growth phase, may face heightened scrutiny that could slow its expansion or force a pivot toward regulated jurisdictions.</p>\n<h2>2. SEC staff says certain DeFi lending activities don’t require registration</h2>\n<p>Cointelegraph reports that SEC staff clarified that many DeFi lending protocols—particularly those that merely facilitate peer‑to‑peer loans without issuing securities‑like tokens—are exempt from registration. The guidance covers roughly $37 billion in total value locked (TVL), with Aave and Morpho accounting for more than half of that amount. This marks a significant softening of the regulator’s stance, offering a clearer path for DeFi platforms to operate without the heavy compliance burden of a securities offering. However, the exemption is limited to activities that do not involve profit‑sharing tokens or other features that could be deemed investment contracts. The clarification is likely to boost confidence among institutional investors who have been wary of regulatory uncertainty.</p>\n<h2>3. SEC clarifies certain lending pools fall outside securities registration requirements</h2>\n<p>In a complementary move, The Block notes that the SEC issued a formal statement confirming that specific crypto lending pools—especially those that simply pool capital for interest‑bearing loans—are not securities. This clarification arrives as the industry debates how to regulate vaults and yield‑optimisation products. By drawing a line around pure‑lending mechanisms, the SEC is effectively acknowledging the functional differences between traditional securities and algorithmic lending contracts. The statement may accelerate the rollout of new lending products, but it also signals that any hybrid structures (e.g., tokenised yield shares) will still be subject to securities law.</p>\n<h2>4. Robinhood joins crypto firms seeking US national bank charters</h2>\n<p>Robinhood’s decision to pursue a national trust bank charter, following OKX and MoonPay, reflects a strategic shift toward integrating crypto services within a fully regulated banking framework. A national charter would grant the firm access to the Federal Reserve’s payment rails, allowing it to offer interest‑bearing crypto deposits, custodial services, and potentially even crypto‑backed loans under a single regulatory umbrella. This move could set a precedent for other exchanges, encouraging a wave of charter applications that blur the line between traditional banking and crypto finance.</p>\n<h2>5. Bitcoin holders are reducing their quantum exposure</h2>\n<p>The Block’s daily newsletter highlighted that Bitcoin’s “quantum‑exposed” supply fell by 919,000 BTC, according to CryptoQuant data. In practice, this means that a sizable portion of Bitcoin’s unspent transaction outputs (UTXOs) have been moved to addresses using post‑quantum‑resistant address formats or have been consolidated into wallets that employ multi‑signature schemes. While the quantum threat remains largely theoretical, the proactive migration suggests that the community is taking the risk seriously, especially after AI research hinted at potential, albeit impractical, attacks on Bitcoin’s elliptic‑curve cryptography.</p>\n<h2>6. Chinese researcher uses OpenAI to attack Bitcoin's cryptography—Should holders be worried?</h2>\n<p>Decrypt reported that a Tsinghua University researcher leveraged OpenAI’s GPT‑6.3 Astra model to devise a novel method for attacking the mathematics behind Bitcoin’s ECDSA signatures. The technique, however, is slower than existing attacks and still requires computational resources far beyond current capabilities. The broader implication is that AI can accelerate cryptographic research, both for defensive and offensive purposes. For most Bitcoin holders, the immediate risk remains low, but the episode reinforces the importance of monitoring AI‑driven cryptanalysis and preparing for future post‑quantum upgrades.</p>\n<h2>7. Here’s what happened in crypto today</h2>\n<p>Cointelegraph’s daily roundup recapped the day’s price action, regulatory moves, and notable on‑chain metrics. Bitcoin hovered around $68,200, edging slightly higher on news of reduced quantum exposure, while Ethereum traded near $2,850, buoyed by optimism around DeFi regulatory clarity. The article also noted a modest inflow into crypto‑linked ETFs, suggesting that institutional appetite is holding steady despite the regulatory headlines.</p>\n<h2>8. Bitcoin mining could make a comeback as AI economics shift: Schwab strategist</h2>\n<p>A Schwab strategist interviewed by Cointelegraph argued that Bitcoin miners are repositioning themselves as providers of AI‑related compute power. The sector has secured roughly $150 billion in AI contracts, leveraging existing mining infrastructure to offer cheap, high‑throughput GPU services. However, competition from dedicated AI cloud providers could compress margins, prompting miners to diversify revenue streams. The analyst sees a potential resurgence in mining profitability if AI contracts remain stable and if miners can negotiate favorable power‑cost agreements.</p>\n<h2>9. Commodity markets split on 24/7 trading as crypto platforms gain ground</h2>\n<p>Cointelegraph highlighted a debate within traditional commodity exchanges over adopting round‑the‑clock trading models similar to crypto platforms. While some firms warn that 24/7 oil futures could increase volatility and operational risk, others point to the $4.15 billion monthly volume generated on Hyperliquid’s crude‑oil contracts as evidence of market appetite. The split reflects a broader convergence where crypto‑native exchanges are encroaching on legacy markets, prompting regulators to reconsider existing trading hour restrictions.</p>\n<h2>10. From Reading Lips to Guessing PINs: GPT‑6.3 Astra Is Getting Creepy</h2>\n<p>Decrypt’s feature on OpenAI’s GPT‑6.3 Astra demonstrated the model’s ability to infer spoken information from video feeds, effectively “reading lips” and guessing PINs entered on keyboards. While the experiments were controlled and highlighted the model’s limitations, they raise privacy concerns that could spill over into the crypto space, especially for wallet applications that rely on visual authentication. Developers may need to adopt more robust, non‑visual security layers to mitigate AI‑driven side‑channel attacks.</p>\n<h2>Market Outlook</h2>\n<p>The confluence of regulatory clarification (SEC DeFi guidance, national bank charter pursuits) and emerging AI capabilities creates a mixed‑signal environment. On the upside, clearer rules for DeFi lending and the prospect of fully chartered crypto banks could unlock $10‑$15 billion of new institutional capital over the next 12 months. On the downside, legal actions like Nebraska’s lawsuit and privacy‑focused AI breakthroughs introduce fresh risk vectors that could prompt tighter compliance measures and heightened user vigilance.</p>\n<p>From a price perspective, Bitcoin’s modest rally around $68k appears supported by reduced quantum exposure and the perception that the network remains resilient to near‑term threats. Ethereum’s price stability benefits from DeFi’s regulatory tailwinds, while altcoins tied to AI compute (e.g., mining‑related tokens) may experience renewed interest if AI contract pipelines stay robust.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Regulators are drawing clearer lines: DeFi lending that does not involve securities‑like tokens is gaining exemption, but hybrid products remain under scrutiny.</li><li>Traditional finance is converging with crypto: Robinhood’s charter pursuit signals a push toward fully regulated crypto‑bank hybrids.</li><li>AI is a double‑edged sword: While it fuels new revenue streams for miners, it also accelerates cryptographic research and privacy threats.</li><li>Quantum‑risk mitigation is becoming mainstream, with nearly a million BTC moving to more secure address formats.</li><li>Commodity markets are watching crypto’s 24/7 model, hinting at possible cross‑industry adoption that could reshape trading dynamics.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Nebraska sues Crypto.com and Underdog prediction markets over sports contracts — <em>The Block</em></li>\n<li>[2] BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more — <em>The Block</em></li>\n<li>[3] SEC staff says certain DeFi lending activities don’t require registration — <em>Cointelegraph</em></li>\n<li>[4] Robinhood joins crypto firms seeking US national bank charters — <em>Cointelegraph</em></li>\n<li>[5] SEC clarifies certain lending pools fall outside securities registration requirements — <em>The Block</em></li>\n<li>[6] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[7] From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy — <em>Decrypt</em></li>\n<li>[8] Bitcoin mining could make a comeback as AI economics shift: Schwab strategist — <em>Cointelegraph</em></li>\n<li>[9] Commodity markets split on 24/7 trading as crypto platforms gain ground — <em>Cointelegraph</em></li>\n<li>[10] Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried? — <em>Decrypt</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "defi",
+        "regulation",
+        "ai",
+        "market"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797485471/xeonbit24/posts/crypto-roundup-december-17-2026-at-1231-pm-ict-regulation-defi-clarity-and-aidri.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797485471/xeonbit24/posts/crypto-roundup-december-17-2026-at-1231-pm-ict-regulation-defi-clarity-and-aidri.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-17-2026-at-1231-pm-ict-regulation-defi-clarity-and-aidri",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 17, 2026 at 12:31 PM (ICT): Regulation, DeFi Clarity, and AI‑Driven Shifts"
+      },
+      "sourceUrl": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+      "sourceTitle": "The Block / Cointelegraph / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+          "url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+          "source": "The Block"
+        },
+        {
+          "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+          "source": "The Block"
+        },
+        {
+          "title": "SEC staff says certain DeFi lending activities don’t require registration",
+          "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Robinhood joins crypto firms seeking US national bank charters",
+          "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+          "source": "The Block"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+          "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+          "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+          "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+          "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+          "source": "Decrypt"
+        }
+      ],
+      "publishedAt": "2026-12-17T05:31:12.371Z",
+      "slug": "crypto-roundup-december-17-2026-at-1231-pm-ict-regulation-defi-clarity-and-aidri"
+    },
+    {
       "id": "1797453002647",
       "title": "Crypto Roundup December 16, 2026 at 03:29 AM (ICT): Recovery efforts, regulatory moves and a dip‑buying rally reshape the market",
       "summary": "Recovery drives from the Drift Foundation, Robinhood’s push for a federal custody charter and ARK’s fresh $16 M dip‑buy in Coinbase and Circle dominate today’s headlines, while quantum‑risk data and Dutch tax reforms add nuance to the broader market narrative.",
@@ -37613,15 +37693,6 @@
     }
   ],
   "publishedUrls": [
-    "https://cointelegraph.com/news/jensen-huang-weighs-nvidia-comeback-days-after-shock-exit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/magazine/us-sellers-drive-bitcoin-crash-jensen-plots-comeback-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-15-cz-denies-binance-sold-crypto-as-bitcoin-bounces-from-four-month-low-near-62000-440807",
-    "https://www.theblock.co/news/defi/2026-11-15-traders-claim-6-million-profit-by-spotting-bitgos-public-pull-request-and-frontrunning-memecoin-listing-440363",
-    "https://www.coindesk.com/policy/2026/11/15/did-prediction-markets-call-the-u-s-midterm-election-state-of-crypto",
-    "https://decrypt.co/383392/hackers-redirected-bitcoin-miner-rewards-ai-attack-luxor",
-    "https://cointelegraph.com/markets/bitmine-nears-5-eth-supply-treasuries-report-buys-amid-market-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/regulation/2026-11-16-democratic-senators-warn-secs-tokenized-stock-exemption-illicit-finance-gaps-441432",
-    "https://decrypt.co/383364/tom-lee-blames-nvidia-anthropic-ipo-ethereum-plunge-bitmine-buys",
     "https://www.coindesk.com/markets/2026/11/16/bitcoin-risks-falling-below-usd60-000-as-nvidia-earnings-threaten-to-deepen-crypto-sell-off",
     "https://www.theblock.co/news/regulation/2026-11-16-peraire-bueno-brothers-acquitted-ethereum-mev-wire-fraud-441425",
     "https://www.theblock.co/news/markets/2026-11-16-bitwise-solana-price-prediction-1100-2031-441407",
@@ -38112,10 +38183,18 @@
     "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
     "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-    "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785"
+    "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
+    "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+    "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+    "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+    "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+    "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/markets/2026/09/07/bitcoin-network-used-by-exchanges-hit-by-usd320-million-exploit-hackers-claim-they-re-the-good-guys|https://www.theblock.co/news/web3/2026-09-06-harmony-sunset-network-413635|https://www.theblock.co/news/markets/2026-09-06-bitcoin-etfs-987-million-weekly-inflow-413639",
     "https://decrypt.co/377581/hunter-biden-laptop-meme-coin-airdrop-trump|https://decrypt.co/377579/harmony-ai-threats-blockchain-shutdown|https://cointelegraph.com/markets/bitcoin-chips-away-at-weekend-upside-as-80k-hangs-in-the-balance?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/liquid-white-hats-return-270m-bitcoin-network-restart?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/markets/2026/09/08/metaplanet-ceo-breaks-silence-but-shareholders-say-the-hard-questions-remain-unanswered|https://decrypt.co/377637/lg-tv-might-be-listening-even-when-off",
     "https://decrypt.co/377675/us-police-fear-meta-glasses-are-watching-them-back-report|https://decrypt.co/377676/robinhood-equity-crypto-com-prediction-markets|https://www.theblock.co/news/markets/2026-09-08-strive-adds-1375-bitcoin-sata-approaches-billion-dollar-milestone-413800",
@@ -38314,6 +38393,7 @@
     "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal|https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain|https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725|https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
     "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755|https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers|https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+    "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers|https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+    "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872|https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864|https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
