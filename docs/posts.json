@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797569805478",
+      "title": "Crypto Roundup December 18, 2026 at 11:56 AM (ICT): Quantum Upgrades, AML Penalties, and Market Shifts",
+      "summary": "Bitcoin and Ethereum grapple with quantum‑resistance roadmaps while major players face regulatory heat, from Block’s $964 M AML fine to Ledger’s data breach. Meanwhile, Coinbase expands retail futures in Australia and a new quantum security consortium signals industry‑wide collaboration.",
+      "content": "<p>December 18, 2026 marks a pivotal day for the crypto ecosystem. Two of the world’s biggest blockchains are revisiting their quantum‑resistance strategies, regulators are tightening the screws on AML compliance, and the market is feeling the ripple effects of high‑profile security incidents and competitive pressures from AI‑driven finance. Below we break down the ten most consequential stories, explain the technical and regulatory nuances, and assess what they mean for investors and users alike.</p>\n<h2>1. Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback</h2>\n<p>The Bitcoin Core team released a revised version of the long‑awaited Waystone upgrade, stripping out the controversial “Tripwire” feature that would have automatically disabled non‑quantum‑resistant signatures. Community feedback highlighted concerns about centralization risk and potential network disruption. The new proposal focuses on a phased rollout of post‑quantum cryptographic algorithms, giving miners and wallet providers a longer migration window. While the upgrade is still in the BIP‑stage, the move signals Bitcoin’s commitment to future‑proofing against quantum attacks without sacrificing network stability.</p>\n<h2>2. Crypto firms make case for flexibility in Ethereum’s quantum upgrade</h2>\n<p>Ethereum’s roadmap now includes a flexible quantum‑resistant signature suite, but industry players warn that a one‑size‑fits‑all approach could clash with global compliance regimes. Firms argue that allowing multiple signature schemes (e.g., lattice‑based, hash‑based) will let exchanges and DeFi protocols meet jurisdiction‑specific KYC/AML rules while controlling gas costs. The debate underscores a broader tension: balancing cutting‑edge security with the economic realities of a network that processes over 150,000 transactions per second on its roll‑up layers.</p>\n<h2>3. ‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus</h2>\n<p>Coinbase is pivoting toward “agentic finance,” a term coined by CEO Brian Armstrong to describe AI‑driven personal finance assistants embedded directly in the trading app. Early pilots let users create custom agents that can execute trades, rebalance portfolios, and even negotiate loan terms on their behalf. The rollout aims to lock in retail users by offering a seamless, AI‑enhanced experience that rivals traditional fintech apps. If successful, Coinbase could set a new industry standard for on‑chain AI integration.</p>\n<h2>4. Coinbase joins OKX in offering retail perpetual futures in Australia</h2>\n<p>Australia’s regulatory environment is becoming increasingly friendly to crypto derivatives, and Coinbase’s entry marks the latest escalation in the “everything exchange” race. The new retail perpetual futures product mirrors OKX’s offering, giving Australian traders exposure to leveraged Bitcoin and Ethereum positions without needing a margin account. This move could boost Coinbase’s volume in the Asia‑Pacific region, but it also raises questions about consumer protection and the adequacy of existing margin‑call mechanisms.</p>\n<h2>5. Block agrees to $964M penalty over Cash App anti‑money‑laundering failures</h2>\n<p>In a landmark settlement, Block (parent of Cash App) will pay nearly $1 billion for willfully ignoring AML red flags tied to Bitcoin transactions. Prosecutors detailed how the platform facilitated illicit flows from ransomware, darknet markets, and even state‑sponsored actors. The fine, the largest ever levied on a U.S. crypto service, sends a clear message: regulators expect robust transaction monitoring, especially for high‑velocity, low‑value Bitcoin transfers that can be aggregated into large illicit sums.</p>\n<h2>6. Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor</h2>\n<p>Ledger suffered a second data breach, this time via its third‑party reviews provider Yotpo. The breach exposed purchase timestamps and serial numbers of hardware wallets, giving scammers a credible script to impersonate Ledger support. While private keys remained secure, the incident highlights the supply‑chain vulnerabilities that hardware manufacturers face. Ledger has pledged to overhaul its vendor vetting process and introduce end‑to‑end encryption for all customer‑facing data.</p>\n<h2>7. Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money‑Laundering Failures</h2>\n<p>Echoing the previous article, Decrypt’s coverage emphasizes the willful nature of Block’s AML negligence. Internal emails revealed that senior executives were aware of suspicious Bitcoin flows but chose to prioritize user growth over compliance. The settlement includes a mandatory compliance overhaul, third‑party monitoring, and a $200 M fund to support victims of crypto‑related fraud.</p>\n<h2>8. North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express</h2>\n<p>North Korean cyber units have stolen an unprecedented $8 billion in crypto this year, primarily targeting decentralized exchanges and privacy‑focused wallets. Simultaneously, analysts warn that upcoming AI IPOs (DeepSeek, OpenAI) could siphon venture capital away from crypto projects, compressing funding pipelines. The dual pressure of state‑sponsored theft and capital reallocation may force crypto firms to double down on security and diversify revenue streams.</p>\n<h2>9. Here’s what happened in crypto today</h2>\n<p>Cointelegraph’s daily digest highlighted three macro trends: (1) Bitcoin’s price steadied around $62,800 after a week of volatility, (2) Ethereum’s gas fees fell 12% following the recent L2 adoption surge, and (3) regulatory chatter in the EU around the MiCA framework intensified, especially regarding stablecoin reserves. The roundup serves as a barometer for short‑term market sentiment, showing modest optimism tempered by regulatory caution.</p>\n<h2>10. Base forms quantum security group with Coinbase, Ledger and Uniswap</h2>\n<p>Base, the Ethereum L2 built by Coinbase, announced a consortium of 33 members—including Ledger and Uniswap—to develop quantum‑resistant account standards. The group targets a Q1 2027 rollout, aiming to future‑proof L2 assets against quantum attacks. By pooling expertise across custodians, DEXs, and infrastructure providers, the initiative could set a de‑facto industry benchmark for post‑quantum security on Ethereum‑compatible chains.</p>\n<h2>Market Outlook</h2>\n<p>The convergence of quantum‑security initiatives, heightened regulatory enforcement, and AI‑driven product launches suggests a market in transition. Bitcoin’s price stability reflects confidence in its core network, yet the looming quantum threat keeps miners and developers alert. Ethereum’s flexible upgrade path may attract institutional players seeking compliance‑friendly solutions, while the surge in retail derivatives in Australia points to growing mainstream acceptance. However, the massive AML penalties and Ledger’s breach underscore that operational risk remains a top concern for investors. In the short term, we expect modest upside for Bitcoin and Ethereum, a slight dip in risk‑off altcoins, and increased capital flow toward projects that can demonstrably meet both security and regulatory standards.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Quantum‑resistance is moving from theory to implementation on both Bitcoin and Ethereum, with collaborative groups forming to share research.</li><li>Regulators are no longer tolerating lax AML controls; $964 M in fines signals a new enforcement era.</li><li>Security supply‑chain risks persist, as shown by Ledger’s data exposure, prompting tighter vendor oversight.</li><li>AI and “agentic finance” are emerging as competitive differentiators for exchanges like Coinbase.</li><li>Geographic expansion of retail futures (Australia) and cross‑border collaborations suggest continued global market integration.</li><li>State‑sponsored hacking and shifting VC focus toward AI could pressure crypto funding, making robust security a critical moat.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback — <em>The Block</em></li>\n<li>[2] Crypto firms make case for flexibility in Ethereum’s quantum upgrade — <em>Cointelegraph</em></li>\n<li>[3] ‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus — <em>The Block</em></li>\n<li>[4] Coinbase joins OKX in offering retail perpetual futures in Australia — <em>Cointelegraph</em></li>\n<li>[5] Block agrees to $964M penalty over Cash App anti-money laundering failures — <em>Cointelegraph</em></li>\n<li>[6] Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor — <em>Decrypt</em></li>\n<li>[7] Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures — <em>Decrypt</em></li>\n<li>[8] North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express — <em>Cointelegraph</em></li>\n<li>[9] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[10] Base forms quantum security group with Coinbase, Ledger and Uniswap — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "regulation",
+        "security",
+        "market",
+        "ai"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797569804/xeonbit24/posts/crypto-roundup-december-18-2026-at-1156-am-ict-quantum-upgrades-aml-penalties-an.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797569804/xeonbit24/posts/crypto-roundup-december-18-2026-at-1156-am-ict-quantum-upgrades-aml-penalties-an.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-18-2026-at-1156-am-ict-quantum-upgrades-aml-penalties-an",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 18, 2026 at 11:56 AM (ICT): Quantum Upgrades, AML Penalties, and Market Shifts"
+      },
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+      "sourceTitle": "The Block / Cointelegraph / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+          "source": "The Block"
+        },
+        {
+          "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+          "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+          "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+          "source": "The Block"
+        },
+        {
+          "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+          "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+          "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+          "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+          "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+          "source": "Decrypt"
+        },
+        {
+          "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+          "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+          "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-18T04:56:45.478Z",
+      "slug": "crypto-roundup-december-18-2026-at-1156-am-ict-quantum-upgrades-aml-penalties-an"
+    },
+    {
       "id": "1797528224215",
       "title": "Crypto Roundup December 17, 2026 at 12:23 AM (ICT): Bitcoin rebounds, Ethereum tops risk rating, and tokenization gains momentum",
       "summary": "Bitcoin surged past $45,000 amid massive liquidations while Ethereum earned the highest S&P Global blockchain risk score. Meanwhile, U.S. crypto lobbyists recalibrate their Washington strategy and Kraken’s parent pushes tokenized private‑equity offerings, signaling a shift toward institutional‑grade products.",
@@ -37773,15 +37854,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/markets/2026/11/17/wells-fargo-s-reported-blackrock-bitcoin-etf-holdings-double-to-usd2-35-billion",
-    "https://www.coindesk.com/markets/2026/11/17/ripple-backed-evernorth-has-written-down-its-pre-listing-xrp-holdings-by-60",
-    "https://cointelegraph.com/news/trezor-customer-data-exposed-in-3rd-partner-breach-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/hackers-inject-malware-into-178-major-websites?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/nvidia-shares-fall-4-as-board-reportedly-rules-out-huang-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/383463/cathie-wood-ark-sells-85-million-nvidia-buys-crypto-stocks",
-    "https://www.coindesk.com/markets/2026/11/17/coinbase-ceo-says-ai-agents-will-account-for-99-9-of-transactions-within-a-decade",
-    "https://www.theblock.co/news/ecosystems/2026-11-17-jito-lucas-bruder-crypto-builders-need-slow-down-fix-security-weaknesses-442850",
-    "https://decrypt.co/383462/ethereum-devs-scaling-upgrade-could-break-15000-apps",
     "https://www.coindesk.com/policy/2026/11/17/predictions-platform-kalshi-complies-with-order-to-halt-trump-mention-contracts",
     "https://decrypt.co/383454/jensen-huang-honored-return-nvidia-ceo-board-resistance",
     "https://www.theblock.co/news/business/2026-11-17-coinbase-borrow-new-york-morpho-442842",
@@ -38272,10 +38344,18 @@
     "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
     "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
     "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
-    "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937"
+    "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+    "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+    "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+    "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+    "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+    "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://cointelegraph.com/news/liquid-white-hats-return-270m-bitcoin-network-restart?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/markets/2026/09/08/metaplanet-ceo-breaks-silence-but-shareholders-say-the-hard-questions-remain-unanswered|https://decrypt.co/377637/lg-tv-might-be-listening-even-when-off",
     "https://decrypt.co/377675/us-police-fear-meta-glasses-are-watching-them-back-report|https://decrypt.co/377676/robinhood-equity-crypto-com-prediction-markets|https://www.theblock.co/news/markets/2026-09-08-strive-adds-1375-bitcoin-sata-approaches-billion-dollar-milestone-413800",
     "https://cointelegraph.com/news/malone-lam-pleads-guilty-245m-crypto-theft-conspiracy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-09-09-first-staked-etf-tied-to-tron-hits-the-us-markets-wednesday-413935|https://www.theblock.co/news/defi/2026-09-08-hunter-biden-details-laptop-airdrop-413952",
     "https://www.coindesk.com/business/2026/09/09/consensys-to-split-metamask-into-its-own-firm-while-staying-silent-on-ipo|https://decrypt.co/377766/prediction-markets-abandon-cheap-oil-as-brent-passes-100|https://decrypt.co/377768/consensys-split-metamask-new-institutional-crypto-company",
@@ -38474,6 +38554,7 @@
     "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755|https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers|https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
     "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872|https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864|https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo|https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974"
+    "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo|https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+    "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053|https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043"
   ]
 }
