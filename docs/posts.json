@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797613206109",
+      "title": "Crypto Roundup December 18, 2026 at 11:59 PM (ICT): Post‑Quantum Shifts, Bitcoin Resilience, and Regulatory Moves",
+      "summary": "Ethereum and Bittensor race to embed post‑quantum signatures, Bitcoin steadies around the $40K zone, and major players like Bitget and Standard Chartered signal bullish sentiment despite a broader market pullback.",
+      "content": "<p>December 18, 2026 was a busy day for the crypto ecosystem. From technical upgrades aimed at future‑proofing blockchains to regulatory wins in the Middle East, the headlines illustrate a market that is both cautious and opportunistic. While Bitcoin hovers near a critical $40,000 support level, developers on Ethereum and Bittensor are sprinting toward post‑quantum security, and institutional investors continue to back layer‑2 solutions like Arbitrum. Below we break down the ten most relevant stories, rank them by impact, and synthesize what they mean for the market’s short‑ and medium‑term trajectory.</p>\n<h2>1. Ethereum developers dump 20 Hegotá proposals to prioritize post‑quantum security</h2>\n<p>The Ethereum core team announced the removal of 20 low‑priority Hegotá improvement proposals, redirecting resources toward a post‑quantum migration roadmap. This move underscores growing concern that quantum computers could eventually break the elliptic‑curve signatures that secure most blockchain transactions. By consolidating effort now, Ethereum aims to integrate quantum‑resistant algorithms (such as lattice‑based signatures) before a formal upgrade, likely in the next major hard fork. The decision also signals to investors that the network is proactive about long‑term security, a factor that could bolster confidence amid rising institutional interest.</p>\n<h2>2. Bittensor moves validators to post‑quantum signatures, can activate emergency switch in under five minutes</h2>\n<p>Following a similar security theme, Bittensor, the decentralized AI network, migrated its validator set to post‑quantum signatures and introduced an emergency switch that can be triggered in under five minutes. The rapid activation capability demonstrates a governance model that can respond swiftly to emerging threats. While Bittensor remains niche, its technical leadership may influence other AI‑focused blockchains to adopt comparable safeguards, creating a broader post‑quantum trend across the ecosystem.</p>\n<h2>3. Why Bitcoin's $40K Zone Is ‘A Level to Watch Rather Than a Line to Defend’</h2>\n<p>Glassnode’s on‑chain analysis shows large buyers accumulating just below Bitcoin’s recent lows, while the proportion of holders selling at a loss has dropped significantly compared to two weeks ago. Rather than a hard support line, the $40,000 region is now a “zone of interest” where market depth is building. If buying pressure sustains, a breakout above $42,000 could trigger algorithmic buying from funds that use $40K as a trigger point, potentially reigniting a modest rally.</p>\n<h2>4. Standard Chartered sticks with bullish Arbitrum outlook despite crypto sell‑off</h2>\n<p>Despite trimming its Bitcoin price forecasts, Standard Chartered’s Geoffrey Kendrick reaffirmed a bullish stance on Arbitrum, the leading Optimistic Rollup on Ethereum. The bank cites Arbitrum’s strong developer activity, growing TVL (total value locked), and upcoming upgrades that promise lower gas fees and enhanced composability. This institutional endorsement helps legitimize layer‑2 solutions as a core component of the Ethereum scaling stack, especially as the main chain prepares for post‑quantum upgrades.</p>\n<h2>5. Bitget secures Dubai license for spot and margin crypto trading</h2>\n<p>Bitget received a full VASP (Virtual Asset Service Provider) license from Dubai’s VARA, allowing it to offer spot and margin trading to eligible UAE residents with up to 5x leverage. The licensing marks a significant regulatory win for the exchange, positioning it as a gateway to the fast‑growing Gulf crypto market. The move also reflects the broader trend of Middle Eastern jurisdictions establishing clear frameworks to attract crypto businesses.</p>\n<h2>6. Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum</h2>\n<p>Aave’s governance is debating a $53 million treasury allocation to settle the lingering Kelp exploit debt on Ethereum. While the contribution would close most of the shortfall, a $40 million gap remains on Arbitrum, highlighting the ongoing challenges of cross‑chain risk management. The discussion illustrates how DeFi protocols are increasingly using treasury funds to manage legacy liabilities, a practice that may become standard as the sector matures.</p>\n<h2>7. North Korean hackers posed as crypto firm ‘CITA Lab’ to target DevOps staff: FBI</h2>\n<p>The FBI disclosed that North Korea’s TraderTraitor unit impersonated a legitimate crypto firm, posting fake job listings and “code review tests” to infiltrate DevOps teams. The campaign aimed to plant malware that could siphon private keys and steal funds. This incident underscores the growing sophistication of state‑backed cyber‑espionage in the crypto space and reinforces the need for robust hiring and code‑review processes.</p>\n<h2>8. World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs</h2>\n<p>World Liberty Financial settled a modest $36,500 payment toward legal fees demanded by Tron founder Justin Sun after the company failed to disclose its UAE ownership ties. While the amount is small, the case highlights ongoing scrutiny of corporate transparency in the crypto industry, especially when high‑profile founders are involved.</p>\n<h2>9. Morning Minute: Anthropic offers $100M to test Claude’s biology ideas</h2>\n<p>AI research lab Anthropic announced a $100 million grant program to explore biological applications of its Claude model. Although not a direct crypto story, the infusion of AI capital signals a convergence of AI and blockchain, where decentralized data markets could soon support large‑scale scientific research.</p>\n<h2>10. Here’s what happened in crypto today</h2>\n<p>Cointelegraph’s daily roundup compiled the day’s headlines, reinforcing the themes above: Bitcoin’s price stability, post‑quantum initiatives, regulatory advances in the Gulf, and heightened security concerns. The piece serves as a useful reminder that the market’s narrative is being shaped by both technical upgrades and macro‑regulatory developments.</p>\n<h2>Market Outlook</h2>\n<p>In the near term, Bitcoin’s $40K zone will act as a psychological and liquidity anchor. A sustained accumulation trend could push the price into a $42K‑$45K range, rekindling risk‑on sentiment for altcoins. Ethereum’s focus on post‑quantum security, combined with Arbitrum’s institutional backing, suggests that layer‑2 solutions will capture a larger share of DeFi activity, especially as gas fees remain volatile. The Gulf’s regulatory clarity, exemplified by Bitget’s Dubai license, may attract more exchanges and institutional capital, providing a regional boost to overall market volume.</p>\n<p>However, risks remain. The Kelp debt on Arbitrum highlights lingering legacy vulnerabilities in DeFi, while state‑sponsored hacking campaigns remind participants that operational security is still a weak point. Investors should monitor quantum‑resistance progress, as any delay could expose major chains to future cryptographic threats.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Post‑quantum security is moving from research to implementation on Ethereum and Bittensor, signaling a long‑term shift in blockchain cryptography.</li><li>Bitcoin’s $40K zone is now a buying zone rather than a defensive line, with on‑chain data showing reduced sell‑pressure.</li><li>Arbitrum retains strong institutional support despite broader market weakness, reinforcing the importance of layer‑2 scaling.</li><li>Regulatory wins in the UAE and Dubai are expanding the geographic footprint of crypto trading, especially for leveraged products.</li><li>DeFi protocols are increasingly using treasury funds to resolve legacy exploits, a practice that may become a standard risk‑mitigation tool.</li><li>Cyber‑security threats from nation‑state actors are evolving; robust hiring and code‑review processes are essential for protecting infrastructure.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security — <em>The Block</em></li>\n<li>[2] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[3] Bitget secures Dubai license for spot and margin crypto trading — <em>Cointelegraph</em></li>\n<li>[4] Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff — <em>The Block</em></li>\n<li>[5] Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes — <em>The Block</em></li>\n<li>[6] World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs — <em>Cointelegraph</em></li>\n<li>[7] North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI — <em>Decrypt</em></li>\n<li>[8] Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas — <em>Decrypt</em></li>\n<li>[9] Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend' — <em>Decrypt</em></li>\n<li>[10] Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "defi",
+        "regulation",
+        "post-quantum",
+        "arbitrum"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797613205/xeonbit24/posts/crypto-roundup-december-18-2026-at-1159-pm-ict-postquantum-shifts-bitcoin-resili.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797613205/xeonbit24/posts/crypto-roundup-december-18-2026-at-1159-pm-ict-postquantum-shifts-bitcoin-resili.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-18-2026-at-1159-pm-ict-postquantum-shifts-bitcoin-resili",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 18, 2026 at 11:59 PM (ICT): Post‑Quantum Shifts, Bitcoin Resilience, and Regulatory Moves"
+      },
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+      "sourceTitle": "The Block / Cointelegraph / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+          "source": "The Block"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitget secures Dubai license for spot and margin crypto trading",
+          "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+          "source": "The Block"
+        },
+        {
+          "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+          "source": "The Block"
+        },
+        {
+          "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+          "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+          "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+          "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+          "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+          "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-18T17:00:06.109Z",
+      "slug": "crypto-roundup-december-18-2026-at-1159-pm-ict-postquantum-shifts-bitcoin-resili"
+    },
+    {
       "id": "1797569805478",
       "title": "Crypto Roundup December 18, 2026 at 11:56 AM (ICT): Quantum Upgrades, AML Penalties, and Market Shifts",
       "summary": "Bitcoin and Ethereum grapple with quantum‑resistance roadmaps while major players face regulatory heat, from Block’s $964 M AML fine to Ledger’s data breach. Meanwhile, Coinbase expands retail futures in Australia and a new quantum security consortium signals industry‑wide collaboration.",
@@ -37854,15 +37935,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/policy/2026/11/17/predictions-platform-kalshi-complies-with-order-to-halt-trump-mention-contracts",
-    "https://decrypt.co/383454/jensen-huang-honored-return-nvidia-ceo-board-resistance",
-    "https://www.theblock.co/news/business/2026-11-17-coinbase-borrow-new-york-morpho-442842",
-    "https://cointelegraph.com/news/lighter-incident-exposes-risks-beyond-withdrawal-controls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/business/2026/11/17/druckenmiller-says-he-is-short-copper-warns-of-economic-weakness-in-2027",
-    "https://www.theblock.co/news/business/2026-11-17-fomo-pays-creators-30-million-sharing-lions-share-revenue-park-says-442332",
-    "https://www.coindesk.com/policy/2026/11/18/u-s-judge-says-ethereum-has-no-terms-of-use-clears-mit-brothers-of-usd25-million-fraud",
-    "https://www.theblock.co/newsletters/the-daily/2026-11-18-ark-invest-crypto-stocks-nvidia-coinbase-loans-new-york-crypto-news-442902",
-    "https://www.coindesk.com/markets/2026/11/18/bitcoin-s-rare-12-crash-through-its-200-week-average-has-a-bullish-track-record",
     "https://www.coindesk.com/markets/2026/11/18/xrp-whales-moved-usd270-million-during-the-selloff-the-coins-didn-t-go-to-exchanges",
     "https://www.theblock.co/news/business/2026-11-17-world-bank-group-citi-circle-fund-disbursements-442924",
     "https://www.theblock.co/news/defi/2026-11-17-coinbase-ai-defense-deepfake-elon-musk-442918",
@@ -38353,10 +38425,18 @@
     "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
     "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
     "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+    "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+    "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+    "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+    "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+    "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+    "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/377675/us-police-fear-meta-glasses-are-watching-them-back-report|https://decrypt.co/377676/robinhood-equity-crypto-com-prediction-markets|https://www.theblock.co/news/markets/2026-09-08-strive-adds-1375-bitcoin-sata-approaches-billion-dollar-milestone-413800",
     "https://cointelegraph.com/news/malone-lam-pleads-guilty-245m-crypto-theft-conspiracy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-09-09-first-staked-etf-tied-to-tron-hits-the-us-markets-wednesday-413935|https://www.theblock.co/news/defi/2026-09-08-hunter-biden-details-laptop-airdrop-413952",
     "https://www.coindesk.com/business/2026/09/09/consensys-to-split-metamask-into-its-own-firm-while-staying-silent-on-ipo|https://decrypt.co/377766/prediction-markets-abandon-cheap-oil-as-brent-passes-100|https://decrypt.co/377768/consensys-split-metamask-new-institutional-crypto-company",
     "https://cointelegraph.com/news/us-sanctions-xinbi-restrains-52m-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/defi/2026-09-09-trezor-phishing-emails-414086|https://decrypt.co/377831/bitcoin-wallet-trezor-hackers-breach-email",
@@ -38555,6 +38635,7 @@
     "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers|https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
     "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872|https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864|https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo|https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-    "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053|https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043"
+    "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053|https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+    "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
