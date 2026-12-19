@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797696591482",
+      "title": "Crypto Roundup December 19, 2026 at 11:09 PM (ICT): Quantum upgrades, record thefts and regulatory ripples",
+      "summary": "Bitcoin’s quantum‑upgrade debate and a $92 million wallet sweep dominate the day, while Ethereum scaling chains race to quantum‑proof wallets and North Korea‑linked thefts top $10 billion. Regulatory moves in the US, EU and France add further pressure on exchanges and stable‑coin users.",
+      "content": "<p>December 19, 2026 was a busy day for the crypto ecosystem. The most urgent headlines revolved around quantum‑resistance – both Bitcoin’s long‑running \"Waystone\" proposal and Ethereum‑layer‑2s Base and Arbitrum announced concrete upgrades. At the same time, Chainalysis reported a record $10 billion in crypto thefts, largely attributed to North Korean actors, underscoring the growing security gap. Meanwhile, regulators in the US, EU and France tightened compliance rules, Binance restricted KuCoin transactions, Texas introduced new grid fees for miners, and the SEC gave a green light to tokenising traditional shares. These events together shape a market that is simultaneously innovating, tightening, and reacting to heightened geopolitical risk.</p>\n<h2>1. Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more</h2>\n<p>The Block’s daily newsletter highlighted a major shift in Bitcoin’s quantum‑upgrade roadmap. After community pushback, developers shelved the controversial \"Tripwire\" mechanism, opting for a more gradual, soft‑fork approach dubbed \"Waystone.\" In parallel, dormant Bitcoin addresses that have not moved funds for over a decade transferred $92 million to active wallets, suggesting renewed confidence or strategic repositioning ahead of the quantum‑resistance work. The move reflects both technical caution and market participants’ desire to stay ahead of potential future threats.</p>\n<h2>2. Base and Arbitrum Race to Quantum‑Proof Your Crypto Wallet by 2027</h2>\n<p>Decrypt reports that Ethereum’s two biggest L2s, Base (by Coinbase) and Arbitrum, are fast‑tracking quantum‑resistant cryptography. Both are integrating lattice‑based signatures and post‑quantum key‑exchange protocols, aiming for main‑net compatibility by 2027. The upgrades are being rolled out as optional SDKs for developers, allowing wallets to adopt the new standards without forcing a hard fork. This coordinated effort signals that the Ethereum ecosystem is taking the quantum threat seriously and could set a de‑facto standard for other chains.</p>\n<h2>3. Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It</h2>\n<p>Chainalysis, cited by Decrypt, revealed that 2026 saw $10 billion in crypto thefts, more than double the previous year. North Korean state‑linked groups accounted for roughly 86 % of the loss, focusing on high‑value wallets and exploiting cross‑chain bridges. The report warns that as quantum‑resistance solutions mature, attackers may shift tactics toward social engineering and supply‑chain attacks, making comprehensive security hygiene essential for both institutions and retail holders.</p>\n<h2>4. Binance restricts KuCoin transactions following EU sanctions</h2>\n<p>Cointelegraph notes that Binance has begun blocking transactions that involve KuCoin accounts linked to entities sanctioned by the EU. The move follows a broader crackdown on cross‑exchange money‑laundering pathways. Users attempting to move assets between the two platforms now face wallet freezes and mandatory compliance reviews, highlighting the increasing pressure on exchanges to enforce geopolitical sanctions in real time.</p>\n<h2>5. Texas adopts new power grid fees for Bitcoin miners, AI data centers</h2>\n<p>Texas regulators approved a tiered fee structure that raises electricity costs for large‑scale Bitcoin miners and AI data centers. The policy aims to fund grid upgrades and mitigate the environmental impact of high‑consumption operations. While the mining community, led by the Trump‑family‑backed American Bitcoin, argues the fees could push operations to more crypto‑friendly jurisdictions, the state expects the revenue to improve grid reliability for all users.</p>\n<h2>6. SEC staff issues no‑action letter letting Equiniti, Bullish convert shares to tokens</h2>\n<p>The Block reports that the SEC’s staff issued a no‑action letter to Equiniti and Bullish, allowing them to tokenise traditional equity shares without immediate enforcement action. The decision hinges on the companies’ adherence to existing securities regulations and robust investor‑protection measures. This development could accelerate the broader adoption of security tokens, provided that custodial and disclosure standards keep pace.</p>\n<h2>7. Binance adds USDC‑settled perpetuals for chip stocks, gold and silver</h2>\n<p>Binance is expanding its derivatives suite by launching USDC‑settled perpetual contracts on semiconductor equities, gold and silver. The move deepens Binance’s partnership with Circle and offers traders a fiat‑stablecoin‑backed way to gain exposure to traditional assets without leaving the crypto ecosystem. It also reflects a growing demand for hybrid products that bridge DeFi liquidity with conventional market exposure.</p>\n<h2>8. Bittensor upgrades to quantum‑resistant signatures with emergency ‘kill switch’</h2>\n<p>Cointelegraph details Bittensor’s emergency upgrade that introduces lattice‑based signatures and a built‑in “kill switch” to halt network activity if a quantum breach is detected. The upgrade required no migration from TAO holders, showcasing a seamless path to post‑quantum security for decentralized AI networks. It underscores how niche protocols are proactively addressing future cryptographic risks.</p>\n<h2>9. French Parliament passes 2027 budget without stablecoin swap tax</h2>\n<p>France’s new budget omits a proposed tax on stablecoin swaps, but it does introduce a 0.5 % levy on gains from swaps into designated stablecoins and a reporting threshold of €50,000 for self‑custodied wallets. The compromise aims to balance innovation incentives with fiscal oversight, positioning France as a relatively friendly yet regulated environment for stablecoin activity.</p>\n<h2>10. Here’s what happened in crypto today</h2>\n<p>Cointelegraph’s daily roundup recaps the day’s price action, noting Bitcoin hovering around $31,800, Ethereum near $2,050, and a modest rally in DeFi tokens following the Binance USDC perpetual launch. The piece also highlights the broader market sentiment: cautious optimism tempered by regulatory headwinds and the looming quantum‑security narrative.</p>\n<h2>Market Outlook</h2>\n<p>Looking ahead, the market appears to be entering a phase where technical innovation (quantum‑resistance) and regulatory enforcement will co‑determine price dynamics. Bitcoin’s $92 million wallet movement could signal a short‑term bullish catalyst, but the spectre of $10 billion in thefts adds a risk premium. Exchanges that swiftly adapt to sanctions and new fee structures—like Binance—are likely to retain liquidity, while jurisdictions imposing heavy taxes on stablecoin activity may see outflows to more permissive regions. Overall, expect modest upside for Bitcoin and Ethereum, with heightened volatility around policy announcements.</p>\n<h2>Key Takeaways</h2>\n<p>• Quantum‑resistance is moving from theory to implementation on Bitcoin and major Ethereum L2s.<br>• Record crypto thefts underscore the need for stronger security and compliance frameworks.<br>• Regulatory pressure is intensifying: EU sanctions affect cross‑exchange flows, US grid fees hit miners, and France tightens stablecoin reporting.<br>• Hybrid products (USDC‑settled perpetuals) are gaining traction, blurring the line between crypto and traditional finance.<br>• Market sentiment remains cautiously optimistic, with price action reflecting a balance between innovation optimism and geopolitical risk.</p>\n<h2>Sources</h2>\n<ol>\n<li>[1] Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027 — <em>Decrypt</em></li>\n<li>[2] Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more — <em>The Block</em></li>\n<li>[3] SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens — <em>The Block</em></li>\n<li>[4] Binance restricts KuCoin transactions following EU sanctions — <em>Cointelegraph</em></li>\n<li>[5] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[6] Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It — <em>Decrypt</em></li>\n<li>[7] Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’ — <em>Cointelegraph</em></li>\n<li>[8] Binance adds USDC-settled perpetuals for chip stocks, gold and silver — <em>The Block</em></li>\n<li>[9] Texas adopts new power grid fees for Bitcoin miners, AI data centers — <em>Cointelegraph</em></li>\n<li>[10] French Parliament passes 2027 budget without stablecoin swap tax — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "regulation",
+        "quantum",
+        "market",
+        "defi"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797696590/xeonbit24/posts/crypto-roundup-december-19-2026-at-1109-pm-ict-quantum-upgrades-record-thefts-an.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797696590/xeonbit24/posts/crypto-roundup-december-19-2026-at-1109-pm-ict-quantum-upgrades-record-thefts-an.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-19-2026-at-1109-pm-ict-quantum-upgrades-record-thefts-an",
+        "width": 1920,
+        "height": 1080,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 19, 2026 at 11:09 PM (ICT): Quantum upgrades, record thefts and regulatory ripples"
+      },
+      "sourceUrl": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "sourceTitle": "Decrypt / The Block / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+          "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+          "source": "The Block"
+        },
+        {
+          "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+          "source": "The Block"
+        },
+        {
+          "title": "Binance restricts KuCoin transactions following EU sanctions",
+          "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+          "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+          "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+          "source": "The Block"
+        },
+        {
+          "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+          "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+          "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-19T16:09:51.482Z",
+      "slug": "crypto-roundup-december-19-2026-at-1109-pm-ict-quantum-upgrades-record-thefts-an"
+    },
+    {
       "id": "1797655774888",
       "title": "Crypto Roundup December 19, 2026 at 11:49 AM (ICT): Regulatory wins, record thefts and shifting infrastructure",
       "summary": "The week saw two SEC staff reliefs for stock‑token projects, a record $10 bn in crypto thefts blamed on North Korea, and major moves by Binance, Texas and France that reshape compliance, market products and energy costs for miners. Together these events highlight tightening regulation, heightened security threats, and expanding on‑chain financial services.",
@@ -38015,8 +38096,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/383568/bitcoin-miners-selling-fund-ai-boom",
-    "https://cointelegraph.com/markets/mara-long-ridge-debt-offering-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/383566/fed-waller-50-basis-point-rate-hike-tokenized-finance-banks",
     "https://decrypt.co/383536/lucky-trader-banks-66000-profit-on-gta-6-meme-coin-ticker-confusion",
     "https://www.coindesk.com/business/2026/11/18/a-usd1-5-billion-crypto-startup-is-taking-on-hyperliquid-with-a-wall-street-playbook",
@@ -38514,10 +38593,11 @@
     "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
-    "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+    "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/business/2026/09/09/consensys-to-split-metamask-into-its-own-firm-while-staying-silent-on-ipo|https://decrypt.co/377766/prediction-markets-abandon-cheap-oil-as-brent-passes-100|https://decrypt.co/377768/consensys-split-metamask-new-institutional-crypto-company",
     "https://cointelegraph.com/news/us-sanctions-xinbi-restrains-52m-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/defi/2026-09-09-trezor-phishing-emails-414086|https://decrypt.co/377831/bitcoin-wallet-trezor-hackers-breach-email",
     "https://www.coindesk.com/business/2026/09/10/a-quarter-of-bankrupt-bitcoin-depot-s-atms-snapped-up-for-less-than-usd1-million|https://www.theblock.co/news/business/2026-09-10-coinbase-moov-bring-stablecoin-payment-infrastructure-community-banks-credit-unions-414153|https://www.coindesk.com/coindesk-indices/2026/09/10/crypto-for-advisors",
     "https://cointelegraph.com/magazine/metaplanet-equity-backlash-se-asia-crypto-funding-doubles-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/377928/senate-republicans-revised-clarity-act-draft",
@@ -38716,6 +38796,7 @@
     "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo|https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
     "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053|https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
     "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203|https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203|https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027|https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197|https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203"
   ]
 }
