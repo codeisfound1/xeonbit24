@@ -1,6 +1,86 @@
 {
   "posts": [
     {
+      "id": "1797655774888",
+      "title": "Crypto Roundup December 19, 2026 at 11:49 AM (ICT): Regulatory wins, record thefts and shifting infrastructure",
+      "summary": "The week saw two SEC staff reliefs for stock‑token projects, a record $10 bn in crypto thefts blamed on North Korea, and major moves by Binance, Texas and France that reshape compliance, market products and energy costs for miners. Together these events highlight tightening regulation, heightened security threats, and expanding on‑chain financial services.",
+      "content": "<p>December 19, 2026 brings a mixed bag of headlines that together sketch the next phase of the crypto ecosystem. On the regulatory front, the U.S. SEC staff issued two separate relief letters for stock‑token projects, signaling a tentative but growing comfort with tokenized securities. At the same time, Chainalysis reports a historic $10 billion in crypto thefts, with North Korea responsible for the overwhelming majority. Exchanges are reacting: Binance tightens compliance with EU sanctions while expanding its USDC‑settled perpetuals, and Texas raises power‑grid fees that could reshape mining economics. Europe and France adjust tax policy, and the blockchain‑AI community upgrades to quantum‑resistant signatures. The following analysis breaks down each story, highlights inter‑connections, and looks ahead to market implications.</p>\n<h2>1. SEC staff issues no‑action letter for Equiniti and Bullish stock tokenization</h2>\n<p>The SEC’s Division of Corporation Finance sent a no‑action letter to Equiniti and Bullish, allowing them to convert traditional equity shares into blockchain‑based tokens without immediate enforcement action. The letter clarifies that, provided the tokens are offered only to accredited investors and the underlying securities remain registered, the SEC will not recommend charges. This is the second token‑security relief in a week, underscoring a gradual shift from outright prohibition to a case‑by‑case approach. For the market, the decision reduces legal uncertainty for firms looking to bridge legacy finance and decentralized infrastructure, potentially unlocking new liquidity channels for illiquid equities.</p>\n<h2>2. SEC staff grants relief for Bullish, Equiniti stock tokenization (Cointelegraph)</h2>\n<p>Cointelegraph’s coverage of the same relief emphasizes the broader regulatory trend: the SEC is now distinguishing between unregistered securities offerings and innovative token‑based structures that preserve investor protections. The staff’s relief mirrors a recent decision involving WisdomTree, indicating a pattern of limited, controlled experimentation. While the letters do not constitute formal rule changes, they provide a template for future tokenization projects and may encourage other asset managers to explore blockchain issuance.</p>\n<h2>3. Crypto thefts top a record $10 billion in 2026, North Korea behind most of it</h2>\n<p>Chainalysis data shows $10 bn stolen from crypto wallets this year—more than double 2025’s total. Approximately 86 % of the illicit flow is attributed to North Korean state‑backed groups, who have refined ransomware, exchange hacks, and DeFi exploit techniques. The report notes a shift toward targeting “whale” wallets holding large, dormant balances, using sophisticated phishing and smart‑contract attacks. The scale of loss reinforces the need for stronger custodial security, multi‑factor authentication, and on‑chain analytics tools that can flag abnormal movements in real time.</p>\n<h2>4. Binance restricts KuCoin transactions following EU sanctions</h2>\n<p>In response to new EU sanctions targeting several crypto‑related entities, Binance announced it will automatically flag and potentially freeze transactions involving KuCoin addresses linked to sanctioned parties. The move reflects heightened compliance pressure on global exchanges to implement real‑time sanctions screening. Binance’s action may set a de‑facto industry standard, prompting other platforms to adopt similar automated watchlists, which could reduce illicit flow but also increase friction for legitimate cross‑exchange users.</p>\n<h2>5. Binance adds USDC‑settled perpetuals for chip stocks, gold and silver</h2>\n<p>Expanding its partnership with Circle, Binance launched four new USDC‑settled perpetual contracts covering semiconductor equities, gold and silver. These products let traders gain exposure to traditional assets without leaving the crypto ecosystem, using a stablecoin as the settlement currency. The offering illustrates how major exchanges are blurring the line between crypto and conventional finance, catering to institutional investors seeking on‑chain exposure to commodities and tech equities while avoiding fiat conversion risk.</p>\n<h2>6. Texas adopts new power‑grid fees for Bitcoin miners and AI data centers</h2>\n<p>The Texas Public Utility Commission approved a tiered fee structure that raises electricity costs for high‑consumption users, including Bitcoin mining farms and AI data centers. The policy aims to fund grid upgrades and mitigate strain during peak demand periods. While the mining industry argues the fees could erode Texas’s competitive advantage, the move signals that jurisdictions are beginning to price the externalities of large‑scale crypto energy use. Miners may respond by relocating to lower‑cost regions or accelerating migration to renewable‑heavy locations.</p>\n<h2>7. French Parliament passes 2027 budget without stablecoin swap tax</h2>\n<p>France’s 2027 budget omitted a proposed tax on swaps into certain stablecoins, but introduced a separate bill that will tax gains on stablecoin conversions and require reporting for self‑custodied wallets exceeding €50,000. The compromise reflects a pragmatic stance: encouraging stablecoin usage for payments while still capturing revenue from speculative activity. For French users, the reporting threshold will push many to adopt custodial solutions that can automate compliance, potentially boosting demand for regulated crypto‑friendly banks.</p>\n<h2>8. Bittensor upgrades to quantum‑resistant signatures with emergency “kill switch”</h2>\n<p>The decentralized AI network Bittensor announced an emergency upgrade to post‑quantum cryptographic signatures, adding a built‑in “kill switch” that can halt network activity if a vulnerability is detected. The upgrade does not require TAO token holders to migrate wallets, as the new signatures are backward compatible. This move highlights growing awareness of future quantum threats and showcases how decentralized protocols can implement rapid security patches without centralized coordination.</p>\n<h2>9. Kalshi and five Native American tribes launch prediction‑markets consortium</h2>\n<p>Prediction‑market platform Kalshi partnered with five Native American tribes to create a consortium that will develop regulated, tribal‑jurisdiction‑based prediction markets. The collaboration seeks to leverage tribal sovereignty to navigate U.S. regulatory gray zones while providing a compliant framework for users. The initiative may serve as a testbed for broader adoption of regulated prediction markets, which have been contentious due to gambling and securities concerns.</p>\n<h2>10. Daily roundup: “Here’s what happened in crypto today”</h2>\n<p>Cointelegraph’s daily digest compiled the week’s headlines, reinforcing the themes of regulatory accommodation, security challenges, and product diversification. The roundup highlighted Bitcoin’s modest price movement, continued DeFi innovation, and the growing relevance of Web3 governance debates, providing context for the individual stories above.</p>\n<h2>Market Outlook</h2>\n<p>Collectively, the ten stories suggest a market in transition. Regulatory bodies are cautiously opening doors for tokenized securities, which could spur a wave of asset‑backed tokens if the SEC continues its case‑by‑case approach. At the same time, the record theft figures underscore that security remains a top‑of‑mind concern for both retail and institutional participants. Exchanges are responding with tighter compliance tools, while also expanding product suites that tie crypto to traditional assets, indicating confidence in demand for hybrid financial instruments. Energy costs for miners are likely to become a more prominent factor in location decisions, especially as jurisdictions like Texas monetize grid usage. Finally, emerging technologies—quantum‑resistant cryptography and tribal‑based prediction markets—show that innovation is persisting despite regulatory headwinds.</p>\n<h2>Key Takeaways</h2>\n<ul><li>SEC staff reliefs for Equiniti and Bullish mark a subtle but meaningful shift toward tolerating compliant tokenized securities.</li><li>Crypto thefts hitting $10 bn highlight the urgency for stronger custodial security and real‑time on‑chain monitoring.</li><li>Binance’s dual strategy—tightening sanctions compliance while launching USDC‑settled perpetuals—demonstrates the exchange’s role as both regulator‑watcher and product innovator.</li><li>Texas power‑grid fees could pressure miners to seek lower‑cost or greener energy sources, influencing the geographic distribution of hash power.</li><li>France’s nuanced stablecoin policy balances promotion of digital payments with tax revenue goals, likely prompting increased custodial adoption.</li><li>Quantum‑resistant upgrades and tribal prediction‑market consortia illustrate that the ecosystem continues to explore frontier technologies and regulatory arbitrage opportunities.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens — <em>The Block</em></li>\n<li>[2] Binance restricts KuCoin transactions following EU sanctions — <em>Cointelegraph</em></li>\n<li>[3] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[4] Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It — <em>Decrypt</em></li>\n<li>[5] Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’ — <em>Cointelegraph</em></li>\n<li>[6] Binance adds USDC-settled perpetuals for chip stocks, gold and silver — <em>The Block</em></li>\n<li>[7] Texas adopts new power grid fees for Bitcoin miners, AI data centers — <em>Cointelegraph</em></li>\n<li>[8] French Parliament passes 2027 budget without stablecoin swap tax — <em>Cointelegraph</em></li>\n<li>[9] Kalshi and five Native American tribes launch prediction-markets consortium — <em>The Block</em></li>\n<li>[10] SEC staff grants relief for Bullish, Equiniti stock tokenization — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "regulation",
+        "market",
+        "security"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797655774/xeonbit24/posts/crypto-roundup-december-19-2026-at-1149-am-ict-regulatory-wins-record-thefts-and.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797655774/xeonbit24/posts/crypto-roundup-december-19-2026-at-1149-am-ict-regulatory-wins-record-thefts-and.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-19-2026-at-1149-am-ict-regulatory-wins-record-thefts-and",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 19, 2026 at 11:49 AM (ICT): Regulatory wins, record thefts and shifting infrastructure"
+      },
+      "sourceUrl": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+      "sourceTitle": "The Block / Cointelegraph / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+          "source": "The Block"
+        },
+        {
+          "title": "Binance restricts KuCoin transactions following EU sanctions",
+          "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+          "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+          "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+          "source": "The Block"
+        },
+        {
+          "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+          "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+          "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+          "source": "The Block"
+        },
+        {
+          "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+          "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-19T04:49:34.888Z",
+      "slug": "crypto-roundup-december-19-2026-at-1149-am-ict-regulatory-wins-record-thefts-and"
+    },
+    {
       "id": "1797613206109",
       "title": "Crypto Roundup December 18, 2026 at 11:59 PM (ICT): Post‑Quantum Shifts, Bitcoin Resilience, and Regulatory Moves",
       "summary": "Ethereum and Bittensor race to embed post‑quantum signatures, Bitcoin steadies around the $40K zone, and major players like Bitget and Standard Chartered signal bullish sentiment despite a broader market pullback.",
@@ -37935,15 +38015,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/markets/2026/11/18/xrp-whales-moved-usd270-million-during-the-selloff-the-coins-didn-t-go-to-exchanges",
-    "https://www.theblock.co/news/business/2026-11-17-world-bank-group-citi-circle-fund-disbursements-442924",
-    "https://www.theblock.co/news/defi/2026-11-17-coinbase-ai-defense-deepfake-elon-musk-442918",
-    "https://www.theblock.co/newsletters/the-funding/2026-11-17-crypto-startup-valuations-442903",
-    "https://cointelegraph.com/news/ledger-hardware-implant-saga-reaches-dubais-virgin-megastore?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/policy/2026/11/17/nominee-says-u-s-cftc-must-think-hard-about-public-benefit-of-prediction-markets",
-    "https://www.theblock.co/news/business/2026-11-18-binance-freezing-court-order-adgm-crypto-october-hack-443491",
-    "https://decrypt.co/383551/bitcoin-tanks-ahead-anthropics-ipo-should-we-really-blame-ai",
-    "https://www.theblock.co/news/markets/2026-11-18-ondo-to-launch-tokenized-anthropic-stock-on-ipo-day-443482",
     "https://decrypt.co/383568/bitcoin-miners-selling-fund-ai-boom",
     "https://cointelegraph.com/markets/mara-long-ridge-debt-offering-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/383566/fed-waller-50-basis-point-rate-hike-tokenized-finance-banks",
@@ -38434,10 +38505,18 @@
     "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
     "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
     "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-    "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+    "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+    "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+    "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+    "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://cointelegraph.com/news/malone-lam-pleads-guilty-245m-crypto-theft-conspiracy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-09-09-first-staked-etf-tied-to-tron-hits-the-us-markets-wednesday-413935|https://www.theblock.co/news/defi/2026-09-08-hunter-biden-details-laptop-airdrop-413952",
     "https://www.coindesk.com/business/2026/09/09/consensys-to-split-metamask-into-its-own-firm-while-staying-silent-on-ipo|https://decrypt.co/377766/prediction-markets-abandon-cheap-oil-as-brent-passes-100|https://decrypt.co/377768/consensys-split-metamask-new-institutional-crypto-company",
     "https://cointelegraph.com/news/us-sanctions-xinbi-restrains-52m-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/defi/2026-09-09-trezor-phishing-emails-414086|https://decrypt.co/377831/bitcoin-wallet-trezor-hackers-breach-email",
     "https://www.coindesk.com/business/2026/09/10/a-quarter-of-bankrupt-bitcoin-depot-s-atms-snapped-up-for-less-than-usd1-million|https://www.theblock.co/news/business/2026-09-10-coinbase-moov-bring-stablecoin-payment-infrastructure-community-banks-credit-unions-414153|https://www.coindesk.com/coindesk-indices/2026/09/10/crypto-for-advisors",
@@ -38636,6 +38715,7 @@
     "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872|https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864|https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo|https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
     "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053|https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
-    "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203|https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
