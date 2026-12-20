@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797741522837",
+      "title": "Crypto Roundup December 20, 2026 at 11:38 AM (ICT): Quantum upgrades, major exploits, and regulatory shifts reshape the market",
+      "summary": "The week saw a surge in quantum‑resistance initiatives across Bitcoin, Ethereum scaling layers and AI networks, while a string of high‑profile DeFi exploits highlighted lingering security gaps. At the same time, regulatory moves in the U.S. and Europe added fresh compliance pressure on exchanges and tokenisation projects.",
+      "content": "<p>December 20, 2026 marks a pivotal moment for the crypto ecosystem. Quantum‑ready upgrades are moving from theory to production on Bitcoin, Ethereum‑layer‑2s and even decentralized AI platforms, while a series of costly DeFi hacks remind investors that audit reports are no guarantee of safety. Meanwhile, regulators in the United States and the European Union are tightening the net around cross‑border transactions and tokenised securities, creating both friction and new opportunities for compliant players. Below we break down the ten most significant stories of the day, assess their broader implications, and outline what the market may see in the weeks ahead.</p>\n<h2>1. Canton Network activates post‑quantum signatures 11 days after fast‑tracking rollout</h2>\n<p>The Canton Network, a privacy‑focused blockchain, has switched on post‑quantum (PQ) cryptographic signatures just under two weeks after announcing an accelerated launch. While the upgrade promises resistance to future quantum attacks, holders must migrate assets to PQ‑compatible wallets before they can benefit. This migration requirement underscores a recurring challenge: the need for user‑friendly tooling to bridge legacy wallets with next‑gen security layers.</p>\n<h2>2. Base and Arbitrum race to quantum‑proof your crypto wallet by 2027</h2>\n<p>Ethereum’s leading L2s, Base (by Coinbase) and Arbitrum, unveiled parallel roadmaps to embed quantum‑resistant key‑management into their wallet ecosystems. Both projects are exploring lattice‑based signatures and hardware‑backed key storage, aiming for a 2027 rollout. The competition signals that major scaling solutions view quantum readiness as a differentiator for institutional adoption.</p>\n<h2>3. Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more</h2>\n<p>In the latest Bitcoin developer newsletter, the controversial “Waystone” proposal—originally a multi‑step quantum upgrade—has been pared back after community pushback, removing the so‑called “Tripwire” mechanism. Simultaneously, dormant Bitcoin addresses that have sat untouched for over a decade transferred roughly $92 million, suggesting renewed confidence (or a strategic move) ahead of the upcoming PQ upgrades. The episode highlights the delicate balance between rapid security upgrades and community consensus in Bitcoin’s governance.</p>\n<h2>4. Bittensor upgrades to quantum‑resistant signatures with emergency ‘kill switch’</h2>\n<p>The decentralized AI network Bittensor announced an emergency upgrade that adds lattice‑based signatures and a built‑in “kill switch” to halt operations if a quantum breach is detected. Unlike Canton, Bittensor’s change does not require TAO holders to move funds, showcasing a smoother migration path that could become a model for other protocols.</p>\n<h2>5. Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits</h2>\n<p>Both Panoptic and EVAA, despite having undergone formal security audits, suffered exploits that together cost users more than $1.5 million. The attacks leveraged novel logic flaws that escaped detection, reinforcing the industry’s growing awareness that audits are a baseline, not a panacea. Developers are now emphasizing formal verification and bug‑bounty programs as complementary safeguards.</p>\n<h2>6. Gala Games hacker nets $4.5 million in exploit linked to recent Fusionist attack</h2>\n<p>Gala Games’ Ethereum bridge was briefly paused after an attacker drained $4.5 million, then re‑enabled the bridge to complete the theft. Researchers traced the method to a technique first seen in the Fusionist hack earlier this month, indicating that threat actors are rapidly iterating on successful exploit patterns across ecosystems.</p>\n<h2>7. Crypto thefts topped a record $10 billion in 2026—North Korea behind most of it</h2>\n<p>Chainalysis released a grim annual report: over $10 billion was stolen from crypto wallets in 2026, more than double the 2025 figure. North Korean state‑backed groups accounted for roughly 86 % of the total, focusing on high‑value wallets and employing sophisticated phishing, ransomware and supply‑chain attacks. The data underscores the geopolitical dimension of crypto security and the urgency of robust, quantum‑ready defenses.</p>\n<h2>8. SEC staff issues no‑action letter letting Equiti and Bullish convert shares to tokens</h2>\n<p>The U.S. Securities and Exchange Commission’s staff issued a no‑action letter permitting Equiti and Bullish to tokenise traditional equity shares without immediate enforcement action. While the SEC will still monitor compliance, the move signals a tentative regulatory openness to security tokenisation, provided issuers meet disclosure and investor‑protection standards.</p>\n<h2>9. Binance restricts KuCoin transactions following EU sanctions</h2>\n<p>In response to new European Union sanctions targeting several entities, Binance announced temporary restrictions on transactions involving KuCoin accounts that may be linked to the sanctioned parties. The exchange warned users that any attempt to bypass the restrictions could trigger compliance reviews and wallet freezes, highlighting the growing operational complexity for global crypto platforms under divergent regulatory regimes.</p>\n<h2>10. Here’s what happened in crypto today (daily roundup)</h2>\n<p>Cointelegraph’s daily digest summarised the day’s headlines, reinforcing the themes of quantum preparedness, security breaches, and regulatory tightening. The roundup serves as a useful barometer for market sentiment, showing that investors are simultaneously excited about technological hardening and wary of the escalating threat landscape.</p>\n<h2>Market Outlook</h2>\n<p>Looking ahead, the convergence of quantum‑resistance initiatives and heightened security incidents is likely to reshape capital flows. Institutional investors, who have long cited quantum risk as a barrier, may accelerate entry as L1 and L2 solutions demonstrate concrete PQ upgrades. Conversely, retail sentiment could be dampened by the string of high‑profile hacks, especially if further losses occur before broader adoption of formal verification tools.</p>\n<p>Regulatory developments add another layer of uncertainty. The SEC’s conditional green light for tokenised equities may spur a wave of security‑token offerings, but the EU’s sanctions‑driven exchange restrictions illustrate that cross‑border compliance costs will rise. Projects that embed compliance‑by‑design—such as on‑chain KYC/AML modules compatible with emerging standards—are poised to gain a competitive edge.</p>\n<p>Overall, we expect Bitcoin’s price to remain range‑bound in the short term, trading between $55k and $62k, as the market digests the Waystone revisions and the $92 million wallet movement. Ethereum and its L2s could see modest upside (5‑8 %) if the quantum‑proof roadmaps gain traction, especially among enterprise users seeking future‑proof scalability. DeFi volumes may contract slightly as investors reassess risk, but capital is likely to flow toward audited and formally‑verified protocols.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Quantum‑resistance is moving from research to production on Bitcoin, major Ethereum L2s and AI networks, creating a new security frontier.</li><li>Recent DeFi exploits demonstrate that audits alone are insufficient; formal verification and active bug‑bounty programs are becoming essential.</li><li>State‑backed actors, particularly North Korea, remain the dominant threat, accounting for the majority of the record $10 billion stolen in 2026.</li><li>Regulators are cautiously embracing tokenisation (SEC no‑action) while tightening cross‑border transaction controls (EU sanctions on Binance/KuCoin).</li><li>Investor sentiment will hinge on how quickly the ecosystem can deliver user‑friendly quantum upgrades and mitigate exploit vectors.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Canton Network activates post-quantum signatures 11 days after fast-tracking rollout — <em>The Block</em></li>\n<li>[2] Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits — <em>The Block</em></li>\n<li>[3] Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack — <em>The Block</em></li>\n<li>[4] Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027 — <em>Decrypt</em></li>\n<li>[5] Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more — <em>The Block</em></li>\n<li>[6] SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens — <em>The Block</em></li>\n<li>[7] Binance restricts KuCoin transactions following EU sanctions — <em>Cointelegraph</em></li>\n<li>[8] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[9] Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It — <em>Decrypt</em></li>\n<li>[10] Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’ — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "defi",
+        "quantum",
+        "regulation",
+        "market"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797741522/xeonbit24/posts/crypto-roundup-december-20-2026-at-1138-am-ict-quantum-upgrades-major-exploits-a.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797741522/xeonbit24/posts/crypto-roundup-december-20-2026-at-1138-am-ict-quantum-upgrades-major-exploits-a.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-20-2026-at-1138-am-ict-quantum-upgrades-major-exploits-a",
+        "width": 1600,
+        "height": 900,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 20, 2026 at 11:38 AM (ICT): Quantum upgrades, major exploits, and regulatory shifts reshape the "
+      },
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "sourceTitle": "The Block / Decrypt / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+          "source": "The Block"
+        },
+        {
+          "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+          "source": "The Block"
+        },
+        {
+          "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+          "source": "The Block"
+        },
+        {
+          "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+          "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+          "source": "The Block"
+        },
+        {
+          "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+          "source": "The Block"
+        },
+        {
+          "title": "Binance restricts KuCoin transactions following EU sanctions",
+          "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+          "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+          "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-20T04:38:42.837Z",
+      "slug": "crypto-roundup-december-20-2026-at-1138-am-ict-quantum-upgrades-major-exploits-a"
+    },
+    {
       "id": "1797696591482",
       "title": "Crypto Roundup December 19, 2026 at 11:09 PM (ICT): Quantum upgrades, record thefts and regulatory ripples",
       "summary": "Bitcoin’s quantum‑upgrade debate and a $92 million wallet sweep dominate the day, while Ethereum scaling chains race to quantum‑proof wallets and North Korea‑linked thefts top $10 billion. Regulatory moves in the US, EU and France add further pressure on exchanges and stable‑coin users.",
@@ -38096,9 +38177,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/383566/fed-waller-50-basis-point-rate-hike-tokenized-finance-banks",
-    "https://decrypt.co/383536/lucky-trader-banks-66000-profit-on-gta-6-meme-coin-ticker-confusion",
-    "https://www.coindesk.com/business/2026/11/18/a-usd1-5-billion-crypto-startup-is-taking-on-hyperliquid-with-a-wall-street-playbook",
     "https://www.theblock.co/news/markets/2026-11-18-cryptoquant-bitcoin-bearish-value-zone-443471",
     "https://cointelegraph.com/news/25m-ethereum-mev-acquittal-tests-criminal-enforcement-limits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/11/19/fed-s-push-for-more-rate-hikes-leans-on-backward-looking-data-as-gas-prices-slide-analysts-argue",
@@ -38595,10 +38673,12 @@
     "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
     "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-    "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+    "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+    "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+    "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+    "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
   ],
   "publishedBatchKeys": [
-    "https://cointelegraph.com/news/us-sanctions-xinbi-restrains-52m-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/defi/2026-09-09-trezor-phishing-emails-414086|https://decrypt.co/377831/bitcoin-wallet-trezor-hackers-breach-email",
     "https://www.coindesk.com/business/2026/09/10/a-quarter-of-bankrupt-bitcoin-depot-s-atms-snapped-up-for-less-than-usd1-million|https://www.theblock.co/news/business/2026-09-10-coinbase-moov-bring-stablecoin-payment-infrastructure-community-banks-credit-unions-414153|https://www.coindesk.com/coindesk-indices/2026/09/10/crypto-for-advisors",
     "https://cointelegraph.com/magazine/metaplanet-equity-backlash-se-asia-crypto-funding-doubles-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/377928/senate-republicans-revised-clarity-act-draft",
     "https://www.coindesk.com/markets/2026/09/11/india-s-richest-state-is-exploring-tokenizing-its-own-assets-to-fund-new-infrastructure|https://decrypt.co/377959/blockstream-refuses-ransom-for-return-of-47m-in-bitcoin-from-liquid-hack-it-is-theft|https://www.coindesk.com/business/2026/09/11/metaplanet-cuts-executive-reward-pool-by-41-extinguishes-usd220-million-in-value",
@@ -38797,6 +38877,7 @@
     "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053|https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
     "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203|https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027|https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197|https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203"
+    "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027|https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197|https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+    "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221|https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225|https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
   ]
 }
