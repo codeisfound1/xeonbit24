@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797783987976",
+      "title": "Crypto Roundup December 20, 2026 at 11:26 PM (ICT): North Korea’s rapid crypto drain, US regulator shake‑up, and quantum‑security race dominate headlines",
+      "summary": "North Korea’s ability to siphon stolen stablecoins in minutes, the Senate’s confirmation of new SEC and CFTC commissioners, and a wave of quantum‑security developments are reshaping risk and regulatory narratives across the crypto ecosystem.",
+      "content": "<p>December 20, 2026 was a busy day for crypto. From state‑sponsored theft to high‑level regulator appointments, and from post‑quantum cryptography rollouts to fresh DeFi exploits, the market received a mixed signal set that kept investors on edge. Bitcoin slipped below $46,500 while Ethereum hovered around $1,540, both reflecting a broader risk‑off mood. Yet the underlying themes—geopolitical pressure, regulatory realignment, and the looming quantum threat—are likely to shape price action and developer priorities well into 2027.</p>\n<h2>1. North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months</h2>\n<p>Chainalysis revealed that North Korean actors have refined their laundering playbook. By leveraging cross‑chain bridges, automated mixers, and high‑speed settlement protocols, they can move stolen stablecoins out of a compromised exchange in under five minutes. The report notes that a record‑size freeze of October’s Binance haul slowed the cash‑out phase, which still takes weeks to months due to fiat conversion bottlenecks. The key takeaway for the market is that exchange security must evolve beyond static KYC/AML checks to real‑time transaction monitoring and automated bridge‑risk scoring.</p>\n<h2>2. Senate Confirms SEC and CFTC Commissioners as Crypto, Prediction‑Markets Oversight Looms</h2>\n<p>The full Senate approved President Trump’s picks for the SEC and CFTC, signaling a bipartisan push to tighten oversight of digital assets and emerging prediction‑market platforms. Both commissioners have expressed intent to clarify the regulatory status of stablecoins, DeFi protocols, and on‑chain derivatives. Investors should expect a wave of guidance documents and possibly new rulemaking in the next quarter, which could tighten compliance costs but also bring much‑needed legal certainty.</p>\n<h2>3. Audited DeFi Protocols Panoptic and EVAA Lose Over $1.5 Million in Separate Exploits</h2>\n<p>Despite undergoing formal security audits, the Panoptic and EVAA platforms each suffered hacks that drained more than $1.5 million combined. The attacks exploited novel contract‑level bugs that were not covered by the audit scope, underscoring the limits of static code reviews. The incidents reinforce the need for continuous on‑chain monitoring, bug‑bounty programs, and layered defenses such as runtime verification and formal verification for high‑value contracts.</p>\n<h2>4. Gala Games Hacker Nets $4.5 Million in Exploit Linked to Recent Fusionist Attack</h2>\n<p>Gala Games’ Ethereum bridge was briefly paused after an exploit, but the attacker re‑enabled it and siphoned $4.5 million. The technique mirrors the Fusionist attack that targeted a different bridge earlier this month, suggesting a shared toolkit among sophisticated actors. Bridge security remains a critical weak point; multi‑sig governance, time‑locked upgrades, and rigorous off‑chain validation are now being advocated as mandatory safeguards.</p>\n<h2>5. Microsoft Accelerates Post‑Quantum Encryption Development</h2>\n<p>Microsoft announced it will fast‑track its hybrid‑cryptography transition to the end of 2027, two years earlier than planned. The tech giant is moving from classical RSA/ECDSA schemes to lattice‑based algorithms that are believed to resist attacks from future quantum computers. While the move is primarily enterprise‑focused, the ripple effect on blockchain ecosystems—especially those that rely on standard ECDSA signatures—could be profound, prompting a migration to quantum‑resistant key formats.</p>\n<hh2>6. Ethereum Wallets Should Be Quantum‑Safe Without Moving Funds in 2027</h2>\n<p>Cointelegraph reports that upcoming Ethereum client updates will support post‑quantum signatures while preserving existing address formats. Users will not need to migrate funds; instead, wallets will automatically generate quantum‑safe one‑time keys for outgoing transactions. This seamless upgrade path could set a precedent for other L1 chains, reducing friction for mass adoption of quantum‑resistant cryptography.</p>\n<h2>7. Korean Crypto Investors Feeling Quantum Anxiety as They Near Retirement</h2>\n<p>A survey of Korean retail investors shows heightened concern about quantum threats eroding the value of their crypto holdings before retirement. The anxiety is amplified by recent market declines and the perception that post‑quantum solutions are still years away. Financial planners in the region are beginning to advise diversification into assets with proven quantum‑resilience, such as Bitcoin’s upcoming Taproot‑compatible upgrades.</p>\n<h2>8. Canton Network Activates Post‑Quantum Signatures 11 Days After Fast‑Tracking Rollout</h2>\n<p>The Canton Network, a permissioned blockchain focused on enterprise use cases, enabled post‑quantum signatures just 11 days after a fast‑track decision. However, holders must transfer assets to compatible wallets to benefit, creating a short‑term liquidity risk. The move illustrates the trade‑off between rapid security upgrades and user‑experience friction, a balance that many public chains will need to manage.</p>\n<h2>9. Here’s What Happened in Crypto Today</h2>\n<p>Cointelegraph’s daily roundup highlighted the same themes: regulatory headwinds, bridge exploits, and the quantum‑security narrative. It also noted modest price pressure across major assets—BTC down 1.4%, ETH down 1.4%, and a broad slide in altcoins—reflecting the market’s reaction to heightened risk perception.</p>\n<h2>10. How the Fight Against Financial Crime Is Helping Criminals</h2>\n<p>An opinion piece argues that increased reporting of Bitcoin balances and leaked personal data can make users targets for violent crime, especially in the UK. While not directly market‑moving, the article raises a broader societal issue: the paradox where transparency tools intended to deter illicit activity may inadvertently expose law‑abiding users to physical threats.</p>\n<h2>Market Outlook</h2>\n<p>In the short term, the market is likely to remain volatile. The convergence of geopolitical theft, regulatory clarification, and quantum‑security concerns creates a risk‑on/risk‑off tug‑of‑war. Bitcoin’s price may test the $45,000 support level, while Ethereum could see a modest rebound if the quantum‑safe upgrade gains positive sentiment. DeFi capital inflows are expected to pause as investors await clearer guidance and stronger bridge safeguards. However, the acceleration of post‑quantum cryptography by major players like Microsoft and the Ethereum ecosystem could become a bullish catalyst in 2027, positioning crypto as a forward‑looking asset class.</p>\n<h2>Key Takeaways</h2>\n<ul><li>State‑sponsored actors can now move stolen crypto in minutes, forcing exchanges to adopt real‑time bridge monitoring.</li><li>The Senate’s confirmation of new SEC and CFTC commissioners signals imminent regulatory rulemaking that will affect stablecoins, DeFi, and prediction markets.</li><li>Recent DeFi exploits highlight that audits are not a panacea; continuous monitoring and formal verification are becoming essential.</li><li>Bridge security remains a critical vulnerability, with multiple high‑value hacks occurring within days of each other.</li><li>Post‑quantum cryptography is moving from research to production, with Ethereum and enterprise chains leading the transition.</li><li>Investor anxiety—especially among retirees—may drive demand for assets perceived as quantum‑resilient, influencing portfolio allocations.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months — <em>Decrypt</em></li>\n<li>[2] Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms — <em>The Block</em></li>\n<li>[3] How the fight against financial crime is helping criminals — <em>Cointelegraph</em></li>\n<li>[4] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[5] Microsoft accelerates post-quantum encryption development: Reuters — <em>Cointelegraph</em></li>\n<li>[6] Ethereum wallets should be quantum-safe without moving funds in 2027 — <em>Cointelegraph</em></li>\n<li>[7] Korean crypto investors feeling quantum anxiety as they near retirement: Report — <em>Cointelegraph</em></li>\n<li>[8] Canton Network activates post-quantum signatures 11 days after fast-tracking rollout — <em>The Block</em></li>\n<li>[9] Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits — <em>The Block</em></li>\n<li>[10] Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "defi",
+        "regulation",
+        "quantum",
+        "security"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797783987/xeonbit24/posts/crypto-roundup-december-20-2026-at-1126-pm-ict-north-koreas-rapid-crypto-drain-u.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797783987/xeonbit24/posts/crypto-roundup-december-20-2026-at-1126-pm-ict-north-koreas-rapid-crypto-drain-u.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-20-2026-at-1126-pm-ict-north-koreas-rapid-crypto-drain-u",
+        "width": 1920,
+        "height": 1080,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 20, 2026 at 11:26 PM (ICT): North Korea’s rapid crypto drain, US regulator shake‑up, and quantum"
+      },
+      "sourceUrl": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "sourceTitle": "Decrypt / The Block / Cointelegraph",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+          "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+          "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+          "source": "The Block"
+        },
+        {
+          "title": "How the fight against financial crime is helping criminals",
+          "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+          "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+          "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+          "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+          "source": "The Block"
+        },
+        {
+          "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+          "source": "The Block"
+        },
+        {
+          "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-12-20T16:26:27.976Z",
+      "slug": "crypto-roundup-december-20-2026-at-1126-pm-ict-north-koreas-rapid-crypto-drain-u"
+    },
+    {
       "id": "1797741522837",
       "title": "Crypto Roundup December 20, 2026 at 11:38 AM (ICT): Quantum upgrades, major exploits, and regulatory shifts reshape the market",
       "summary": "The week saw a surge in quantum‑resistance initiatives across Bitcoin, Ethereum scaling layers and AI networks, while a string of high‑profile DeFi exploits highlighted lingering security gaps. At the same time, regulatory moves in the U.S. and Europe added fresh compliance pressure on exchanges and tokenisation projects.",
@@ -38177,12 +38258,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.theblock.co/news/markets/2026-11-18-cryptoquant-bitcoin-bearish-value-zone-443471",
-    "https://cointelegraph.com/news/25m-ethereum-mev-acquittal-tests-criminal-enforcement-limits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/markets/2026/11/19/fed-s-push-for-more-rate-hikes-leans-on-backward-looking-data-as-gas-prices-slide-analysts-argue",
-    "https://cointelegraph.com/markets/sygnum-bitcoin-carry-trades-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-19-sygnum-bitcoin-carry-trades-beating-treasury-bills-2027-443547",
-    "https://www.theblock.co/newsletters/the-daily/2026-11-19-binance-gets-6-5-billion-freezing-order-cryptoquant-says-bitcoin-is-in-a-value-zone-and-more-443511",
     "https://www.coindesk.com/tech/2026/11/19/ethereum-block-builders-received-the-most-in-a-usd3-4-million-vault-hack-data-shows",
     "https://cointelegraph.com/news/us-senators-genius-act-rules-favor-federal-stablecoin-issuers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/binance-hackers-stole-192-tokens-across-11-networks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -38676,10 +38751,15 @@
     "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
     "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
     "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-    "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+    "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+    "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+    "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+    "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/business/2026/09/10/a-quarter-of-bankrupt-bitcoin-depot-s-atms-snapped-up-for-less-than-usd1-million|https://www.theblock.co/news/business/2026-09-10-coinbase-moov-bring-stablecoin-payment-infrastructure-community-banks-credit-unions-414153|https://www.coindesk.com/coindesk-indices/2026/09/10/crypto-for-advisors",
     "https://cointelegraph.com/magazine/metaplanet-equity-backlash-se-asia-crypto-funding-doubles-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/377928/senate-republicans-revised-clarity-act-draft",
     "https://www.coindesk.com/markets/2026/09/11/india-s-richest-state-is-exploring-tokenizing-its-own-assets-to-fund-new-infrastructure|https://decrypt.co/377959/blockstream-refuses-ransom-for-return-of-47m-in-bitcoin-from-liquid-hack-it-is-theft|https://www.coindesk.com/business/2026/09/11/metaplanet-cuts-executive-reward-pool-by-41-extinguishes-usd220-million-in-value",
     "https://www.coindesk.com/markets/2026/09/11/robinhood-ceo-says-companies-shouldn-t-get-veto-over-stock-tokens-in-amc-feud|https://decrypt.co/378094/cyberattacks-law-firms-stolen-documents-dark-web|https://www.theblock.co/news/business/2026-09-11-former-alameda-ceo-caroline-ellison-joins-nonprofit-charity-manifund-414310",
@@ -38878,6 +38958,7 @@
     "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203|https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027|https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197|https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
-    "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221|https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225|https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+    "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221|https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225|https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+    "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months|https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179|https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
