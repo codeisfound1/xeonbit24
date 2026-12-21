@@ -1,6 +1,86 @@
 {
   "posts": [
     {
+      "id": "1797829551268",
+      "title": "Crypto Roundup December 21, 2026 at 12:05 PM (ICT): Quantum debates, regulatory shake‑ups and high‑profile exploits shape the market",
+      "summary": "Bitcoin’s quantum‑upgrade split, new SEC/CFTC commissioners and a North Korean exchange heist dominate today’s headlines, while AI‑driven security risks and token‑tokenization disputes add pressure across the ecosystem.",
+      "content": "<p>December 21, 2026 was a whirlwind for crypto, with three macro‑themes emerging: the looming spectre of quantum‑computing on Bitcoin, heightened regulatory activity in the United States, and a surge of high‑value exploits that underline persistent bridge and exchange vulnerabilities. Together these stories explain the recent volatility in major tokens and set the tone for the market’s short‑term direction.</p><h2>1. Bitcoin developers clash over Hashstone quantum upgrade as Waystone co‑author warns of ‘systemic risk’</h2><p>The most consequential technical debate of the day revolves around two competing proposals—Hashstone and Waystone—to harden Bitcoin wallets against future quantum attacks. While both aim to replace the current ECDSA signature scheme with post‑quantum alternatives, the community is split over implementation speed, backward compatibility, and the risk of a hard fork. Waystone’s co‑author cautions that a rushed upgrade could introduce a systemic vulnerability, potentially exposing the entire network to a coordinated attack. The split highlights the growing awareness that quantum‑computing, once considered a distant threat, is now a strategic planning item for Bitcoin’s core developers.</p><h2>2. Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms</h2><p>In Washington, the Senate confirmed President Trump’s picks for the SEC and CFTC, signaling a more aggressive stance toward crypto and prediction‑market regulation. Both agencies are expected to coordinate on issues ranging from stablecoin oversight to the treatment of decentralized finance (DeFi) platforms under existing securities law. The confirmation removes a major source of regulatory uncertainty, but it also raises the prospect of stricter enforcement actions, especially for projects that blur the line between securities and commodities.</p><h2>3. North Korea can drain a crypto exchange in minutes – cash‑out still takes months</h2><p>Chainalysis research revealed that North Korean actors have refined their playbook: they now use automated cross‑chain bridges, mixers and rapid‑swap bots to siphon stablecoins from exchanges within minutes. However, converting those assets into fiat remains a bottleneck, taking months due to heightened AML scrutiny and exchange freezes. The report underscores how state‑sponsored actors are exploiting the same infrastructure that powers legitimate DeFi, amplifying concerns about exchange security and the need for real‑time monitoring tools.</p><h2>4. Microsoft CEO warns AI risks tipping the scales in favor of hackers</h2><p>Satya Nadella’s warning that each new AI model could force businesses to spend more on cybersecurity reverberates across the crypto sector. AI‑driven code generation and automated phishing are already being weaponised against wallets and smart‑contract audits. The comment adds urgency to the industry’s push for AI‑enhanced security solutions, such as machine‑learning‑based anomaly detection for bridge transactions.</p><h2>5. Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate</h2><p>MicroStrategy founder Michael Saylor argued that a quantum attack on Bitcoin is still far enough away that users will have ample time to voluntarily move funds if needed. His stance downplays the immediate risk but aligns with the Hashstone/Waystone debate: the market is forced to consider both technical preparedness and the economic cost of a forced migration, which could trigger panic selling.</p><h2>6. Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million</h2><p>A recent bridge exploit allowed an attacker to mint an astronomic amount of unbacked DOGE tokens on the doge.gay bridge, cashing out roughly $5 million in real crypto. The incident adds to a string of bridge failures that highlight the fragility of cross‑chain liquidity pools and the need for rigorous formal verification of bridge contracts.</p><h2>7. ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm</h2><p>The Delaware court’s decision in favour of the late founder’s mother caused ONDO’s token to tumble 14% in a single day. The ruling illustrates how corporate governance disputes can quickly translate into token price volatility, especially for firms whose value is tightly linked to token‑based ownership structures.</p><h2>8. Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything</h2><p>The year‑in‑review piece from Cointelegraph paints a picture of a crypto industry battling existential narratives: AI‑driven market manipulation, a renewed Bitcoin halving cycle, and political turbulence under the Trump administration. While opinion‑heavy, the digest reinforces the sentiment that external macro forces—AI, politics, and regulation—are now inseparable from crypto price dynamics.</p><h2>9. How the fight against financial crime is helping criminals</h2><p>An opinion column argues that heightened AML and KYC measures can inadvertently expose high‑net‑worth individuals to physical threats, as leaked addresses and balances become targets for violent crime. The piece calls for more nuanced privacy safeguards, especially in jurisdictions like the UK where tax enforcement is intensifying.</p><h2>10. Here’s what happened in crypto today</h2><p>The daily roundup from Cointelegraph aggregates the above stories, reminding readers that Bitcoin’s price, DeFi activity, and regulatory headlines are all moving in tandem. It serves as a useful checklist for traders who need to stay abreast of rapid‑fire developments.</p><h2>Market Outlook</h2><p>Collectively, today’s headlines suggest a market entering a period of heightened risk awareness. The quantum‑upgrade debate could spur short‑term price pressure on Bitcoin as investors weigh the cost of potential protocol changes. Meanwhile, the confirmed SEC/CFTC leadership points to a regulatory environment that will likely become more assertive, especially on stablecoins and DeFi platforms. Security‑focused narratives—from North Korean exchange drains to bridge exploits—are reinforcing a premium on platforms that can demonstrably protect assets. In the near term, we expect modest downside pressure on risk‑on assets (altcoins, meme tokens) while Bitcoin may experience a “flight‑to‑security” rally if the community coalesces around a single quantum‑upgrade path.</p><h2>Key Takeaways</h2><ul><li>Bitcoin’s future security hinges on a consensus‑driven quantum‑upgrade; a split could trigger volatility.</li><li>U.S. regulatory clarity is improving, but stricter enforcement is imminent, especially for DeFi and stablecoins.</li><li>State‑sponsored actors are exploiting bridge and exchange weaknesses; real‑time monitoring and AI‑driven defenses are becoming essential.</li><li>AI advances are a double‑edged sword: they raise cybersecurity costs but also offer tools for better threat detection.</li><li>Corporate governance disputes can directly impact token prices, as seen with ONDO.</li><li>Privacy concerns around AML/KYC need balanced solutions to avoid exposing users to physical threats.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate — <em>Cointelegraph</em></li>\n<li>[2] Microsoft CEO warns AI risks tipping the scales in favor of hackers — <em>Cointelegraph</em></li>\n<li>[3] ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ — <em>The Block</em></li>\n<li>[4] Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million — <em>The Block</em></li>\n<li>[5] Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything — <em>Cointelegraph</em></li>\n<li>[6] Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’ — <em>The Block</em></li>\n<li>[7] North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months — <em>Decrypt</em></li>\n<li>[8] Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms — <em>The Block</em></li>\n<li>[9] How the fight against financial crime is helping criminals — <em>Cointelegraph</em></li>\n<li>[10] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "regulation",
+        "defi",
+        "security",
+        "market"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797829550/xeonbit24/posts/crypto-roundup-december-21-2026-at-1205-pm-ict-quantum-debates-regulatory-shakeu.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797829550/xeonbit24/posts/crypto-roundup-december-21-2026-at-1205-pm-ict-quantum-debates-regulatory-shakeu.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-21-2026-at-1205-pm-ict-quantum-debates-regulatory-shakeu",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 21, 2026 at 12:05 PM (ICT): Quantum debates, regulatory shake‑ups and high‑profile exploits shap"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+          "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+          "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+          "source": "The Block"
+        },
+        {
+          "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+          "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+          "source": "The Block"
+        },
+        {
+          "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+          "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+          "source": "The Block"
+        },
+        {
+          "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+          "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+          "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+          "source": "The Block"
+        },
+        {
+          "title": "How the fight against financial crime is helping criminals",
+          "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-21T05:05:51.268Z",
+      "slug": "crypto-roundup-december-21-2026-at-1205-pm-ict-quantum-debates-regulatory-shakeu"
+    },
+    {
       "id": "1797783987976",
       "title": "Crypto Roundup December 20, 2026 at 11:26 PM (ICT): North Korea’s rapid crypto drain, US regulator shake‑up, and quantum‑security race dominate headlines",
       "summary": "North Korea’s ability to siphon stolen stablecoins in minutes, the Senate’s confirmation of new SEC and CFTC commissioners, and a wave of quantum‑security developments are reshaping risk and regulatory narratives across the crypto ecosystem.",
@@ -38258,12 +38338,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/tech/2026/11/19/ethereum-block-builders-received-the-most-in-a-usd3-4-million-vault-hack-data-shows",
-    "https://cointelegraph.com/news/us-senators-genius-act-rules-favor-federal-stablecoin-issuers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/binance-hackers-stole-192-tokens-across-11-networks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/markets/2026/11/19/bitcoin-miner-that-sold-its-last-btc-warns-it-may-run-short-of-cash-for-usd1-2-billion-ai-deal",
-    "https://www.theblock.co/news/web3/2026-11-18-ledger-new-hardware-incidents-germany-uae-443530",
-    "https://decrypt.co/383655/bitcoin-enters-death-cross-anthropic-ipo",
     "https://www.theblock.co/news/regulation/2026-11-19-ripple-alderoty-elizabeth-warren-wont-set-crypto-policy-backs-durable-agency-rules-444105",
     "https://cointelegraph.com/news/ethereum-glamsterdam-could-slip-to-may-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/policy/2026/11/19/trump-s-democratic-sec-pick-suggests-tokenization-policy-deserves-full-rule-process",
@@ -38757,10 +38831,15 @@
     "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+    "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+    "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236"
   ],
   "publishedBatchKeys": [
-    "https://cointelegraph.com/magazine/metaplanet-equity-backlash-se-asia-crypto-funding-doubles-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/377928/senate-republicans-revised-clarity-act-draft",
     "https://www.coindesk.com/markets/2026/09/11/india-s-richest-state-is-exploring-tokenizing-its-own-assets-to-fund-new-infrastructure|https://decrypt.co/377959/blockstream-refuses-ransom-for-return-of-47m-in-bitcoin-from-liquid-hack-it-is-theft|https://www.coindesk.com/business/2026/09/11/metaplanet-cuts-executive-reward-pool-by-41-extinguishes-usd220-million-in-value",
     "https://www.coindesk.com/markets/2026/09/11/robinhood-ceo-says-companies-shouldn-t-get-veto-over-stock-tokens-in-amc-feud|https://decrypt.co/378094/cyberattacks-law-firms-stolen-documents-dark-web|https://www.theblock.co/news/business/2026-09-11-former-alameda-ceo-caroline-ellison-joins-nonprofit-charity-manifund-414310",
     "https://www.coindesk.com/opinion/2026/09/12/staked-ether-should-be-seen-as-the-benchmark-of-the-decentralized-economy|https://decrypt.co/377998/chatgpt-images-2-5-vs-nano-banana-2-review|https://www.coindesk.com/tech/2026/09/12/bitcoin-activity-passports-exposed-after-revolut-falls-for-fake-government-request",
@@ -38959,6 +39038,7 @@
     "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203|https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027|https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197|https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
     "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221|https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225|https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-    "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months|https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179|https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months|https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179|https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
   ]
 }
