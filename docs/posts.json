@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1797920621674",
+      "title": "Crypto Roundup December 22, 2026 at 01:23 PM (ICT): Bitcoin quantum upgrade debate, major legal rulings and institutional blockchain expansion",
+      "summary": "Bitcoin’s quantum‑upgrade caution, a $100 million BitGo ruling and JPMorgan’s blockchain deposit rollout dominate the day, while regulators clamp down on scams and cyber‑risk concerns rise across banks.",
+      "content": "<p>December 22, 2026 was a busy day for the crypto ecosystem, with high‑profile technical debates, significant legal outcomes, and growing institutional adoption shaping market sentiment. While Bitcoin’s price held steady, the broader narrative was defined by risk management – from quantum‑resistance upgrades to cyber‑security alerts – and by the continued push of traditional finance into blockchain solutions.</p><h2>1. Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more</h2><p>Michael Saylor, a vocal Bitcoin advocate, reminded the community that cracking Bitcoin’s private keys would take “four quadrillion years,” underscoring that the imminent quantum‑upgrade is not an emergency. His comment tempers the hype around post‑quantum cryptography, suggesting that miners and developers can focus on other priorities such as scaling and fee market reforms. In the same newsletter, an Ethereum “OG” transferred $152 million worth of ETH after a six‑year holding period, signaling confidence in Ethereum’s upcoming Shanghai‑type upgrades and the continued attractiveness of large‑scale ETH accumulation.</p><h2>2. BitGo wins $100 million ruling against Galaxy Digital over failed merger</h2><p>A Delaware judge ruled in favor of BitGo, awarding it $100 million after Galaxy Digital’s aborted merger attempt. The decision hinged on Galaxy’s alleged non‑compliance with SEC accounting guidance, highlighting the increasing scrutiny of crypto‑related M&A deals. The ruling not only reinforces the importance of transparent financial reporting but also sets a precedent for future merger disputes in the sector.</p><h2>3. JPMorgan extends blockchain deposit services to Japanese lenders</h2><p>JPMorgan announced the expansion of its Kinexys blockchain‑based deposit platform to Japanese financial institutions. This move deepens the bank’s foothold in Asia and showcases growing confidence in permissioned‑ledger solutions for cross‑border payments. By offering faster settlement and reduced correspondent‑bank fees, JPMorgan is positioning blockchain as a mainstream infrastructure layer for global finance.</p><h2>4. DOJ shuts down 48 websites allegedly tied to crypto Ponzi‑style scheme</h2><p>The U.S. Department of Justice’s Scam Center Strike Force took down 48 websites it alleges were used to defraud American investors in a crypto Ponzi operation. The action reflects heightened regulatory focus on illicit fundraising and underscores the need for investors to conduct thorough due diligence, especially when dealing with high‑yield promises.</p><h2>5. Bank cyber incidents double in Europe as ECB flags AI, crypto risks</h2><p>European banks reported a 100 % increase in cyber incidents, prompting the European Central Bank to warn that AI‑driven attacks and crypto‑related vulnerabilities are accelerating threat vectors. The ECB called for a dedicated EU cybersecurity authority, indicating that regulators view the convergence of AI and crypto as a systemic risk that must be managed collectively.</p><h2>6. Bangladesh banks begin restoring online services after cyberattack fears</h2><p>Dozens of Bangladeshi lenders temporarily suspended digital banking services as a precautionary measure against potential cyberattacks. While the central bank reported no confirmed breaches or financial losses, the incident highlights how emerging markets are increasingly vulnerable to digital threats, prompting banks to bolster their cyber‑defense postures.</p><h2>7. Bitcoin wallet provider Casa warns of phishing after customer data breach</h2><p>Casa disclosed a data breach that exposed email addresses and subscription details of its users. Although no sensitive personal data such as phone numbers or physical addresses were leaked, the incident serves as a reminder that even hardware‑wallet providers are not immune to phishing attacks. Users are urged to enable multi‑factor authentication and remain vigilant against suspicious communications.</p><h2>8. AI models cast doubt on agentic payments gaining traction in 2027</h2><p>Research from HashKey and Hong Kong academics questioned the projected demand for “agentic” or autonomous payments, suggesting that business adoption may be slower than anticipated due to unclear cost‑benefit dynamics. The study adds a note of caution for developers betting on AI‑driven payment automation as a near‑term growth driver.</p><h2>9. US Congress passes bill to ban prediction market bets on war, death</h2><p>The bipartisan DEATH BETS Act, now headed to the President’s desk, seeks to prohibit wagering on war outcomes and mortality events. While the legislation targets traditional prediction markets, its language could indirectly affect crypto‑based betting platforms, raising concerns about regulatory overreach and state‑tribal jurisdiction conflicts.</p><h2>10. Here’s what happened in crypto today</h2><p>Cointelegraph’s daily roundup compiled the day’s headlines, covering price movements, DeFi updates, and regulatory news. The piece serves as a useful reference but does not introduce new analysis beyond summarising the events listed above.</p><h2>Market Outlook</h2><p>Overall sentiment remains cautiously optimistic. Bitcoin’s price stability, combined with Saylor’s reassurance on quantum risks, suggests that short‑term technical anxieties are receding. However, the surge in cyber‑security incidents and regulatory crackdowns on scams inject a degree of risk aversion. Institutional players like JPMorgan are accelerating blockchain adoption, which could provide a steady demand floor for enterprise‑grade solutions, even as retail enthusiasm moderates.</p><p>Looking ahead to Q1 2027, we expect continued divergence between retail‑driven price volatility and institutional‑driven infrastructure growth. Watch for further guidance from the ECB on AI‑crypto cyber‑risk frameworks and for any legislative developments that could affect crypto‑based prediction markets.</p><h2>Key Takeaways</h2><ul><li>Quantum‑upgrade concerns for Bitcoin are being downplayed by leading advocates, reducing immediate technical pressure.</li><li>Legal clarity is improving, as seen in the BitGo‑Galaxy $100 M ruling, which may encourage more M&A activity.</li><li>Traditional finance is deepening its blockchain footprint, exemplified by JPMorgan’s expansion into Japan.</li><li>Regulators are intensifying actions against fraud and cyber‑threats, raising compliance costs for crypto firms.</li><li>AI‑driven payment innovations face skepticism; real‑world adoption may lag behind hype.</li></ul><p>Investors should balance exposure to high‑growth retail tokens with the stability offered by institutional blockchain services, while maintaining robust security hygiene.</p>\n<h2>Sources</h2>\n<ol>\n<li>[1] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[2] Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more — <em>The Block</em></li>\n<li>[3] BitGo wins $100M ruling against Galaxy Digital over failed merger — <em>Cointelegraph</em></li>\n<li>[4] Bitcoin wallet provider Casa warns of phishing after customer data breach — <em>Cointelegraph</em></li>\n<li>[5] Bangladesh banks begin restoring online services after cyberattack fears — <em>Cointelegraph</em></li>\n<li>[6] Bank cyber incidents double in Europe as ECB flags AI, crypto risks — <em>Cointelegraph</em></li>\n<li>[7] DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme — <em>The Block</em></li>\n<li>[8] US Congress passes bill to ban prediction market bets on war, death — <em>Cointelegraph</em></li>\n<li>[9] AI models cast doubt on agentic payments gaining traction in 2027 — <em>Cointelegraph</em></li>\n<li>[10] JPMorgan extends blockchain deposit services to Japanese lenders: Report — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "regulation",
+        "institutional",
+        "blockchain",
+        "market"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1797920621/xeonbit24/posts/crypto-roundup-december-22-2026-at-0123-pm-ict-bitcoin-quantum-upgrade-debate-ma.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1797920621/xeonbit24/posts/crypto-roundup-december-22-2026-at-0123-pm-ict-bitcoin-quantum-upgrade-debate-ma.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-22-2026-at-0123-pm-ict-bitcoin-quantum-upgrade-debate-ma",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 22, 2026 at 01:23 PM (ICT): Bitcoin quantum upgrade debate, major legal rulings and institutiona"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+          "source": "The Block"
+        },
+        {
+          "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+          "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+          "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+          "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+          "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+          "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+          "source": "The Block"
+        },
+        {
+          "title": "US Congress passes bill to ban prediction market bets on war, death",
+          "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+          "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+          "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-22T06:23:41.674Z",
+      "slug": "crypto-roundup-december-22-2026-at-0123-pm-ict-bitcoin-quantum-upgrade-debate-ma"
+    },
+    {
       "id": "1797885017761",
       "title": "Crypto Roundup December 21, 2026 at 03:30 AM (ICT): Solana risk ratings, Bitmine’s ETH push, Bitcoin dip amid geopolitical tension",
       "summary": "Bitcoin slid toward $45K as Iran‑US tensions spiked oil prices, while Bitmine’s relentless ETH buying hit the 5% supply milestone. Meanwhile, BlackRock and VanEck’s Solana token funds earned top risk scores, and regulators in Hong Kong tightened broker safeguards, underscoring a market caught between institutional confidence and security concerns.",
@@ -38419,15 +38500,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/markets/2026/11/20/here-s-what-s-crashing-gold-and-likely-weighing-on-bitcoin-too",
-    "https://www.coindesk.com/markets/2026/11/20/crypto-traders-have-anthropic-trading-below-its-first-nasdaq-close-on-hyperliquid",
-    "https://www.theblock.co/newsletters/the-daily/2026-11-20-cftc-chair-hyperliquid-ripple-clo-elizabeth-warren-crypto-policy-more-news-444143",
-    "https://www.coindesk.com/markets/2026/11/20/this-bitcoin-miner-sold-267-btc-to-clear-usd22-million-debt-it-still-may-not-survive",
-    "https://www.coindesk.com/markets/2026/11/20/big-money-bought-a-net-usd4-billion-of-bitcoin-funds-in-q3-ending-9-months-of-selling",
-    "https://www.coindesk.com/tech/2026/11/20/ethereum-s-next-big-upgrade-is-pushed-into-2027-by-apps-it-would-break",
-    "https://www.coindesk.com/markets/2026/11/20/vaneck-drops-gemini-as-custodian-of-its-bitcoin-ether-and-sol-etfs",
-    "https://www.theblock.co/news/business/2026-11-19-coinbase-backs-cftc-prediction-markets-444152",
-    "https://decrypt.co/383737/cathie-wood-bets-91m-anthropic-ipo-paring-crypto-exposure",
     "https://cointelegraph.com/news/sky-protocol-sees-2b-in-stablecoin-withdrawals-disputes-illicit-fund-claims?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/markets/2026-11-20-binance-hack-laundering-ramps-up-149-million-bitcoin-mixed-coinjoins-elliptic-444758",
     "https://www.theblock.co/news/markets/2026-11-20-jpmorgan-bitcoin-price-correction-gap-86000-production-cost-444763",
@@ -38918,10 +38990,18 @@
     "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
     "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-    "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310"
+    "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+    "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+    "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+    "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/markets/2026/09/11/robinhood-ceo-says-companies-shouldn-t-get-veto-over-stock-tokens-in-amc-feud|https://decrypt.co/378094/cyberattacks-law-firms-stolen-documents-dark-web|https://www.theblock.co/news/business/2026-09-11-former-alameda-ceo-caroline-ellison-joins-nonprofit-charity-manifund-414310",
     "https://www.coindesk.com/opinion/2026/09/12/staked-ether-should-be-seen-as-the-benchmark-of-the-decentralized-economy|https://decrypt.co/377998/chatgpt-images-2-5-vs-nano-banana-2-review|https://www.coindesk.com/tech/2026/09/12/bitcoin-activity-passports-exposed-after-revolut-falls-for-fake-government-request",
     "https://www.theblock.co/news/markets/2026-09-12-cryptoquant-bitcoin-resistance-support-levels-414519|https://www.coindesk.com/markets/2026/09/12/openai-ipo-won-t-happen-this-year-says-sam-altman|https://www.coindesk.com/business/2026/09/12/bitcoin-suisse-plans-to-cut-up-to-half-its-swiss-jobs-as-it-shifts-work-abroad",
     "https://decrypt.co/378103/ai-agents-spending-money-research|https://www.coindesk.com/markets/2026/09/13/fed-rate-hike-is-about-wall-street-not-inflation-says-economist|https://www.coindesk.com/business/2026/09/13/circle-s-usd400m-tazapay-deal-buys-emerging-market-links-that-take-years-to-build",
@@ -39120,6 +39200,7 @@
     "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221|https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225|https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
     "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months|https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179|https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
-    "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026|https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026|https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446|https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
