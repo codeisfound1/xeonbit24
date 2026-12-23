@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1798004577703",
+      "title": "Crypto Roundup December 23, 2026 at 12:42 PM (ICT): AI threats, post‑quantum push, and market shifts",
+      "summary": "AI‑driven hacking scares governments, while US lawmakers press for post‑quantum security across finance. Zcash rockets on Anthropic research, and exchanges grapple with security and liquidity pressures, setting a cautious tone for the market.",
+      "content": "<p>The crypto ecosystem entered the holiday week under a cloud of heightened security concerns and regulatory pressure. AI‑enabled hackers prompted several governments to restrict online services, while U.S. legislators urged the entire financial sector—including crypto firms—to adopt post‑quantum cryptography. Market reactions were mixed: privacy‑focused Zcash surged on positive post‑quantum research, whereas exchanges like Paribu faced operational setbacks. At the same time, institutional players such as Gemini and Nomura reshaped their strategies, and stablecoin reserve rules tightened, hinting at a more regulated but still volatile landscape.</p>\n<h2>1. Governments take services offline as AI hackers threaten Christmas</h2>\n<p>Australia, Switzerland and Japan temporarily limited access to certain online platforms, citing fears that AI‑powered attackers could exploit reduced staffing over the holiday period. The move underscores a growing recognition that AI can accelerate traditional cyber‑threats, prompting governments to adopt pre‑emptive shutdowns to protect critical infrastructure. While the restrictions were short‑lived, they highlight the need for robust, AI‑aware security frameworks across both public and private sectors.</p>\n<h2>2. US lawmakers urge crypto, banks to go post‑quantum in ‘no‑fail mission’</h2>\n<p>A bipartisan letter was sent to 48 financial‑industry groups, including major crypto consortia, demanding a transition to post‑quantum cryptographic standards. The urgency stems from rapid advances in AI‑driven cryptanalysis that could render current elliptic‑curve algorithms vulnerable. Although the timeline remains undefined, the political pressure signals that regulators will soon enforce quantum‑resistant protocols, potentially driving a wave of infrastructure upgrades and new compliance costs for crypto firms.</p>\n<h2>3. Zcash surges 25%, bitcoin edges higher after Anthropic publishes post‑quantum research notes</h2>\n<p>Anthropic’s release of experimental post‑quantum ledgers sparked a 25% rally in Zcash, a privacy‑focused coin that already employs zero‑knowledge proofs. Investors interpreted the research as validation that Zcash’s cryptography could withstand future quantum attacks, boosting confidence in its long‑term security. Bitcoin also nudged upward, reflecting broader market optimism that leading assets may be insulated from quantum risk if the industry adopts similar upgrades.</p>\n<h2>4. Crypto exchange Paribu halts withdrawals after hot wallet incident</h2>\n<p>Turkey’s Paribu suspended withdrawals following a hot‑wallet breach, though the founder assured users that the majority of funds remain in cold storage. The incident reignited concerns about exchange liquidity and custodial risk, especially as regulators worldwide scrutinize hot‑wallet practices. Paribu’s swift response and transparent communication helped limit panic, but the episode serves as a reminder that even well‑capitalized platforms are vulnerable to operational lapses.</p>\n<h2>5. Gemini expands prediction market business as crypto trading slows</h2>\n<p>Gemini announced the launch of its own derivatives clearinghouse, set to serve an external exchange in January. The move diversifies revenue amid a slowdown in spot trading volumes, and replaces a Polymarket‑owned clearing provider. By building in‑house infrastructure, Gemini aims to capture more of the growing prediction‑market segment, which benefits from lower latency and tighter compliance controls.</p>\n<h2>6. Nomura’s crypto trading freeze sends staff to padel courts: Report</h2>\n<p>Japanese investment bank Nomura halted crypto trading at its Laser Digital unit after multimillion‑dollar losses in late 2025. Employees reportedly shifted to recreational activities like padel while the firm evaluates a potential sale of the unit. The freeze illustrates the lingering risk aversion among traditional financial institutions, even as they explore digital‑asset services.</p>\n<h2>7. VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout</h2>\n<p>VanEck launched a tokenized money‑market fund designed to meet the upcoming U.S. GENIUS Act reserve requirements for stablecoin issuers. The fund limits holdings to assets deemed eligible under the new rules, providing a compliant liquidity source for stablecoins. This initiative positions VanEck as a key infrastructure provider in a market where regulatory clarity on reserves is becoming a decisive competitive factor.</p>\n<h2>8. CoinDesk sale talk surfaces 3 years after Bullish takeover</h2>\n<p>Three years after Bullish’s $4.2 billion acquisition of CoinDesk, the news outlet is reportedly exploring a sale amid cost‑cutting measures and a push toward paid subscriptions. The added debt from the Equiniti acquisition has pressured the business to find new revenue streams, reflecting broader challenges faced by crypto media in a maturing industry.</p>\n<h2>9. Five of the Best‑Performing Crypto Stocks of 2026</h2>\n<p>Despite a prolonged crypto winter, several publicly traded crypto‑related firms posted strong gains, driven by AI partnerships, alternative crypto investments, and new business models. Companies that diversified into AI‑enabled services or secured stablecoin infrastructure contracts outperformed, underscoring the importance of cross‑sector innovation for shareholder value.</p>\n<h2>10. Here’s what happened in crypto today</h2>\n<p>The daily roundup highlighted price movements, regulatory updates, and DeFi developments that shaped the market on December 22. While not a headline story, the compilation reinforces the fast‑moving nature of crypto news and the need for investors to stay informed across multiple fronts.</p>\n<h2>Market Outlook</h2>\n<p>Security concerns dominate the short‑term narrative, with AI‑driven threats and the looming quantum era prompting both governments and industry players to act. Regulatory momentum, especially in the United States, is likely to accelerate the adoption of post‑quantum standards, adding compliance costs but also creating opportunities for firms offering quantum‑resistant solutions. Market sentiment remains cautiously optimistic; Zcash’s rally shows that positive technical developments can still spark price gains, while exchange‑related incidents keep risk‑aversion high. Institutional participation may stay muted until clear, enforceable guidelines emerge, but diversification into prediction markets and compliant stablecoin reserves suggests a gradual shift toward more resilient business models.</p>\n<h2>Key Takeaways</h2>\n<p>• AI‑enabled cyber threats are prompting pre‑emptive government actions and heightened security spending.<br>• Post‑quantum cryptography is moving from academic research to regulatory requirement, affecting crypto and traditional finance alike.<br>• Privacy coins like Zcash can benefit sharply from favorable technical news.<br>• Exchange operational risk remains a focal point; robust custodial practices are essential.<br>• Diversification into prediction markets, stablecoin infrastructure, and AI‑related services offers a path to growth amid a volatile trading environment.</p>\n<h2>Sources</h2>\n<ol>\n<li>[1] Governments take services offline as AI hackers threaten Christmas — <em>Cointelegraph</em></li>\n<li>[2] US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’ — <em>Cointelegraph</em></li>\n<li>[3] Crypto exchange Paribu halts withdrawals after hot wallet incident — <em>Cointelegraph</em></li>\n<li>[4] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[5] Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes — <em>The Block</em></li>\n<li>[6] Gemini expands prediction market business as crypto trading slows — <em>Cointelegraph</em></li>\n<li>[7] Nomura’s crypto trading freeze sends staff to padel courts: Report — <em>Cointelegraph</em></li>\n<li>[8] CoinDesk sale talk surfaces 3 years after Bullish takeover — <em>Cointelegraph</em></li>\n<li>[9] VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout — <em>Cointelegraph</em></li>\n<li>[10] Five of the Best-Performing Crypto Stocks of 2026 — <em>Decrypt</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "zcash",
+        "post-quantum",
+        "crypto stocks",
+        "regulation",
+        "exchange"
+      ],
+      "readTime": 9,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1798004577/xeonbit24/posts/crypto-roundup-december-23-2026-at-1242-pm-ict-ai-threats-postquantum-push-and-m.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1798004577/xeonbit24/posts/crypto-roundup-december-23-2026-at-1242-pm-ict-ai-threats-postquantum-push-and-m.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-23-2026-at-1242-pm-ict-ai-threats-postquantum-push-and-m",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 23, 2026 at 12:42 PM (ICT): AI threats, post‑quantum push, and market shifts"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Governments take services offline as AI hackers threaten Christmas",
+          "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+          "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+          "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+          "source": "The Block"
+        },
+        {
+          "title": "Gemini expands prediction market business as crypto trading slows",
+          "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+          "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+          "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+          "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Five of the Best-Performing Crypto Stocks of 2026",
+          "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+          "source": "Decrypt"
+        }
+      ],
+      "publishedAt": "2026-12-23T05:42:57.703Z",
+      "slug": "crypto-roundup-december-23-2026-at-1242-pm-ict-ai-threats-postquantum-push-and-m"
+    },
+    {
       "id": "1797963946400",
       "title": "Crypto Roundup December 22, 2026 at 01:25 AM (ICT): Bitcoin steadies, Circle backs derivatives, AI emerges",
       "summary": "Bitcoin hovers near $45K amid chip‑stock weakness while Circle pours $300 M into a new derivatives platform. Meanwhile, regulator clashes and the rise of agentic AI signal shifting dynamics across the crypto ecosystem.",
@@ -38581,15 +38662,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/markets/2026/11/21/bitcoin-nodes-could-be-stalled-by-repeating-one-id-50-000-times-ai-found-the-bug",
-    "https://www.coindesk.com/markets/2026/11/21/xrp-falls-10-as-long-bets-unwind-and-etf-assets-slip-below-usd1-billion",
-    "https://cointelegraph.com/news/hong-kong-crypto-custody-advisory-licensing-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/newsletters/the-daily/2026-11-20-jpmorgan-bitcoin-price-drop-miners-senate-passes-death-bets-act-more-crypto-news-444786",
-    "https://www.coindesk.com/markets/2026/11/21/bitcoin-tanks-below-usd57-000-for-the-first-time-in-two-years-and-its-not-alone",
-    "https://www.coindesk.com/policy/2026/11/20/kalshi-races-to-get-ahead-of-new-york-order-that-could-shut-down-exchange",
-    "https://www.coindesk.com/business/2026/11/20/fairmint-plans-tokenized-stock-venue-on-canton-ethereum-under-sec-experiment",
-    "https://www.theblock.co/news/business/2026-11-20-dcgs-zcash-miner-fortitude-clears-vote-nasdaq-listing-zec-retreats-all-time-high-444784",
-    "https://decrypt.co/383747/claude-historic-math-breakthrough-anthropic-ipo",
     "https://decrypt.co/383744/nvidia-shares-sink-52-week-low-sec-probing-accounting",
     "https://decrypt.co/383756/gta-6-leaker-dangles-pc-port-15-million-crypto-pump",
     "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open",
@@ -39080,10 +39152,18 @@
     "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
     "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what"
+    "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+    "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+    "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026"
   ],
   "publishedBatchKeys": [
-    "https://www.theblock.co/news/markets/2026-09-12-cryptoquant-bitcoin-resistance-support-levels-414519|https://www.coindesk.com/markets/2026/09/12/openai-ipo-won-t-happen-this-year-says-sam-altman|https://www.coindesk.com/business/2026/09/12/bitcoin-suisse-plans-to-cut-up-to-half-its-swiss-jobs-as-it-shifts-work-abroad",
     "https://decrypt.co/378103/ai-agents-spending-money-research|https://www.coindesk.com/markets/2026/09/13/fed-rate-hike-is-about-wall-street-not-inflation-says-economist|https://www.coindesk.com/business/2026/09/13/circle-s-usd400m-tazapay-deal-buys-emerging-market-links-that-take-years-to-build",
     "https://www.theblock.co/news/regulation/2026-09-14-senate-republicans-release-final-clarity-act-draft-414575|https://cointelegraph.com/news/us-republicans-send-final-clarity-act-offer-to-democrats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/revolut-attackers-threaten-daily-customer-data-leaks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/sp-global-leads-110m-kaiko-funding-round-as-wall-street-eyes-tokenized-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/378132/bitmine-adds-68-million-ethereum|https://www.coindesk.com/policy/2026/09/14/bipartisan-group-of-state-attorneys-general-oppose-clarity-act-over-federal-preemption-worry",
@@ -39282,6 +39362,7 @@
     "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
     "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026|https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446|https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai|https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593"
+    "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai|https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+    "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
