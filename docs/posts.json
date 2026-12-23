@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1798050000057",
+      "title": "Crypto Roundup December 23, 2026 at 01:19 AM (ICT): Ukraine regulation, Bitcoin rally, and Ethereum innovation",
+      "summary": "Regulatory moves in Ukraine and the U.S. dominate the headlines, while Bitcoin steadies near $47K and Ethereum experiments with AI and post‑quantum upgrades. The market shows resilience amid policy shifts and technical breakthroughs.",
+      "content": "<p>December 23, 2026 brings a mixed bag of policy announcements, technical experiments, and short‑term price spikes that together shape the next week of crypto activity. From Kyiv’s new crypto law to the U.S. OCC’s stablecoin review, regulators are tightening frameworks just as the industry pushes forward with AI‑driven upgrades and quantum‑resistant consensus. Bitcoin hovers near $47,000, buoyed by U.S. inflation data that fuels expectations of a Federal Reserve rate hike, while Ethereum’s research labs test AI models and post‑quantum signatures. Smaller but notable stories—Zcash’s cryptographic praise, tokenized stock swaps, and a meme‑coin “situation room”—add texture to an already dynamic market.</p>\n<h2>1. Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits</h2>\n<p>Ukraine’s president, Volodymyr Zelenskyy, signed a comprehensive crypto‑regulation bill that will take effect in July 2027. The law mandates licensing for exchanges, custodians, and wallet providers, and introduces a clear tax regime: capital gains on crypto are taxed at the same rate as other financial assets. The move aims to attract foreign investment by providing legal certainty, while also curbing illicit activity. For Ukrainian users, the immediate impact is modest—most businesses have a transition period—but the long‑term effect could be a surge in on‑ramps and a stronger DeFi ecosystem centered in Eastern Europe.</p>\n<h2>2. Bitcoin trades near $47K as US inflation fuels rate hike expectations</h2>\n<p>Bitcoin steadied around $47,000 after U.S. core inflation data showed a slight uptick, pushing market participants to price an 85% probability of a Federal Reserve rate hike in January. The anticipation of tighter monetary policy traditionally supports Bitcoin as a hedge against fiat depreciation. However, the December outflow of $2 billion from spot Bitcoin ETFs signals short‑term profit‑taking, especially among institutional investors who may be rebalancing ahead of higher rates. The net effect is a modest bullish bias, but volatility remains elevated as traders watch both inflation reports and the upcoming Fed meeting.</p>\n<h2>3. OCC weighs easing stablecoin rules ahead of GENIUS Act rollout</h2>\n<p>The U.S. Office of the Comptroller of the Currency (OCC) is reviewing its back‑stop requirements for stablecoin issuers in light of the forthcoming GENIUS Act, slated for January 2027. The proposed easing would allow banks to hold a smaller reserve of high‑quality liquid assets while still meeting solvency standards. Proponents argue this will lower costs for stablecoin issuers and expand access to regulated banking services. Critics warn that reduced buffers could amplify systemic risk if a major stablecoin faces a run. The decision will be a bellwether for how tightly U.S. regulators will tie stablecoins to the traditional banking system.</p>\n<h2>4. Ethereum Foundation tests whether AI can handle the network’s future upgrades</h2>\n<p>The Ethereum Foundation conducted a large‑scale experiment, evaluating 17 artificial‑intelligence models across five major client implementations (Geth, Nethermind, Besu, Erigon, and Lodestar). The AI systems were tasked with simulating consensus upgrades, detecting edge‑case bugs, and proposing code patches. Early results show that AI can identify subtle protocol‑level inconsistencies faster than human auditors, but the models still struggle with nuanced economic incentives embedded in the code. If refined, AI could become a standard part of Ethereum’s upgrade pipeline, shortening development cycles and reducing the risk of hard‑fork failures.</p>\n<h2>5. Ethereum devs back PQ Orbit for post‑quantum consensus upgrade</h2>\n<p>In a parallel effort to future‑proof the network, Ethereum core developers are endorsing the PQ Orbit proposal, which introduces quantum‑resistant validator signatures based on lattice‑based cryptography. While the upgrade promises long‑term security against quantum computers, it may increase reward variance for smaller validators because the new signature scheme is computationally heavier. The trade‑off reflects a broader industry debate: balancing cutting‑edge security with decentralization. If implemented, Ethereum would become one of the first major blockchains to adopt post‑quantum safeguards, potentially setting a new industry standard.</p>\n<h2>6. Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'</h2>\n<p>Claude, a leading cryptography researcher, praised Zcash for its advanced zero‑knowledge proofs, dubbing it “the most sophisticated cryptography ever deployed on a public blockchain.” The endorsement sparked a double‑digit price rally for ZEC, briefly lifting it above $150. The surge illustrates how technical accolades can translate into market momentum, especially for privacy‑focused assets that often sit on the periphery of mainstream attention.</p>\n<h2>7. From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works</h2>\n<p>Decrypt dissected the mechanics behind tokenized stock swaps, revealing why the on‑chain quote can diverge from the quoted price on traditional exchanges. The process involves three actors: the issuer (who creates the token), the solver (a decentralized market maker that matches supply and demand), and the wallet (which holds the token). Fees, latency, and regulatory constraints can cause slippage, especially during volatile market periods. Understanding these nuances is crucial for investors who seek to bridge traditional equities with blockchain‑based assets.</p>\n<h2>8. Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room</h2>\n<p>Decrypt partnered with Phantom to launch a live “Meme Coin Situation Room,” tracking price action across Solana, Robinhood Chain, and Arc. The dashboard aggregates real‑time volume, launch schedules, and capital flows, offering a transparent view of the meme‑coin frenzy that often erupts on low‑cost L1s. While the space remains speculative, the tool provides data‑driven insights that could help traders avoid pump‑and‑dump traps and identify genuine community‑driven projects.</p>\n<h2>9. UAE investor exits 49% WLFI stake ahead of US probes: Report</h2>\n<p>A UAE royal‑backed investor has transferred its 49% stake in World Liberty Financial (WLFI) to a U.S. charitable trust, following a $500 million agreement made in 2025. The move appears designed to distance the investor from an impending U.S. regulatory probe into WLFI’s tokenized securities platform. While the transaction may mitigate legal exposure, it also underscores the growing scrutiny of cross‑border crypto‑linked financial entities and the importance of transparent ownership structures.</p>\n<h2>10. Bitcoin’s Attention Vacuum</h2>\n<p>The Block’s data‑driven newsletter highlighted a surge in prediction‑market activity in 2026, with combined trading volume across Kalshi, Polymarket, and Polymarket US exceeding $600 billion through November. The “attention vacuum” refers to the phenomenon where investors allocate capital to short‑term speculative bets rather than long‑term holdings like Bitcoin. This shift can dilute Bitcoin’s price discovery power and increase short‑term volatility, suggesting that market participants are diversifying attention across newer, high‑frequency prediction platforms.</p>\n<h2>Market Outlook</h2>\n<p>Regulatory clarity is emerging as the dominant macro theme. Ukraine’s licensing regime and the OCC’s stablecoin review signal that governments are moving from ad‑hoc enforcement to structured frameworks. Such certainty typically encourages institutional inflows, yet the specifics—especially around reserve requirements—will dictate the speed of adoption. On the technical front, Ethereum’s AI testing and post‑quantum upgrade illustrate a proactive approach to scalability and security, positioning the network for sustained leadership. Bitcoin’s price resilience near $47 K, buoyed by inflation‑driven rate‑hike expectations, suggests a short‑term bullish bias, but ETF outflows remind investors that capital can shift quickly.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Regulatory moves in Ukraine and the U.S. are likely to increase on‑ramps for crypto businesses, but the exact design of stablecoin back‑stop rules will be critical.</li><li>Bitcoin remains sensitive to macro‑economic data; inflation‑linked rate‑hike expectations are currently supportive.</li><li>Ethereum is experimenting with AI and quantum‑resistant cryptography, signaling a focus on long‑term resilience and faster upgrade cycles.</li><li>Privacy assets like Zcash can experience rapid price spikes from technical endorsements.</li><li>Tokenized securities and meme‑coin ecosystems continue to mature, but they bring new compliance and volatility challenges.</li><li>Prediction‑market volume growth may dilute attention from traditional stores of value, adding a layer of short‑term price pressure on Bitcoin.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits — <em>Cointelegraph</em></li>\n<li>[2] Bitcoin trades near $47K as US inflation fuels rate hike expectations — <em>Cointelegraph</em></li>\n<li>[3] Bitcoin’s Attention Vacuum — <em>The Block</em></li>\n<li>[4] OCC weighs easing stablecoin rules ahead of GENIUS Act rollout — <em>Cointelegraph</em></li>\n<li>[5] Ethereum Foundation tests whether AI can handle the network’s future upgrades — <em>The Block</em></li>\n<li>[6] From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works — <em>Decrypt</em></li>\n<li>[7] Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever' — <em>Decrypt</em></li>\n<li>[8] UAE investor exits 49% WLFI stake ahead of US probes: Report — <em>Cointelegraph</em></li>\n<li>[9] Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room — <em>Decrypt</em></li>\n<li>[10] Ethereum devs back PQ Orbit for post-quantum consensus upgrade — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "stablecoins",
+        "regulation",
+        "market",
+        "defi"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1798049999/xeonbit24/posts/crypto-roundup-december-23-2026-at-0119-am-ict-ukraine-regulation-bitcoin-rally-.png",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1798049999/xeonbit24/posts/crypto-roundup-december-23-2026-at-0119-am-ict-ukraine-regulation-bitcoin-rally-.png",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-23-2026-at-0119-am-ict-ukraine-regulation-bitcoin-rally-",
+        "width": 1264,
+        "height": 848,
+        "format": "png",
+        "alt": "Crypto Roundup December 23, 2026 at 01:19 AM (ICT): Ukraine regulation, Bitcoin rally, and Ethereum innovation"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+          "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+          "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin’s Attention Vacuum",
+          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+          "source": "The Block"
+        },
+        {
+          "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+          "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+          "source": "The Block"
+        },
+        {
+          "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+          "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+          "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+          "source": "Decrypt"
+        },
+        {
+          "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+          "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+          "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+          "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-23T18:20:00.057Z",
+      "slug": "crypto-roundup-december-23-2026-at-0119-am-ict-ukraine-regulation-bitcoin-rally-"
+    },
+    {
       "id": "1798004577703",
       "title": "Crypto Roundup December 23, 2026 at 12:42 PM (ICT): AI threats, post‑quantum push, and market shifts",
       "summary": "AI‑driven hacking scares governments, while US lawmakers press for post‑quantum security across finance. Zcash rockets on Anthropic research, and exchanges grapple with security and liquidity pressures, setting a cautious tone for the market.",
@@ -38662,16 +38743,6 @@
     }
   ],
   "publishedUrls": [
-    "https://decrypt.co/383744/nvidia-shares-sink-52-week-low-sec-probing-accounting",
-    "https://decrypt.co/383756/gta-6-leaker-dangles-pc-port-15-million-crypto-pump",
-    "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open",
-    "https://decrypt.co/383752/fraudsters-fake-crypto-exchanges-steal-37-million-sec",
-    "https://www.coindesk.com/business/2026/11/21/cross-chain-protocol-chainflip-s-flip-tanks-30-after-suspected-usd4-86-million-vault-drain",
-    "https://decrypt.co/383750/signal-os-level-ai-existential-threat-blocks-screenshots",
-    "https://www.theblock.co/news/defi/2026-11-21-chainflips-flip-drops-34-after-attacker-drains-4-86-million-from-vault-with-suspected-key-compromise-444804",
-    "https://decrypt.co/383754/ai-bubble-finally-popping-nvidia-crashes-48-wall-street-alarm",
-    "https://www.coindesk.com/markets/2026/11/21/ether-treasury-firm-btcs-warns-sec-its-usd54-million-aave-loan-could-be-liquidated",
-    "https://cointelegraph.com/news/ecb-tokenized-deposits-securities-experiments-appia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/chainflip-12m-crypto-hack-10-percent-bounty?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/news/regulation/2026-11-21-kalshi-faces-monday-hearing-on-new-york-order-it-says-would-shut-down-its-exchange-nationwide-444813",
     "https://www.theblock.co/news/defi/2026-11-21-cyber-investigating-suspected-1-million-bridge-exploit-as-upbit-bithumb-freeze-transfers-444810",
@@ -39161,10 +39232,19 @@
     "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026"
+    "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+    "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+    "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+    "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+    "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+    "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+    "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/378103/ai-agents-spending-money-research|https://www.coindesk.com/markets/2026/09/13/fed-rate-hike-is-about-wall-street-not-inflation-says-economist|https://www.coindesk.com/business/2026/09/13/circle-s-usd400m-tazapay-deal-buys-emerging-market-links-that-take-years-to-build",
     "https://www.theblock.co/news/regulation/2026-09-14-senate-republicans-release-final-clarity-act-draft-414575|https://cointelegraph.com/news/us-republicans-send-final-clarity-act-offer-to-democrats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/revolut-attackers-threaten-daily-customer-data-leaks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/sp-global-leads-110m-kaiko-funding-round-as-wall-street-eyes-tokenized-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/378132/bitmine-adds-68-million-ethereum|https://www.coindesk.com/policy/2026/09/14/bipartisan-group-of-state-attorneys-general-oppose-clarity-act-over-federal-preemption-worry",
     "https://www.coindesk.com/tech/2026/09/15/solana-transactions-just-got-more-than-3-times-bigger-giving-an-edge-over-ethereum|https://cointelegraph.com/news/coinex-cease-operation-citing-significant-crypto-contraction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/policy/2026/09/15/democrats-send-counteroffer-to-republicans-over-clarity-act-provisions",
@@ -39363,6 +39443,7 @@
     "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026|https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446|https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai|https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-    "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563"
   ]
 }
