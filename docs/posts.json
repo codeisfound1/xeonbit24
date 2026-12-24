@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1798135168179",
+      "title": "Crypto Roundup December 24, 2026 at 12:59 AM (ICT): Exploits, ETF Flows, and Regulatory Shifts",
+      "summary": "The crypto market saw a mix of security scares, strong alt‑coin ETF inflows, and decisive regulatory moves across Asia and the United States. Bitcoin hovered near $50,000 while Solana delivered a major technical upgrade, setting the tone for the year’s market dynamics.",
+      "content": "<p>December 24, 2026 was a busy day for the crypto ecosystem. From a multi‑million‑dollar exploit on the Butter Network to record‑breaking inflows into XRP and SOL‑based ETFs, the headlines reflected both the sector’s growing pains and its increasing institutional maturity. Meanwhile, regulators in Asia and the United States took concrete steps that could shape the next wave of stablecoin and tokenized‑asset adoption. Below we break down each story, explain why it matters, and synthesize the broader market implications.</p>\n<h2>1. Butter Network urges users to revoke token approvals as exploit losses top $3 million</h2>\n<p>The Butter Network, a DeFi lending platform that gained traction for its low‑fee token swaps, suffered a smart‑contract exploit that siphoned roughly <strong>$3.2 million</strong> from user wallets. The attack leveraged stale token approvals—permissions that let a contract move a user’s tokens without further consent. In response, the project’s team issued an urgent advisory for users to revoke all existing approvals via tools like <em>Etherscan</em> or <em>Revoke.cash</em>. While the absolute dollar loss is modest compared to earlier DeFi hacks, the incident underscores the persistent risk of over‑approved contracts, especially as users increasingly interact with multiple dApps through single‑sign‑on wallets.</p>\n<h2>2. XRP and SOL dominate alt‑coin ETF flows in 2026 as ZEC, HYPE emerge as new contenders</h2>\n<p>Data from The Block shows that alt‑coin exchange‑traded funds (ETFs) continued to attract fresh capital in 2026, with <strong>XRP</strong> and <strong>Solana (SOL)</strong> accounting for over 60 % of total inflows. The surge is driven by institutional investors seeking exposure to high‑throughput blockchains without the custody headaches of direct token ownership. Newer products tracking <em>Zcash (ZEC)</em> and the meme‑driven <em>HYPE</em> token also saw notable demand, indicating a broadening appetite for diversified crypto exposure. The trend reinforces the role of regulated vehicles as the primary gateway for traditional finance to enter the crypto space.</p>\n<h2>3. One Token Is a Third of Tokenized Commodities</h2>\n<p>The SEC’s recent staff guidance clarified that a single security can exist simultaneously as a traditional share and as a blockchain‑based token, with investors free to switch between the two forms. This “dual‑class” approach, highlighted in the \"One Share, Two Formats\" memo, could accelerate tokenization of commodities such as gold, oil, and agricultural products. By allowing seamless conversion, issuers can tap both legacy capital markets and the fast‑moving crypto ecosystem, potentially unlocking liquidity that has been fragmented across separate registries.</p>\n<h2>4. Bitcoin nears $50 K as global tensions ease, but Christmas rally faces risks</h2>\n<p>Bitcoin rallied to just under $50,000 after a week of easing geopolitical tensions in Eastern Europe and the Middle East. The price lift was aided by a modest uptick in spot ETF demand, but analysts warn that the holiday season typically brings lower trading volumes, which could make the rally vulnerable to sudden reversals. Additionally, the lack of fresh institutional inflows—partly due to lingering uncertainty around the upcoming U.S. stablecoin rules—means the upside may be capped unless macro‑economic data improves further.</p>\n<h2>5. Decrypt's Top 10 WTF Moments in Crypto and Tech 2026</h2>\n<p>Decrypt’s year‑end roundup highlighted ten headline‑grabbing events, from a $43 billion Bitcoin giveaway to AI agents forming religious sects. While many of the moments were sensational, they collectively illustrate the sector’s cultural volatility and the growing intersection of crypto with AI, entertainment, and mainstream media. For investors, the takeaway is clear: public perception can swing wildly, and projects that manage narrative risk will have a competitive edge.</p>\n<h2>6. The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market</h2>\n<p>Solana delivered its most significant upgrade to date, boosting transaction throughput to over 200,000 TPS and reducing finality times to sub‑second levels. The network also secured a partnership with Western Union, enabling cross‑border fiat‑to‑crypto transfers on Solana’s high‑speed layer. Despite these technical wins, SOL’s price still lagged behind broader market gains, reflecting the “brutal” crypto downturn that has weighed on most assets this year.</p>\n<h2>7. Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage</h2>\n<p>Major Asian economies—including Singapore, Japan, and South Korea—rolled out clearer frameworks for stablecoin issuance and custody. The regulatory clarity has encouraged banks and fintech firms to experiment with on‑ramp services, positioning stablecoins as the preferred bridge for cross‑border payments in the region. Analysts see this as a catalyst for deeper institutional adoption, especially as Asian trade volumes continue to outpace those of the West.</p>\n<h2>8. Here’s what happened in crypto today</h2>\n<p>Cointelegraph’s daily briefing summarized the day’s market movers: Bitcoin’s near‑$50 K level, the Butter Network exploit, and the launch of Sberbank’s crypto trading platform. While the roundup itself is not a headline, its aggregation of multiple micro‑events highlights the fragmented nature of crypto news—where dozens of small stories can collectively influence sentiment.</p>\n<h2>9. Russia’s largest bank Sberbank rolls out crypto trading</h2>\n<p>Sberbank, Russia’s biggest commercial bank, integrated Bitcoin and Ether trading into its mobile app after receiving over 40,000 wallet applications in early December. The move signals a tentative acceptance of crypto by traditional finance in a jurisdiction that has historically taken a cautious stance. It also opens a new retail channel for Russian investors, potentially increasing on‑ramp volume in a market that has been largely underserved.</p>\n<h2>10. US Treasury finalizes rules for state oversight of stablecoins</h2>\n<p>The Treasury’s “Genius Act” rule now permits state‑licensed stablecoin issuers to operate for up to 12 months while federal regulators assess state‑level frameworks. This hybrid oversight model aims to balance innovation with consumer protection, giving projects a clear compliance pathway. The policy could accelerate the launch of U.S.‑based stablecoins, a sector that has lagged behind Europe and Asia.</p>\n<h2>Market Outlook</h2>\n<p>Overall, the crypto market appears to be at a crossroads between technical advancement and regulatory consolidation. Bitcoin’s price stability near $50 K suggests that macro‑level support remains, but the holiday lull and muted ETF demand could keep upside limited in the short term. Alt‑coin ETFs are funneling capital into proven networks like XRP and Solana, while newer tokens such as ZEC and HYPE are testing the waters for niche exposure.</p>\n<p>Regulatory developments in Asia and the United States are converging on stablecoins, positioning them as the next frontier for mainstream adoption. The dual‑share/token model endorsed by the SEC may further unlock tokenized commodities, adding real‑world assets to crypto portfolios.</p>\n<p>From a risk perspective, the Butter Network exploit reminds investors that smart‑contract hygiene is still a critical vulnerability. As more users grant blanket approvals, the probability of large‑scale token drains remains high.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Security remains a top priority: revoke unnecessary token approvals and audit smart‑contract code regularly.</li><li>Alt‑coin ETFs are solidifying their role as the primary conduit for institutional crypto exposure, with XRP and SOL leading the pack.</li><li>The SEC’s dual‑format guidance could accelerate tokenization of commodities, bridging traditional finance and blockchain.</li><li>Bitcoin’s near‑$50 K level reflects macro stability, but holiday‑season low volume introduces short‑term volatility risk.</li><li>Asia’s mature regulatory stance on stablecoins and the US’s hybrid oversight model are likely to boost stablecoin liquidity and cross‑border use.</li><li>Major financial institutions like Sberbank are finally offering crypto services, indicating a slow but steady mainstream acceptance.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Butter Network urges users to revoke token approvals as exploit losses top $3 million — <em>Cointelegraph</em></li>\n<li>[2] XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders — <em>The Block</em></li>\n<li>[3] One Token Is a Third of Tokenized Commodities — <em>The Block</em></li>\n<li>[4] Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks — <em>Cointelegraph</em></li>\n<li>[5] Decrypt's Top 10 WTF Moments in Crypto and Tech 2026 — <em>Decrypt</em></li>\n<li>[6] The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market — <em>Decrypt</em></li>\n<li>[7] Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage — <em>The Block</em></li>\n<li>[8] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[9] Russia’s largest bank Sberbank rolls out crypto trading — <em>Cointelegraph</em></li>\n<li>[10] US Treasury finalizes rules for state oversight of stablecoins — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "solana",
+        "altcoins",
+        "regulation",
+        "stablecoins",
+        "defi"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1798135167/xeonbit24/posts/crypto-roundup-december-24-2026-at-1259-am-ict-exploits-etf-flows-and-regulatory.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1798135167/xeonbit24/posts/crypto-roundup-december-24-2026-at-1259-am-ict-exploits-etf-flows-and-regulatory.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-24-2026-at-1259-am-ict-exploits-etf-flows-and-regulatory",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 24, 2026 at 12:59 AM (ICT): Exploits, ETF Flows, and Regulatory Shifts"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+          "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+          "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+          "source": "The Block"
+        },
+        {
+          "title": "One Token Is a Third of Tokenized Commodities",
+          "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+          "source": "The Block"
+        },
+        {
+          "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+          "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+          "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+          "source": "Decrypt"
+        },
+        {
+          "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+          "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+          "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+          "source": "The Block"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+          "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "US Treasury finalizes rules for state oversight of stablecoins",
+          "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-24T17:59:28.179Z",
+      "slug": "crypto-roundup-december-24-2026-at-1259-am-ict-exploits-etf-flows-and-regulatory"
+    },
+    {
       "id": "1798091165767",
       "title": "Crypto Roundup December 24, 2026 at 12:46 PM (ICT): Institutional Stablecoin Push, Regulatory Headwinds, and Year‑End Market Stress",
       "summary": "Korean banks are moving toward stablecoin partnerships while Singapore police and Tether recover stolen funds, highlighting growing institutional engagement and law‑enforcement capability. At the same time, heightened sanctions, regulatory battles and security concerns—from the Evernode hack to quantum‑AI threats to Bitcoin and Ethereum—are pressuring market sentiment as 2026 closes.",
@@ -38823,15 +38904,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/markets/2026/11/23/bitcoin-sold-for-usd17-000-on-kraken-s-canadian-dollar-market-and-the-trades-stand",
-    "https://www.coindesk.com/markets/2026/11/23/market-rout-kills-50-basis-points-december-fed-rate-hike-bets",
-    "https://cointelegraph.com/news/trump-renews-call-for-nvidia-to-rehire-jensen-huang-as-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/markets/billionaire-bill-ackman-warns-fed-rate-hikes-could-trigger-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/half-wallets-trumps-dinner-list-got-tokens-from-non-us-exchanges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/defi/2026-11-22-a-2-million-exploit-leads-to-a-3-7-million-free-for-all-as-traders-empty-fusionists-ace-bridge-444838",
-    "https://cointelegraph.com/magazine/will-bitcoins-big-rebound-hold-more-tampered-ledgers-found-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/markets/2026-11-23-grayscale-bitcoin-altcoins-oversold-ai-risks-crypto-outlook-445418",
-    "https://www.theblock.co/news/business/2026-11-23-grayscale-launches-2x-zcash-etf-three-months-spot-fund-debut-445407",
     "https://decrypt.co/383848/openai-will-pay-8k-preach-ai-gospel-small-businesses",
     "https://decrypt.co/383846/why-one-math-proof-ai-experts-warning-humans-lose-control",
     "https://cointelegraph.com/news/us-seeks-11b-crypto-stolen-north-korea-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -39322,10 +39394,18 @@
     "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
     "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
     "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
-    "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+    "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+    "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+    "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+    "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+    "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://cointelegraph.com/news/sp-global-leads-110m-kaiko-funding-round-as-wall-street-eyes-tokenized-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/378132/bitmine-adds-68-million-ethereum|https://www.coindesk.com/policy/2026/09/14/bipartisan-group-of-state-attorneys-general-oppose-clarity-act-over-federal-preemption-worry",
     "https://www.coindesk.com/tech/2026/09/15/solana-transactions-just-got-more-than-3-times-bigger-giving-an-edge-over-ethereum|https://cointelegraph.com/news/coinex-cease-operation-citing-significant-crypto-contraction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/policy/2026/09/15/democrats-send-counteroffer-to-republicans-over-clarity-act-provisions",
     "https://www.theblock.co/news/markets/2026-09-15-bitcoin-price-recovery-unlikely-lure-ai-focused-miners-back-coinshares-says-414844|https://cointelegraph.com/news/mev-bot-intercepts-77m-in-rseth-from-ethereum-wallet-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/378246/democrats-goalposts-clarity-act-key-senate-vote",
     "https://www.coindesk.com/markets/2026/09/16/crypto-bulls-take-a-usd570-million-liquidation-hit-as-clarity-act-fails|https://cointelegraph.com/news/bitcoin-etfs-shed-450m-in-biggest-outflow-since-june?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/markets/2026/09/16/xrp-sinks-10-as-the-clarity-act-fails-and-bitcoin-slides-toward-usd76-000",
@@ -39524,6 +39604,7 @@
     "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai|https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
     "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-    "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117|https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598"
   ]
 }
