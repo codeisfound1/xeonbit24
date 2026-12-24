@@ -1,6 +1,86 @@
 {
   "posts": [
     {
+      "id": "1798091165767",
+      "title": "Crypto Roundup December 24, 2026 at 12:46 PM (ICT): Institutional Stablecoin Push, Regulatory Headwinds, and Year‑End Market Stress",
+      "summary": "Korean banks are moving toward stablecoin partnerships while Singapore police and Tether recover stolen funds, highlighting growing institutional engagement and law‑enforcement capability. At the same time, heightened sanctions, regulatory battles and security concerns—from the Evernode hack to quantum‑AI threats to Bitcoin and Ethereum—are pressuring market sentiment as 2026 closes.",
+      "content": "<p>December 24, 2026 brings a mixed picture for the crypto ecosystem. Institutional interest is deepening, as seen in South Korea’s banking sector and Singapore’s rapid recovery of stolen assets. Yet security breaches, a sharp decline in illicit inflows, and escalating regulatory friction in the United States create headwinds. The year‑end performance of Bitcoin and Ethereum reflects these tensions, with both networks wrestling with emerging quantum‑AI threats. Below we break down the ten most consequential stories, rank them by market impact, and synthesize what they mean for the broader outlook.</p>\n<h2>1. Korean Banks and Brokers Eye Stablecoin Deals (Cointelegraph)</h2>\n<p>A Bank of Korea survey reveals that more than 70 % of Korean banks and brokerage firms are actively exploring stablecoin partnerships, while roughly 40 % plan to increase equity stakes in crypto exchanges. This signals a decisive shift from speculative exposure to operational integration, driven by the need for faster cross‑border settlements and lower FX costs. Stablecoins, particularly USD‑pegged tokens, are being positioned as a bridge between traditional finance (TradFi) and digital assets, offering regulatory‑compliant liquidity for retail and institutional clients alike. The move also aligns with South Korea’s broader fintech agenda, which aims to modernize payment rails without compromising AML/KYC standards.</p>\n<h2>2. Singapore Police and Tether Recover $3.8 M in Six Hours</h2>\n<p>Cooperation between Singapore’s law‑enforcement agencies and Tether resulted in the swift retrieval of $3.8 million worth of stolen crypto from a compromised management system. The operation underscores two trends: first, the increasing technical capability of police forces to trace blockchain transactions in real time; second, the growing willingness of stablecoin issuers to assist investigations, enhancing their legitimacy. While the recovered amount is modest relative to global crypto thefts, the speed of the response sets a new benchmark for public‑private collaboration and may encourage other jurisdictions to adopt similar frameworks.</p>\n<h2>3. Evernode Network Shut Down After Hack (Cointelegraph)</h2>\n<p>Decentralized infrastructure provider Evernode announced a full network shutdown and planned relaunch after a hack exposed the absence of an emergency pause function in its smart contracts. The breach forced users to abandon the EVR token, highlighting the importance of robust contract governance mechanisms such as circuit‑breaker clauses. For investors, the incident serves as a reminder that even newer, “greenfield” projects can carry outsized operational risk, especially when they lack mature audit and upgrade pathways.</p>\n<h2>4. Crypto Inflows to Sanctioned Entities Fell 32 % to $60 B (The Block)</h2>\n<p>TRM Labs reports a 32 % drop in crypto inflows to sanctioned parties, bringing total illicit transfers to just under $60 billion for 2026. The decline reflects intensified sanctions enforcement, improved blockchain analytics, and tighter banking controls. While the absolute figure remains large, the trend suggests that illicit actors are either shifting to privacy‑focused coins or moving back to fiat channels, a development that could reduce the overall risk premium embedded in crypto market pricing.</p>\n<h2>5. SEC and CFTC Face Political Headwinds (The Block)</h2>\n<p>U.S. regulators are encountering growing political resistance as they attempt to shape crypto and prediction‑market rules. Lawmakers from both parties are questioning the agencies’ jurisdictional reach, especially after high‑profile lawsuits involving decentralized finance (DeFi) platforms. The uncertainty is likely to delay rule‑making, keep compliance costs high for U.S. firms, and push some projects toward more crypto‑friendly jurisdictions.</p>\n<h2>6. Year in Bitcoin: War, Rates, and Cryptography Fears (Decrypt)</h2>\n<p>Bitcoin’s 2026 narrative is dominated by macro‑economic stressors—geopolitical conflict, rising interest rates, and a wave of AI‑driven cryptographic research that raises doubts about the long‑term security of SHA‑256. The price fell from a mid‑year high of $55,000 to $47,400 by year‑end, a 14 % decline. While the market remains resilient due to its store‑of‑value narrative, the combination of external shocks and technical anxiety has eroded confidence among risk‑averse investors.</p>\n<h2>7. Year in Ethereum: Quantum and AI Threats (Decrypt)</h2>\n<p>Ethereum developers spent 2026 re‑architecting the protocol, aiming to mitigate quantum‑computing risks and AI‑generated attack vectors. The “Ship of Theseus” analogy reflects a near‑complete overhaul, including new post‑quantum signature schemes and AI‑enhanced gas‑price prediction algorithms. Despite the technical progress, the extensive changes introduced short‑term uncertainty, contributing to a modest 6 % price dip to $1,538. The long‑term outlook hinges on successful implementation of the upgrades and community consensus.</p>\n<h2>8. The Block’s Top Interviews: From CZ to Crypto Mom (The Block)</h2>\n<p>A curated collection of ten interviews from 2026 showcases diverse perspectives—from Binance CEO Changpeng Zhao’s take on post‑quantum security to “Crypto Mom” discussions on family‑friendly investing. The series highlights the maturation of crypto discourse, moving beyond hype to nuanced debates on regulation, institutional adoption, and societal impact. While not a market‑moving event, the content reflects a broader cultural shift toward mainstream acceptance.</p>\n<h2>9. Crypto Wallet Tracker Cielo Shuts Down (Cointelegraph)</h2>\n<p>Cielo, a wallet‑tracking platform acquired by a trading‑bot firm, announced its closure, giving users until Jan 20, 2027 to withdraw funds. With over 750,000 users, the shutdown raises concerns about data portability and the sustainability of third‑party analytics services. Users are urged to export transaction histories and consider migrating to self‑custody solutions to avoid future service disruptions.</p>\n<h2>10. AI‑Driven Privacy Threats (Cointelegraph)</h2>\n<p>An opinion piece outlines five unsettling ways artificial intelligence could erode online privacy, from deep‑fake surveillance to AI‑enhanced phishing. While not crypto‑specific, the article underscores the broader security environment in which blockchain projects operate. Enhanced AI tools could both aid malicious actors in targeting crypto users and empower defenders with better anomaly detection, creating a dual‑edge dynamic for the ecosystem.</p>\n<h2>Market Outlook</h2>\n<p>Entering 2027, the crypto market is likely to experience a modest rebound, but growth will be uneven. Institutional stablecoin adoption in Asia and improved law‑enforcement capabilities in Singapore suggest a gradual legitimization of digital assets. Conversely, regulatory uncertainty in the United States and lingering security concerns—particularly around quantum‑AI threats—will keep risk premiums elevated. Expect Bitcoin to trade in a $45‑$55 k range, while Ethereum may hover around $1,400‑$1,600 as upgrades roll out. Altcoins tied to DeFi and privacy may see heightened volatility as investors re‑price both technical risk and regulatory exposure.</p>\n<h2>Key Takeaways</h2>\n<ul><li>Stablecoins are becoming a focal point for institutional finance, especially in South Korea, signaling deeper integration of crypto into everyday payments.</li><li>Law‑enforcement and stablecoin issuers are demonstrating faster, coordinated responses to theft, improving overall ecosystem security.</li><li>Security lapses—such as the Evernode hack—highlight the need for mature smart‑contract governance and audit standards.</li><li>Sanctions enforcement is reducing illicit crypto flows, but privacy‑focused assets may fill the gap.</li><li>Regulatory friction in the U.S. could push innovative projects toward friendlier jurisdictions, fragmenting the global market.</li><li>Technical threats from quantum computing and AI are prompting major protocol overhauls for Bitcoin and Ethereum, creating short‑term uncertainty but potentially strengthening long‑term resilience.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Over 70% of surveyed Korean banks, brokers eye stablecoin deals — <em>Cointelegraph</em></li>\n<li>[2] Singapore police, Tether recover $3.8M in stolen crypto in 6 hours — <em>Cointelegraph</em></li>\n<li>[3] Evernode to shut down and relaunch after hack, warns against buying EVR — <em>Cointelegraph</em></li>\n<li>[4] 5 unsettling ways AI could change privacy forever — <em>Cointelegraph</em></li>\n<li>[5] From CZ to Crypto Mom: 10 standout interviews from The Block in 2026 — <em>The Block</em></li>\n<li>[6] Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs — <em>The Block</em></li>\n<li>[7] The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats — <em>Decrypt</em></li>\n<li>[8] The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors — <em>Decrypt</em></li>\n<li>[9] SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation — <em>The Block</em></li>\n<li>[10] Crypto wallet tracker Cielo to shut down five months after trading bot acquisition — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "stablecoins",
+        "regulation",
+        "crypto"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1798091165/xeonbit24/posts/crypto-roundup-december-24-2026-at-1246-pm-ict-institutional-stablecoin-push-reg.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1798091165/xeonbit24/posts/crypto-roundup-december-24-2026-at-1246-pm-ict-institutional-stablecoin-push-reg.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-24-2026-at-1246-pm-ict-institutional-stablecoin-push-reg",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 24, 2026 at 12:46 PM (ICT): Institutional Stablecoin Push, Regulatory Headwinds, and Year‑End Ma"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+          "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+          "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+          "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "5 unsettling ways AI could change privacy forever",
+          "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+          "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+          "source": "The Block"
+        },
+        {
+          "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+          "source": "The Block"
+        },
+        {
+          "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+          "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+          "source": "Decrypt"
+        },
+        {
+          "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+          "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+          "source": "Decrypt"
+        },
+        {
+          "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+          "source": "The Block"
+        },
+        {
+          "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+          "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-24T05:46:05.767Z",
+      "slug": "crypto-roundup-december-24-2026-at-1246-pm-ict-institutional-stablecoin-push-reg"
+    },
+    {
       "id": "1798050000057",
       "title": "Crypto Roundup December 23, 2026 at 01:19 AM (ICT): Ukraine regulation, Bitcoin rally, and Ethereum innovation",
       "summary": "Regulatory moves in Ukraine and the U.S. dominate the headlines, while Bitcoin steadies near $47K and Ethereum experiments with AI and post‑quantum upgrades. The market shows resilience amid policy shifts and technical breakthroughs.",
@@ -38743,16 +38823,6 @@
     }
   ],
   "publishedUrls": [
-    "https://cointelegraph.com/news/chainflip-12m-crypto-hack-10-percent-bounty?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/regulation/2026-11-21-kalshi-faces-monday-hearing-on-new-york-order-it-says-would-shut-down-its-exchange-nationwide-444813",
-    "https://www.theblock.co/news/defi/2026-11-21-cyber-investigating-suspected-1-million-bridge-exploit-as-upbit-bithumb-freeze-transfers-444810",
-    "https://cointelegraph.com/opinion/future-onchain-fx-could-start-with-users-not-institutional-liquidity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/383743/googles-quantum-chip-beats-classical-limits-in-impossible-game-tests-105-qubits",
-    "https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins",
-    "https://cointelegraph.com/news/bitcoin-17k-kraken-canadian-dollar-market-trades-stand?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/upbit-bithumb-suspend-cyber-transfers-bridge-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/markets/2026/11/23/cardano-holders-are-turning-down-a-usd4-million-request-for-running-its-flagship-event",
-    "https://www.theblock.co/news/markets/2026-11-23-spot-bitcoin-etfs-shed-1-79-billion-in-past-week-444857",
     "https://www.coindesk.com/markets/2026/11/23/bitcoin-sold-for-usd17-000-on-kraken-s-canadian-dollar-market-and-the-trades-stand",
     "https://www.coindesk.com/markets/2026/11/23/market-rout-kills-50-basis-points-december-fed-rate-hike-bets",
     "https://cointelegraph.com/news/trump-renews-call-for-nvidia-to-rehire-jensen-huang-as-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -39242,10 +39312,19 @@
     "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
     "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-    "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+    "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+    "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+    "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+    "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+    "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://www.theblock.co/news/regulation/2026-09-14-senate-republicans-release-final-clarity-act-draft-414575|https://cointelegraph.com/news/us-republicans-send-final-clarity-act-offer-to-democrats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/revolut-attackers-threaten-daily-customer-data-leaks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/sp-global-leads-110m-kaiko-funding-round-as-wall-street-eyes-tokenized-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/378132/bitmine-adds-68-million-ethereum|https://www.coindesk.com/policy/2026/09/14/bipartisan-group-of-state-attorneys-general-oppose-clarity-act-over-federal-preemption-worry",
     "https://www.coindesk.com/tech/2026/09/15/solana-transactions-just-got-more-than-3-times-bigger-giving-an-edge-over-ethereum|https://cointelegraph.com/news/coinex-cease-operation-citing-significant-crypto-contraction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.coindesk.com/policy/2026/09/15/democrats-send-counteroffer-to-republicans-over-clarity-act-provisions",
     "https://www.theblock.co/news/markets/2026-09-15-bitcoin-price-recovery-unlikely-lure-ai-focused-miners-back-coinshares-says-414844|https://cointelegraph.com/news/mev-bot-intercepts-77m-in-rseth-from-ethereum-wallet-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/378246/democrats-goalposts-clarity-act-key-senate-vote",
@@ -39444,6 +39523,7 @@
     "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446|https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai|https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
     "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563"
+    "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+    "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
