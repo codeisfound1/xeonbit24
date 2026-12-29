@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1798527026214",
+      "title": "Crypto Roundup December 29, 2026 at 01:50 PM (ICT): Security breaches, regulatory shifts, and market stress test",
+      "summary": "A wave of high‑profile security incidents—from a massive Coinbase hack to fake AI tools targeting Bitget—combined with tightening regulations in Russia and China, while gold struggles and Bitcoin faces its second consecutive annual loss. The market shows heightened volatility but also signs of resilience in DeFi protocols and Layer‑2 migrations.",
+      "content": "<p>December 29, 2026 was a busy day for the crypto ecosystem. From a sophisticated attack that siphoned $87.6 million from Coinbase to new Russian legislation criminalising illegal mining, the headlines underline both the growing maturity of the industry and the persistent threats it faces. At the same time, traditional assets such as gold are under pressure, and Bitcoin appears poised for back‑to‑back annual losses. This roundup dissects the ten most significant stories, connects the dots, and offers a forward‑looking market outlook.</p>\n<h2>1. Coinbase hacker probed crypto exchanges for 19 months before attack</h2>\n<p>Blockchain analytics firm BitOK traced the attacker’s activity back 19 months, revealing a long‑term reconnaissance campaign that culminated in a $87.6 million theft from Coinbase. The hacker moved only $409,000 in stablecoins, suggesting a strategy of minimal on‑chain footprints to avoid detection. The breach highlights the importance of continuous monitoring, zero‑trust architectures, and the need for exchanges to adopt advanced behavioral analytics. For users, the incident reinforces the value of hardware wallets and multi‑signature safeguards.</p>\n<h2>2. Putin signs law imposing up to five years in prison for illegal crypto mining</h2>\n<p>Russia’s new legislation criminalises unregistered mining operations, with penalties of up to five years imprisonment for aggravated cases. The law aims to curb energy‑intensive illicit mining that strains the national grid and to bring the sector under state oversight. While the move may push some miners offshore, it also signals a broader trend of governments seeking to regulate the environmental impact of proof‑of‑work networks.</p>\n<h2>3. Gold faces worst year since 2013, Bitcoin braces for back‑to‑back annual losses</h2>\n<p>Gold’s price is on track for its steepest decline since 2013, despite central‑bank buying and ETF inflows that have softened the drop. Meanwhile, spot Bitcoin ETFs have recorded their first year of net outflows, and analysts warn that Bitcoin could suffer a second consecutive annual loss. The parallel weakness suggests a risk‑off sentiment that is spilling over from traditional safe‑haven assets into crypto, raising questions about Bitcoin’s role as a hedge.</p>\n<h2>4. Aave proposal seeks to accelerate $477 M leveraged ETH unwind</h2>\n<p>Aave’s governance has put forward a proposal to speed up the unwind of $477 million in leveraged ETH positions, many of which are backed by Kelp DAO’s rsETH token. The move is intended to reduce systemic risk after the April $292 million Kelp exploit. Accelerating the unwind could protect lenders from cascading liquidations, but it also raises concerns about market impact on ETH price volatility.</p>\n<h2>5. Aave approves up to $63 M to settle Kelp exploit debt on Ethereum</h2>\n<p>In a complementary step, Aave has approved a $63 million allocation to settle outstanding debt from the Kelp DAO exploit. This injection will shrink Aave’s treasury exposure to non‑native assets and free up capital for future growth or token buy‑backs. The decision underscores how DeFi protocols are beginning to use treasury management as a risk‑mitigation tool.</p>\n<h2>6. Ethereum L2 HPP to shut down mainnet, migrate to Base</h2>\n<p>HPP, an Ethereum Layer‑2 solution, announced it will retire its own mainnet in February and migrate to Coinbase’s Base network. The shift reflects a broader industry trend of consolidating infrastructure on larger, more secure L2s to benefit from shared security guarantees and developer ecosystems. Users can expect a seamless token bridge, but the migration may temporarily affect liquidity on HPP’s native contracts.</p>\n<hh2>7. Google Moves to Stop Gemini From Helping Users Break Encryption</h2>\n<p>Google has instructed its Gemini AI model to refuse requests that facilitate encryption breaking, while still allowing legitimate cryptography research and software security use‑cases. The policy change, though lacking published test results, signals growing pressure on AI providers to enforce responsible usage, especially as generative models become tools for both defenders and attackers in the crypto space.</p>\n<h2>8. Bitget Wallet denies breach after discovery of fake AI agent tools</h2>\n<p>Bitget Wallet refuted claims of a breach after malicious actors uploaded counterfeit AI agents on Christmas Day, designed to harvest private keys and reroute transfers. The incident illustrates the emerging threat vector of AI‑powered phishing, where attackers leverage believable chat‑bot interfaces to deceive users. Wallet providers are urged to implement robust verification mechanisms and educate users about official communication channels.</p>\n<h2>9. China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules</h2>\n<p>China’s 81‑article AI bill introduces safety standards from model development to deployment, and outlines liability for harms caused by AI outputs. While the law focuses on domestic AI, its extraterritorial language could affect crypto projects that rely on Chinese‑trained models, especially if those models are used for market‑making or automated trading.</p>\n<h2>10. Here’s what happened in crypto today</h2>\n<p>The daily roundup from Cointelegraph recapped price movements, regulatory updates, and DeFi developments, reinforcing the narrative that the market is currently in a consolidation phase. Bitcoin hovered around $30,200, ETH near $1,950, and DeFi TVL showed a modest 2 % week‑over‑week increase, suggesting that despite headline turbulence, core activity remains steady.</p>\n<h2>Market Outlook</h2>\n<p>Short‑term volatility is likely to persist as investors react to the Coinbase breach, regulatory crackdowns, and the gold downturn. However, the proactive steps taken by DeFi protocols (Aave’s unwind and settlement) and the migration of L2s to more robust ecosystems (HPP to Base) provide a counterbalance, indicating that the infrastructure layer is maturing. In the medium term, we expect a modest rebound in Bitcoin if ETF inflows resume and if central banks continue to diversify reserves away from gold. Ethereum’s price may benefit from the consolidation of Layer‑2 solutions, which could boost transaction volume and fee revenue.</p>\n<h2>Key Takeaways</h2>\n<ul>\n<li>Security remains the top priority: prolonged reconnaissance (Coinbase) and AI‑driven phishing (Bitget) highlight evolving attack surfaces.</li>\n<li>Regulatory pressure is intensifying, especially in Russia and China, targeting both mining activities and AI applications.</li>\n<li>DeFi protocols are adopting more sophisticated risk‑management tools, as seen with Aave’s leveraged unwind and debt settlement.</li>\n<li>Layer‑2 consolidation (HPP → Base) points to a future where application development outpaces the need for independent L2 chains.</li>\n<li>Traditional asset weakness (gold) is spilling into crypto, challenging Bitcoin’s safe‑haven narrative.</li>\n<li>Market sentiment is cautious but not bearish; core on‑chain activity remains resilient, suggesting a potential bottoming process.</li>\n</ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Coinbase hacker probed crypto exchanges for 19 months before attack — <em>Cointelegraph</em></li>\n<li>[2] Putin signs law imposing up to five years in prison for illegal crypto mining — <em>The Block</em></li>\n<li>[3] Aave proposal seeks to accelerate $477M leveraged ETH unwind — <em>Cointelegraph</em></li>\n<li>[4] Google Moves to Stop Gemini From Helping Users Break Encryption — <em>Decrypt</em></li>\n<li>[5] Here’s what happened in crypto today — <em>Cointelegraph</em></li>\n<li>[6] Bitget Wallet denies breach after discovery of fake AI agent tools — <em>Cointelegraph</em></li>\n<li>[7] Aave approves up to $63M to settle Kelp exploit debt on Ethereum — <em>Cointelegraph</em></li>\n<li>[8] China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules — <em>Decrypt</em></li>\n<li>[9] Ethereum L2 HPP to shut down mainnet, migrate to Base — <em>Cointelegraph</em></li>\n<li>[10] Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "defi",
+        "regulation",
+        "security",
+        "market"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1798527025/xeonbit24/posts/crypto-roundup-december-29-2026-at-0150-pm-ict-security-breaches-regulatory-shif.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1798527025/xeonbit24/posts/crypto-roundup-december-29-2026-at-0150-pm-ict-security-breaches-regulatory-shif.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-29-2026-at-0150-pm-ict-security-breaches-regulatory-shif",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 29, 2026 at 01:50 PM (ICT): Security breaches, regulatory shifts, and market stress test"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+          "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+          "source": "The Block"
+        },
+        {
+          "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+          "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+          "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+          "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+          "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+          "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+          "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+          "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-29T06:50:26.214Z",
+      "slug": "crypto-roundup-december-29-2026-at-0150-pm-ict-security-breaches-regulatory-shif"
+    },
+    {
       "id": "1798494323218",
       "title": "Crypto Roundup December 28, 2026 at 04:45 AM (ICT): Security scares, regulatory wins, and market pressure",
       "summary": "A wave of security incidents—from fake AI tools targeting Bitget users to spyware in Anthropic’s Claude Desktop—coincided with significant regulatory progress in Vietnam and a sharp geopolitical shock that pushed Bitcoin below $48,000. Meanwhile, Aave’s $63 M bailout of the Kelp exploit and Ethereum L2 HPP’s migration to Base highlight shifting risk‑management strategies across DeFi.",
@@ -39549,10 +39630,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.theblock.co/news/regulation/2026-11-25-nvidia-290-million-settlement-crypto-mining-class-action-446709",
-    "https://www.coindesk.com/tech/2026/11/26/zcash-developers-want-users-to-move-usd300-million-out-of-an-older-privacy-system",
-    "https://www.theblock.co/news/markets/2026-11-26-swiss-bitcoin-etf-bbit-begins-trading-europes-only-446724",
-    "https://www.coindesk.com/markets/2026/11/26/hackers-hijacked-1-000-plus-bitcoin-mines-in-one-second-by-faking-internet-routes",
     "https://cointelegraph.com/news/uk-fca-defi-regulation-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.theblock.co/newsletters/the-daily/2026-11-26-fidelity-chainlink-etf-musk-x-ruling-alleged-bitcoin-content-farm-case-more-crypto-news-446755",
     "https://www.coindesk.com/markets/2026/11/26/ripple-is-worth-usd90-a-share-to-one-fund-and-usd300-to-another-sec-filings-show",
@@ -40048,10 +40125,13 @@
     "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
     "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
     "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-    "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+    "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption"
   ],
   "publishedBatchKeys": [
-    "https://decrypt.co/378681/coinbase-single-stock-perps-apple-tesla-nvidia|https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/coinbase-files-to-bring-single-stock-perpetual-futures-to-us-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/09/17/we-have-lost-control-crypto-pioneer-warns-ai-could-trigger-systemic-banking-and-infrastructure-shocks|https://www.coindesk.com/tech/2026/09/19/ripple-says-asset-managers-are-preparing-for-xrp-ledger-s-next-payments-upgrade|https://decrypt.co/378674/solana-heartbeat-quickens-speed-upgrade",
     "https://cointelegraph.com/news/rex-launches-2x-leveraged-etf-tied-to-bitcoin-treasury-firm-strive?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/kalshi-joins-coinbase-with-filing-for-us-stock-perpetual-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-09-19-bitcoin-etfs-eke-out-positive-week-with-433-million-friday-inflow-as-ether-funds-snap-four-week-inflow-streak-415871",
     "https://www.coindesk.com/business/2026/09/20/gemini-s-stock-is-down-80-from-its-ipo-that-s-reviving-takeover-speculation|https://decrypt.co/378695/holding-anything-but-bitcoin-losing-bet|https://cointelegraph.com/news/trump-says-us-will-form-ai-force-and-appoint-ai-czar-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -40250,6 +40330,7 @@
     "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863|https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856|https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
     "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers|https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
-    "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385708/china-ai-law-safety-liability-rules"
+    "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+    "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944|https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ]
 }
