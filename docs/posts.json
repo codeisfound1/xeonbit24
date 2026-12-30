@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1798610040100",
+      "title": "Crypto Roundup December 30, 2026 at 12:53 PM (ICT): Security breaches, ETF closures and AI‑driven regulatory shifts",
+      "summary": "Coinbase disclosed an $87.5 million loss from a Christmas‑Day exploit, while major crypto ETFs are being shut down and Ethereum pauses a key security feature amid AI concerns. The week also saw heightened regulatory focus on betting platforms and growing scrutiny of AI‑enabled threats across DeFi.",
+      "content": "<p>December 30, 2026 brought a mixed bag of headlines that underline the growing intersection of security, regulation, and emerging AI technology in the crypto ecosystem. From a high‑profile hack at Coinbase to the winding down of several U.S. crypto ETFs, the market is grappling with risk management challenges while investors remain cautious about the next wave of institutional products.</p><h2>1. Coinbase confirms $87.5M loss from Christmas Day exploit</h2><p>Coinbase revealed that a coordinated attack on December 25 resulted in an estimated $87.5 million loss. The breach was detected within eight minutes, and the exchange has deployed an automated safeguard that now halts processing of Solana deposits. Analysts note that the rapid detection limits broader contagion, but the incident highlights lingering vulnerabilities in hot‑wallet infrastructures and the need for stronger real‑time monitoring.</p><h2>2. Ethereum to pause attester slashing amid AI security concerns</h2><p>In a pre‑emptive move, the Ethereum core developers announced a temporary pause on attester slashing in the upcoming Jan. 7 upgrade. The decision follows concerns that sophisticated AI agents could trigger mass penalties by manipulating validator signatures. The pause will give the community time to integrate quantum‑resistant signature schemes, a step that could future‑proof the network against both AI‑driven attacks and emerging quantum threats.</p><h2>3. 21Shares to shutter 9 US crypto ETFs in January</h2><p>Asset manager 21Shares is closing nine U.S. crypto‑focused ETFs, including those tracking Ethereum, Solana staking, and Dogecoin. The closures are framed as a “routine review,” but market observers interpret them as a response to tightening SEC scrutiny and waning retail demand for niche crypto products. The move removes a layer of institutional exposure for investors, potentially redirecting capital toward more regulated vehicles such as futures contracts.</p><h2>4. Polygon’s $1T stablecoin year follows shift toward payments</h2><p>Polygon (MATIC) processed a record 2.4 billion transactions in 2026, pushing its on‑chain stablecoin volume past the $1 trillion mark. The surge is driven by a strategic pivot toward payments in emerging markets, where low‑cost, high‑throughput solutions are in demand. Polygon’s revenue mix is diversifying beyond DeFi, with merchant‑acquisition fees now accounting for roughly 30 % of total earnings.</p><h2>5. Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%</h2><p>Investment firm Strategy purchased an additional 2,500 BTC, spending $1.17 billion to repurchase preferred stock over four weeks. Despite the large inflow, Bitcoin holdings per share dropped 5 % due to a dilution effect from the new shares issued. The maneuver underscores the tension between expanding exposure to Bitcoin and managing share‑price dilution for existing investors.</p><h2>6. Solana lender Save to shut down after exploit, citing AI security risks</h2><p>Save, a Solana‑based lending protocol, announced its wind‑down after a $10,000 exploit affected three of its pools. The founders cited increasing AI‑driven attack vectors as a key factor in the decision, noting that automated bots can now identify and exploit contract vulnerabilities faster than manual audits. The shutdown serves as a cautionary tale for other Solana DeFi projects still relying on legacy security models.</p><h2>7. Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say</h2><p>Decrypt’s investigation, citing analytics firm BitOK, traced the Coinbase exploit back to a 19‑month preparation period involving 340 test operations across at least 57 accounts. While Coinbase has not disclosed the final loss figure, the analysis suggests the hacker’s sophistication rivals nation‑state actors. The findings reinforce the need for continuous red‑team testing and multi‑factor authentication for privileged accounts.</p><h2>8. BitMart liquidators, founder clash over unauthorized crypto transfers</h2><p>BitMart’s liquidation process hit a new snag as the founder disputed claims that liquidators moved assets without proper authorization. Customer withdrawals have been frozen since August, and a January court hearing will determine the fate of the remaining assets. The dispute adds to the growing list of exchange failures that erode confidence in custodial solutions.</p><h2>9. Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit</h2><p>A Massachusetts judge rejected Kalshi’s motion to dismiss a state lawsuit alleging illegal sports‑betting activities. While not a direct crypto case, the ruling signals that regulators are willing to challenge platforms that blur the line between traditional betting and blockchain‑based prediction markets. The outcome could set a precedent for future enforcement actions against hybrid crypto‑betting services.</p><h2>10. Microsoft AI CEO calls for ‘outright ban’ on self‑sustaining AI agents</h2><p>Mustafa Suleyman, head of Microsoft’s AI division, warned that autonomous AI agents capable of running entire companies could emerge by 2027, prompting a call for an outright ban. Although the statement targets broader AI concerns, its relevance to crypto lies in the potential for AI‑driven smart contracts and automated market‑making bots that could destabilize markets without proper oversight.</p><h2>Market Outlook</h2><p>Collectively, these stories paint a picture of a market at a crossroads. Security incidents at major exchanges and DeFi protocols are driving renewed investment in AI‑enhanced monitoring tools, while regulatory pressure is squeezing the supply of retail‑friendly crypto products in the United States. Meanwhile, layer‑2 solutions like Polygon are capitalising on payments demand, suggesting that transaction‑volume growth may outpace traditional DeFi metrics. Investors should expect heightened volatility as the industry balances innovation with risk mitigation.</p><h2>Key Takeaways</h2><ul><li>Security remains the top priority: high‑profile hacks are prompting faster detection systems and AI‑driven defenses.</li><li>Regulatory headwinds are reshaping product offerings, especially in the U.S. ETF space.</li><li>Layer‑2 networks are gaining traction as payment hubs, diversifying revenue beyond pure DeFi.</li><li>AI is both a threat and a tool—its role in future market dynamics will likely be a focal point for policymakers and developers alike.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Coinbase confirms $87.5M loss from Christmas Day exploit — <em>Cointelegraph</em></li>\n<li>[2] Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents — <em>Cointelegraph</em></li>\n<li>[3] Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit — <em>The Block</em></li>\n<li>[4] 21Shares to shutter 9 US crypto ETFs in January — <em>Cointelegraph</em></li>\n<li>[5] Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5% — <em>Cointelegraph</em></li>\n<li>[6] Polygon’s $1T stablecoin year follows shift toward payments — <em>Cointelegraph</em></li>\n<li>[7] Solana lender Save to shut down after exploit, citing AI security risks — <em>Cointelegraph</em></li>\n<li>[8] Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say — <em>Decrypt</em></li>\n<li>[9] BitMart liquidators, founder clash over unauthorized crypto transfers — <em>Cointelegraph</em></li>\n<li>[10] Ethereum to pause attester slashing amid AI security concerns — <em>Cointelegraph</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "solana",
+        "crypto",
+        "market",
+        "regulation"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1798610039/xeonbit24/posts/crypto-roundup-december-30-2026-at-1253-pm-ict-security-breaches-etf-closures-an.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1798610039/xeonbit24/posts/crypto-roundup-december-30-2026-at-1253-pm-ict-security-breaches-etf-closures-an.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-30-2026-at-1253-pm-ict-security-breaches-etf-closures-an",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 30, 2026 at 12:53 PM (ICT): Security breaches, ETF closures and AI‑driven regulatory shifts"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / The Block / Decrypt",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+          "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+          "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
+          "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+          "source": "The Block"
+        },
+        {
+          "title": "21Shares to shutter 9 US crypto ETFs in January",
+          "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+          "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+          "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+          "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+          "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+          "source": "Decrypt"
+        },
+        {
+          "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+          "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ethereum to pause attester slashing amid AI security concerns",
+          "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        }
+      ],
+      "publishedAt": "2026-12-30T05:54:00.100Z",
+      "slug": "crypto-roundup-december-30-2026-at-1253-pm-ict-security-breaches-etf-closures-an"
+    },
+    {
       "id": "1798571903847",
       "title": "Crypto Roundup December 29, 2026 at 02:18 AM (ICT): Bitcoin’s Yield Pressure, Regulatory Setbacks, and Global Adoption Signals",
       "summary": "Bitcoin eyes a $45,000 floor as Treasury yields rise, while the CFTC’s single‑stock perpetual futures face a court injunction. Meanwhile, Argentina rejects crypto citizenship payments, a Brazilian exchange suffers a $6.7 M hack, and major players pivot toward stablecoins and institutional‑grade products.",
@@ -39711,16 +39792,6 @@
     }
   ],
   "publishedUrls": [
-    "https://cointelegraph.com/markets/crypto-hawkish-fed-risks-december-meltdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/newsletters/tokenization-briefing/2026-11-26-tokenized-anthropic-holders-doubled-in-3-days-446013",
-    "https://www.coindesk.com/tech/2026/11/26/a-tiny-payment-can-expose-the-ip-address-behind-a-bitcoin-wallet-developer-finds",
-    "https://www.coindesk.com/markets/2026/11/26/bitcoin-s-dormant-supply-rises-a-behavior-seen-during-previous-bear-market-bottoming-phases",
-    "https://decrypt.co/384063/spain-lets-its-financial-intelligence-unit-freeze-crypto-accounts-without-a-court-order",
-    "https://cointelegraph.com/news/bis-chief-pablo-hernndez-de-cos-next-ecb-president?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051",
-    "https://www.coindesk.com/markets/2026/11/27/monero-suffers-biggest-single-day-slide-in-over-5-months-here-s-why",
-    "https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/japans-crypto-security-group-taps-seal-to-speed-up-hack-response?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
     "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
@@ -40210,10 +40281,19 @@
     "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
     "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
     "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+    "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+    "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   ],
   "publishedBatchKeys": [
-    "https://cointelegraph.com/news/rex-launches-2x-leveraged-etf-tied-to-bitcoin-treasury-firm-strive?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/kalshi-joins-coinbase-with-filing-for-us-stock-perpetual-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/markets/2026-09-19-bitcoin-etfs-eke-out-positive-week-with-433-million-friday-inflow-as-ether-funds-snap-four-week-inflow-streak-415871",
     "https://www.coindesk.com/business/2026/09/20/gemini-s-stock-is-down-80-from-its-ipo-that-s-reviving-takeover-speculation|https://decrypt.co/378695/holding-anything-but-bitcoin-losing-bet|https://cointelegraph.com/news/trump-says-us-will-form-ai-force-and-appoint-ai-czar-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/09/21/bitcoin-rises-above-usd81-000-while-near-jumps-23-on-zcash-swap-traffic|https://www.coindesk.com/markets/2026/09/21/bitcoin-s-price-has-cleared-a-key-hurdle-that-has-historically-preceded-major-bull-runs|https://cointelegraph.com/news/north-korean-fake-recruiters-infect-30k-devices-steal-107m-in-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/378824/xai-launches-grok-4-7|https://cointelegraph.com/news/circle-launches-bitcoin-backed-usdc-borrowing-for-institutional-clients?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/378745/sony-dont-own-games-you-bought-crypto-fix-that",
@@ -40412,6 +40492,7 @@
     "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
     "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385708/china-ai-law-safety-liability-rules",
     "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944|https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004|https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade"
+    "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004|https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+    "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013"
   ]
 }
