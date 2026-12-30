@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "id": "1798656509922",
+      "title": "Crypto Roundup December 30, 2026 at 01:48 AM (ICT): Market contraction, regulatory shifts and security scares dominate headlines",
+      "summary": "The crypto market cap shrank to $1.8 trillion, Bitcoin tested $49K while regulatory pressure tightened on stablecoins and ETFs. Major security incidents at Coinbase and Bittensor added fresh risk concerns.",
+      "content": "<p>December 30, 2026 marks a turbulent day for digital assets. The total crypto market value has slumped by more than half from its 2025 peak, while Bitcoin hovered near a critical $49,000 level ahead of the Federal Reserve’s minutes. At the same time, regulators in New York are tightening stablecoin oversight, and several high‑profile security breaches have reminded investors that technical risk remains a top‑of‑mind concern. Below we break down the ten most newsworthy stories, explain their implications, and stitch together a forward‑looking market outlook.</p>\n<h2>1. The Trillion‑Dollar Haircut: Crypto Market Cap Falls to $1.8 T</h2>\n<p>The Block reports that the total market cap has contracted to $1.8 trillion, a 58% drop from the $4.3 trillion peak in 2025. The decline reflects a combination of tighter monetary policy, waning retail enthusiasm, and a series of high‑profile hacks that have eroded confidence. Bitcoin’s dip below $41K in early December underscores the breadth of the correction. While a smaller market can improve price efficiency, it also reduces liquidity for smaller projects and may accelerate the consolidation of capital into a handful of blue‑chip assets.</p>\n<h2>2. Bitcoin Tests $49K as Markets Brace for Fed Minutes</h2>\n<p>Cointelegraph notes that Bitcoin rallied toward $49,000 as traders priced in the possibility of a more dovish stance from the Federal Reserve in early 2027. The move suggests that Bitcoin is still viewed as a hedge against tightening, but the price remains vulnerable to any surprise hawkish signals. Technical indicators show a bullish divergence, yet the broader market’s 58% contraction means that any reversal could be amplified.</p>\n<h2>3. Coinbase Confirms $87.5 M Christmas‑Day Hack, Blames Solana Bug</h2>\n<p>Decrypt reveals that a bug in Coinbase’s Solana deposit gateway allowed an attacker to siphon $87.5 million on December 25. The incident highlights the systemic risk of integrating newer layer‑1 chains without exhaustive audit processes. Coinbase’s quick attribution to a Solana‑specific flaw may prompt a broader industry review of cross‑chain deposit mechanisms, especially as more platforms expand into high‑throughput ecosystems.</p>\n<h2>4. 21Shares Closes Dogecoin, Ethereum and Solana ETFs</h2>\n<p>21Shares announced the liquidation of its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) ETFs by early February, citing muted demand. The closures reflect investor fatigue with crypto‑themed funds after a prolonged bear market and suggest that regulators’ heightened scrutiny may be dampening institutional appetite for such products. Asset managers may need to redesign offerings with tighter risk controls and clearer fee structures to regain traction.</p>\n<h2>5. New York Regulator Aligns Stablecoin Rules with the GENIUS Act</h2>\n<p>The Block explains that New York’s Department of Financial Services is synchronizing its stablecoin framework with the federal GENIUS Act, which mandates reserve transparency and consumer protection standards. The alignment, set to roll out in January, could become a de‑facto benchmark for other U.S. states. Projects that fail to meet the new criteria may face delistings from major exchanges, accelerating a migration toward fully collateralized, audit‑ready stablecoins.</p>\n<h2>6. Bittensor Co‑Founder Pledges to Repay Users After $39 M Hack</h2>\n<p>Cointelegraph reports that the decentralized AI network Bittensor suffered a $39 million theft, with $14 million of the stolen TAO token already recovered. The co‑founder’s public promise to reimburse victims is a rare example of founder‑level accountability in the DeFi space. However, the incident underscores the vulnerability of emerging AI‑driven protocols, which often launch with limited formal security audits.</p>\n<h2>7. Why Coinbase May Need a New Clearinghouse for Bitcoin Perpetuals</h2>\n<p>Cointelegraph outlines a legal challenge from CME that could force Coinbase to replace its current clearing partner for leveraged Bitcoin perpetual contracts. The dispute centers on jurisdictional authority over derivatives clearing in the U.S. If Coinbase must switch providers, it could face short‑term liquidity strain and higher fees, potentially driving traders to rival platforms that already have cleared arrangements.</p>\n<h2>8. Ethereum Researcher Shows AI‑Assisted Breakthrough on Elliptic Curves</h2>\n<p>The Block details Antonio Sanso’s claim that an AI‑enhanced cryptanalysis method outperforms traditional attacks on the P‑521 curve, while work on P‑256 continues. Although the researcher withheld full details, the announcement raises concerns about the long‑term security of widely used elliptic‑curve cryptography, especially for blockchain signatures. The community may accelerate migration to post‑quantum or alternative signature schemes.</p>\n<h2>9. SpaceX Stock Sinks After Musk Engineers Caught Using Claude to Train Grok</h2>\n<p>Decrypt reports that SpaceX’s share price fell after internal reports revealed engineers using Anthropic’s Claude model to train the company’s own AI, Grok, in violation of licensing terms. While not a direct crypto story, the episode highlights the growing intersection of AI and blockchain, as many crypto projects now rely on large language models for smart‑contract auditing and on‑chain analytics.</p>\n<h2>10. Satoshi’s Estimated Bitcoin Fortune Exceeds Public Trackers by $1 B</h2>\n<p>The Block cites a Coinbase director who recalculated Satoshi Nakamoto’s early mining rewards, suggesting the creator holds roughly $1 billion more Bitcoin than public address trackers indicate. The finding fuels ongoing speculation about the identity and potential market impact of Satoshi’s holdings, especially if any of the coins were ever moved.</p>\n<h2>Market Outlook</h2>\n<p>With the market cap now under $2 trillion, the crypto ecosystem is entering a consolidation phase. Liquidity is tighter, regulatory clarity is improving for stablecoins, but security risks remain pronounced. Bitcoin’s price action around the $49K level will likely set the tone for risk‑on versus risk‑off sentiment ahead of the Fed’s minutes. Institutional products such as ETFs are under pressure, yet the sector may rebound if new, compliant offerings emerge. Meanwhile, advances in AI‑driven cryptanalysis could force a reassessment of core security assumptions across blockchains.</p>\n<h2>Key Takeaways</h2>\n<ul><li>The crypto market has contracted dramatically, emphasizing the need for capital efficiency and stronger risk management.</li><li>Bitcoin’s near‑$49K test suggests it still reacts to macro‑economic cues, but volatility may increase as the broader market shrinks.</li><li>Security breaches at major platforms (Coinbase, Bittensor) highlight the importance of rigorous code audits, especially for cross‑chain integrations.</li><li>Regulatory momentum in the U.S., exemplified by the GENIUS Act alignment, will likely shape the future of stablecoins and derivative products.</li><li>Institutional interest in crypto ETFs is waning, prompting issuers to rethink product design and fee structures.</li><li>Emerging AI techniques that threaten cryptographic primitives could accelerate the shift toward post‑quantum solutions.</li></ul>\n<h2>Sources</h2>\n<ol>\n<li>[1] Bittensor co-founder pledges to repay users after $39M hack — <em>Cointelegraph</em></li>\n<li>[2] SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok — <em>Decrypt</em></li>\n<li>[3] The Trillion-Dollar Haircut — <em>The Block</em></li>\n<li>[4] New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout — <em>The Block</em></li>\n<li>[5] 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs — <em>Decrypt</em></li>\n<li>[6] Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug — <em>Decrypt</em></li>\n<li>[7] Why Coinbase may need a new clearinghouse for Bitcoin perpetuals — <em>Cointelegraph</em></li>\n<li>[8] Bitcoin price tests $49K as markets brace for Fed minutes — <em>Cointelegraph</em></li>\n<li>[9] Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details — <em>The Block</em></li>\n<li>[10] Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says — <em>The Block</em></li>\n</ol>",
+      "tags": [
+        "bitcoin",
+        "ethereum",
+        "stablecoins",
+        "etfs",
+        "security",
+        "market"
+      ],
+      "readTime": 8,
+      "image": {
+        "url": "https://res.cloudinary.com/dxrxoc7r5/image/upload/f_auto,q_auto,w_1200,h_630,c_fill,g_auto/v1798656509/xeonbit24/posts/crypto-roundup-december-30-2026-at-0148-am-ict-market-contraction-regulatory-shi.jpg",
+        "rawUrl": "https://res.cloudinary.com/dxrxoc7r5/image/upload/v1798656509/xeonbit24/posts/crypto-roundup-december-30-2026-at-0148-am-ict-market-contraction-regulatory-shi.jpg",
+        "publicId": "xeonbit24/posts/crypto-roundup-december-30-2026-at-0148-am-ict-market-contraction-regulatory-shi",
+        "width": 1450,
+        "height": 966,
+        "format": "jpg",
+        "alt": "Crypto Roundup December 30, 2026 at 01:48 AM (ICT): Market contraction, regulatory shifts and security scares dominate h"
+      },
+      "sourceUrl": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceTitle": "Cointelegraph / Decrypt / The Block",
+      "articleCount": 10,
+      "articlesIncluded": [
+        {
+          "title": "Bittensor co-founder pledges to repay users after $39M hack",
+          "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+          "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+          "source": "Decrypt"
+        },
+        {
+          "title": "The Trillion-Dollar Haircut",
+          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+          "source": "The Block"
+        },
+        {
+          "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+          "source": "The Block"
+        },
+        {
+          "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+          "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+          "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+          "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+          "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph"
+        },
+        {
+          "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+          "source": "The Block"
+        },
+        {
+          "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
+          "source": "The Block"
+        }
+      ],
+      "publishedAt": "2026-12-30T18:48:29.922Z",
+      "slug": "crypto-roundup-december-30-2026-at-0148-am-ict-market-contraction-regulatory-shi"
+    },
+    {
       "id": "1798610040100",
       "title": "Crypto Roundup December 30, 2026 at 12:53 PM (ICT): Security breaches, ETF closures and AI‑driven regulatory shifts",
       "summary": "Coinbase disclosed an $87.5 million loss from a Christmas‑Day exploit, while major crypto ETFs are being shut down and Ethereum pauses a key security feature amid AI concerns. The week also saw heightened regulatory focus on betting platforms and growing scrutiny of AI‑enabled threats across DeFi.",
@@ -39792,16 +39873,6 @@
     }
   ],
   "publishedUrls": [
-    "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
-    "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
-    "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
-    "https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029",
-    "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
-    "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-    "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
-    "https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data",
     "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
     "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -40291,10 +40362,19 @@
     "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
     "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+    "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+    "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+    "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+    "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+    "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+    "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033"
   ],
   "publishedBatchKeys": [
-    "https://www.coindesk.com/business/2026/09/20/gemini-s-stock-is-down-80-from-its-ipo-that-s-reviving-takeover-speculation|https://decrypt.co/378695/holding-anything-but-bitcoin-losing-bet|https://cointelegraph.com/news/trump-says-us-will-form-ai-force-and-appoint-ai-czar-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.coindesk.com/markets/2026/09/21/bitcoin-rises-above-usd81-000-while-near-jumps-23-on-zcash-swap-traffic|https://www.coindesk.com/markets/2026/09/21/bitcoin-s-price-has-cleared-a-key-hurdle-that-has-historically-preceded-major-bull-runs|https://cointelegraph.com/news/north-korean-fake-recruiters-infect-30k-devices-steal-107m-in-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://decrypt.co/378824/xai-launches-grok-4-7|https://cointelegraph.com/news/circle-launches-bitcoin-backed-usdc-borrowing-for-institutional-clients?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/378745/sony-dont-own-games-you-bought-crypto-fix-that",
     "https://www.coindesk.com/tech/2026/09/21/cardano-joins-solana-xrp-ledger-in-race-to-power-ai-agent-payments|https://cointelegraph.com/news/decentralized-prediction-market-trueo-to-move-from-base-to-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/kakao-pay-kakaobank-fireblocks-stablecoin-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -40493,6 +40573,7 @@
     "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385708/china-ai-law-safety-liability-rules",
     "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944|https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004|https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
-    "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013"
+    "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+    "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound|https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok|https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572"
   ]
 }
